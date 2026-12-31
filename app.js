@@ -17,7 +17,9 @@ function fold(s) { // lets "uber" or "ueber" find "über"
     .normalize('NFD').replace(/\p{M}/gu, '');
 }
 const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const inTopic = () => words.filter(w => saved.topic === '' || w.topic === +saved.topic);
+const inSet = (w, set) => set === '' || (set === 'basic' ? !!TOPICS[w.topic].basic
+  : set === 'b1' ? !TOPICS[w.topic].basic : w.topic === +set);
+const inTopic = () => words.filter(w => inSet(w, saved.topic));
 const shuffle = a => {
   for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; }
   return a;
@@ -146,8 +148,11 @@ function refresh() {
   else if (view === 'articles') nextNoun();
   else newRound();
 }
-$('#topic').innerHTML = `<option value="">All topics (${words.length})</option>` + TOPICS.map((t, i) =>
-  `<option value="${i}">${esc(t.en)} (${words.filter(w => w.topic === i).length})</option>`).join('');
+const option = (value, name) => `<option value="${value}">${esc(name)} (${words.filter(w => inSet(w, value)).length})</option>`;
+const group = (label, value, all, basic) => `<optgroup label="${label}">${option(value, all)}${TOPICS.map((t, i) =>
+  !!t.basic === basic ? option(String(i), t.en) : '').join('')}</optgroup>`;
+$('#topic').innerHTML = option('', 'All words') + group('B1', 'b1', 'All B1 words', false) +
+  group('A1–A2 basics', 'basic', 'All A1–A2 words', true);
 $('#topic').value = saved.topic;
 if ($('#topic').selectedIndex < 0) $('#topic').value = saved.topic = '';
 $('#dir').value = saved.dir;

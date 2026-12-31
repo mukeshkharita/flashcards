@@ -1,0 +1,249 @@
+# Zeit, Zahlen & Wetter (Basis) | Time, numbers & weather (basics)
+die Zeit|die Zeiten|time|Hast du heute Abend Zeit?|Do you have time this evening?|Making arrangements
+die Uhr|die Uhren|clock, watch|Meine Uhr geht falsch.|My watch is wrong.|um drei Uhr = at three o'clock
+die Stunde|die Stunden|hour; lesson|Die Fahrt dauert eine Stunde.|The journey takes an hour.|Time
+die Minute|die Minuten|minute|Ich bin in fünf Minuten fertig.|I'll be ready in five minutes.|Time
+die Sekunde|die Sekunden|second|Warte bitte eine Sekunde!|Wait a second, please!|Time
+der Tag|die Tage|day|Ich wünsche Ihnen einen schönen Tag.|I wish you a nice day.|Time; greetings
+der Morgen|die Morgen|morning|Am Morgen ist es noch kühl.|It's still cool in the morning.|Lower-case morgen = tomorrow
+der Vormittag|die Vormittage|(late) morning|Am Vormittag habe ich Unterricht.|I have lessons in the morning.|Times of day
+der Mittag|die Mittage|midday|Am Mittag esse ich nur wenig.|I only eat a little at midday.|Times of day
+der Nachmittag|die Nachmittage|afternoon|Am Nachmittag gehen wir schwimmen.|We're going swimming in the afternoon.|Times of day
+der Abend|die Abende|evening|Am Abend sind alle zu Hause.|Everyone is at home in the evening.|Times of day
+die Nacht|die Nächte|night|In der Nacht war es sehr laut.|It was very loud in the night.|Note: in der Nacht, not am
+die Woche|die Wochen|week|Der Kurs dauert zwei Wochen.|The course lasts two weeks.|Time
+das Wochenende|die Wochenenden|weekend|Was machst du am Wochenende?|What are you doing at the weekend?|Making plans
+der Monat|die Monate|month|Der Februar ist ein kurzer Monat.|February is a short month.|Time
+das Jahr|die Jahre|year|Ich bin seit einem Jahr hier.|I have been here for a year.|Time
+das Datum|die Daten|date|Welches Datum haben wir heute?|What is the date today?|Forms and letters
+der Montag|die Montage|Monday|Am Montag fängt der Kurs an.|The course starts on Monday.|With am: am Montag
+der Dienstag|die Dienstage|Tuesday|Am Dienstag habe ich frei.|I have Tuesday off.|Days of the week
+der Mittwoch|die Mittwoche|Wednesday|Der Arzt hat am Mittwoch keine Sprechstunde.|The doctor has no surgery hours on Wednesday.|Days of the week
+der Donnerstag|die Donnerstage|Thursday|Donnerstag ist Markttag.|Thursday is market day.|Days of the week
+der Freitag|die Freitage|Friday|Am Freitag gehe ich früher nach Hause.|I go home earlier on Friday.|Days of the week
+der Samstag|die Samstage|Saturday|Am Samstag putzen wir die Wohnung.|We clean the flat on Saturday.|In northern Germany also Sonnabend
+der Sonntag|die Sonntage|Sunday|Am Sonntag sind die Läden zu.|The shops are shut on Sunday.|Days of the week
+der Januar|die Januare|January|Im Januar schneit es oft.|It often snows in January.|With im: im Januar
+der Februar|die Februare|February|Der Kurs endet im Februar.|The course ends in February.|Months
+der März|die Märze|March|Im März werden die Tage länger.|The days get longer in March.|Months
+der April|die Aprile|April|Im April wechselt das Wetter ständig.|The weather keeps changing in April.|Months
+der Mai|die Maie|May|Im Mai blühen viele Blumen.|Many flowers bloom in May.|Months
+der Juni|die Junis|June|Im Juni ist unsere Prüfung.|Our exam is in June.|Months
+der Juli|die Julis|July|Im Juli beginnen die Ferien.|The holidays begin in July.|Months
+der August|die Auguste|August|Der August war sehr heiß.|August was very hot.|Months
+der September|die September|September|Im September fängt die Schule an.|School starts in September.|Months
+der Oktober|die Oktober|October|Im Oktober fallen die Blätter.|The leaves fall in October.|Months
+der November|die November|November|Der November ist oft grau.|November is often grey.|Months
+der Dezember|die Dezember|December|Im Dezember backen wir viel.|We do a lot of baking in December.|Months
+der Frühling|die Frühlinge|spring|Im Frühling wird alles grün.|Everything turns green in spring.|Seasons
+der Sommer|die Sommer|summer|Im Sommer baden wir im See.|We swim in the lake in summer.|Seasons
+der Herbst|die Herbste|autumn|Im Herbst regnet es viel.|It rains a lot in autumn.|Seasons
+der Winter|die Winter|winter|Der letzte Winter war mild.|Last winter was mild.|Seasons
+heute|-|today|Heute habe ich keine Lust.|I don't feel like it today.|Time
+gestern|-|yesterday|Gestern war ich im Kino.|I was at the cinema yesterday.|Time
+morgen|-|tomorrow|Wir sehen uns morgen!|See you tomorrow!|Time; morgen früh = tomorrow morning
+jetzt|-|now|Ich muss jetzt leider gehen.|I'm afraid I have to go now.|Time
+gleich|-|in a moment; same|Ich komme gleich!|I'm coming in a moment!|Two meanings: soon, same
+später|-|later|Ich rufe dich später an.|I'll call you later.|Time
+früh|-|early|Morgen muss ich früh aufstehen.|I have to get up early tomorrow.|Time
+spät|-|late|Wie spät ist es?|What time is it?|Asking the time
+immer|-|always|Er kommt immer zu spät.|He always comes too late.|Frequency
+oft|-|often|Wie oft gehst du schwimmen?|How often do you go swimming?|Frequency
+nie|-|never|Ich trinke nie Kaffee am Abend.|I never drink coffee in the evening.|Frequency
+schon|-|already|Bist du schon fertig?|Are you ready already?|Time
+noch|-|still|Sie schläft noch.|She is still asleep.|noch nicht = not yet
+wieder|-|again|Morgen komme ich wieder.|I'll come again tomorrow.|Time
+dann|-|then|Zuerst essen wir, dann lernen wir.|First we eat, then we study.|Order of events
+zuerst|-|first|Zuerst musst du dich anmelden.|First you have to register.|Order of events
+die Zahl|die Zahlen|number, figure|Schreiben Sie die Zahl in Worten.|Write the number in words.|Numbers
+null|-|zero|Meine Nummer beginnt mit null.|My number starts with zero.|Numbers
+eins|-|one|Es ist eins.|It is one o'clock.|Counting; before a noun: ein, eine
+zwei|-|two|Wir haben zwei Katzen.|We have two cats.|On the phone often zwo
+drei|-|three|Der Zug fährt in drei Minuten.|The train leaves in three minutes.|Numbers
+zehn|-|ten|Das Buch kostet zehn Euro.|The book costs ten euros.|Numbers
+zwanzig|-|twenty|Sie ist zwanzig Jahre alt.|She is twenty years old.|21 = einundzwanzig (one-and-twenty)
+hundert|-|hundred|Hier wohnen nur hundert Menschen.|Only a hundred people live here.|Numbers
+tausend|-|thousand|Das kostet über tausend Euro.|That costs over a thousand euros.|Numbers
+die Million|die Millionen|million|Berlin hat über drei Millionen Einwohner.|Berlin has over three million inhabitants.|Statistics
+halb|-|half|Wir treffen uns um halb acht.|We're meeting at half past seven.|Careful: halb acht = 7.30
+erste|-|first|Heute ist mein erster Tag.|Today is my first day.|Takes adjective endings
+letzte|-|last|Letzte Woche war ich krank.|I was ill last week.|Takes adjective endings
+nächste|-|next|Nächstes Jahr mache ich die Prüfung.|I'm taking the exam next year.|Takes adjective endings
+das Wetter|no plural|weather|Wie ist das Wetter bei euch?|What's the weather like where you are?|Small talk
+die Sonne|die Sonnen|sun|Setz dich nicht so lange in die Sonne.|Don't sit in the sun for so long.|Weather
+der Schnee|no plural|snow|Der Schnee liegt einen Meter hoch.|The snow is a metre deep.|Weather
+der Wind|die Winde|wind|Der Wind kommt heute aus Norden.|The wind is from the north today.|Weather
+die Wolke|die Wolken|cloud|Am Himmel ist keine Wolke.|There isn't a cloud in the sky.|Weather
+der Himmel|die Himmel|sky|Der Himmel ist heute blau.|The sky is blue today.|Weather
+der Grad|die Grade|degree|Es sind dreißig Grad.|It's thirty degrees.|With numbers: dreißig Grad
+schneien|schneit, schneite, hat geschneit|to snow|Seit heute Morgen schneit es.|It has been snowing since this morning.|Weather
+warm|-|warm|Heute wird es richtig warm.|It's going to be really warm today.|Weather; food
+kalt|-|cold|Mir ist kalt.|I'm cold.|With dative: mir ist kalt
+heiß|-|hot|Pass auf, der Topf ist heiß!|Careful, the pot is hot!|Weather; food
+kühl|-|cool|Abends wird es kühl.|It gets cool in the evening.|Weather
+windig|-|windy|Am Meer ist es oft windig.|It's often windy by the sea.|Weather
+sonnig|-|sunny|Morgen soll es sonnig werden.|It's supposed to be sunny tomorrow.|Weather
+# Natur, Tiere & Farben (Basis) | Nature, animals & colours (basics)
+der Hund|die Hunde|dog|Der Hund muss noch raus.|The dog still needs to go out.|Animals
+die Katze|die Katzen|cat|Unsere Katze heißt Mimi.|Our cat is called Mimi.|Animals
+der Vogel|die Vögel|bird|Im Garten singt ein Vogel.|A bird is singing in the garden.|Animals
+das Pferd|die Pferde|horse|Das Pferd steht auf der Wiese.|The horse is standing in the meadow.|Animals
+die Kuh|die Kühe|cow|Die Kuh gibt viel Milch.|The cow gives a lot of milk.|Animals
+das Schwein|die Schweine|pig|Der Bauer hat fünfzig Schweine.|The farmer has fifty pigs.|Animals; phrase Schwein haben = be lucky
+das Huhn|die Hühner|hen, chicken|Die Hühner laufen im Hof herum.|The hens are running around the yard.|Animals
+die Maus|die Mäuse|mouse|Im Keller ist eine Maus!|There's a mouse in the cellar!|Animals; computer
+der Baum|die Bäume|tree|Vor dem Haus steht ein alter Baum.|There's an old tree in front of the house.|Nature
+die Blume|die Blumen|flower|Ich bringe meiner Mutter Blumen mit.|I'm bringing my mother flowers.|Nature; presents
+das Gras|die Gräser|grass|Das Gras ist noch nass.|The grass is still wet.|Nature
+der Berg|die Berge|mountain|Der Berg ist fast 3000 Meter hoch.|The mountain is almost 3,000 metres high.|Nature
+der See|die Seen|lake|Wir fahren mit dem Rad um den See.|We're cycling round the lake.|die See = the sea
+das Meer|die Meere|sea|Ich möchte am Meer wohnen.|I would like to live by the sea.|Nature; holidays
+die Luft|die Lüfte|air|Die Luft in den Bergen ist sauber.|The air in the mountains is clean.|Nature
+das Feuer|die Feuer|fire|Wir sitzen abends am Feuer.|We sit by the fire in the evening.|Nature; emergencies
+die Erde|die Erden|earth, soil|Die Erde dreht sich um die Sonne.|The Earth goes round the sun.|Nature
+die Welt|die Welten|world|Sie möchte die ganze Welt sehen.|She wants to see the whole world.|Travel
+die Farbe|die Farben|colour; paint|Welche Farbe magst du am liebsten?|Which colour do you like best?|Colours
+rot|-|red|Sie fährt ein rotes Auto.|She drives a red car.|Colours
+blau|-|blue|Die blaue Tasche gehört mir.|The blue bag belongs to me.|Colours
+grün|-|green|Bei Grün darfst du gehen.|You can go when it's green.|Colours; traffic lights
+gelb|-|yellow|Die Post hat gelbe Autos.|The post office has yellow vehicles.|Colours
+schwarz|-|black|Er trinkt seinen Kaffee schwarz.|He drinks his coffee black.|Colours
+weiß|-|white|Alles war weiß vom Schnee.|Everything was white with snow.|Colours
+grau|-|grey|Mein Opa hat graue Haare.|My grandpa has grey hair.|Colours
+braun|-|brown|Die braunen Schuhe sind neu.|The brown shoes are new.|Colours
+bunt|-|colourful|Im Herbst sind die Blätter bunt.|The leaves are colourful in autumn.|Colours
+# Grundverben (Basis) | Basic verbs
+sein|ist, war, ist gewesen|to be|Ich bin neu in dieser Stadt.|I'm new in this town.|Also helps form the perfect tense
+haben|hat, hatte, hat gehabt|to have|Wir haben zwei Kinder.|We have two children.|Also helps form the perfect tense
+machen|macht, machte, hat gemacht|to do, make|Was machst du gerade?|What are you doing right now?|Everyday
+heißen|heißt, hieß, hat geheißen|to be called|Wie heißt du?|What's your name?|Introducing yourself
+sagen|sagt, sagte, hat gesagt|to say|Was hat er gesagt?|What did he say?|Conversation
+sprechen|spricht, sprach, hat gesprochen|to speak|Sprechen Sie bitte langsamer.|Please speak more slowly.|Conversation
+reden|redet, redete, hat geredet|to talk|Wir müssen miteinander reden.|We need to talk to each other.|With über + accusative
+fragen|fragt, fragte, hat gefragt|to ask|Darf ich dich etwas fragen?|May I ask you something?|With accusative person
+sehen|sieht, sah, hat gesehen|to see|Hast du meine Brille gesehen?|Have you seen my glasses?|Everyday
+schauen|schaut, schaute, hat geschaut|to look|Schau mal, da ist ein Vogel!|Look, there's a bird!|Everyday
+hören|hört, hörte, hat gehört|to hear, listen|Ich höre gern Musik.|I like listening to music.|Everyday; exams
+verstehen|versteht, verstand, hat verstanden|to understand|Verstehen Sie mich?|Do you understand me?|Conversation
+wissen|weiß, wusste, hat gewusst|to know (a fact)|Ich weiß es leider nicht.|I'm afraid I don't know.|Facts; people and places: kennen
+kennen|kennt, kannte, hat gekannt|to know (person, place)|Kennst du meinen Bruder?|Do you know my brother?|People, places, things
+können|kann, konnte, hat gekonnt|can, to be able to|Kannst du Auto fahren?|Can you drive?|Modal verb: ability
+müssen|muss, musste, hat gemusst|must, to have to|Ich muss heute lange arbeiten.|I have to work late today.|Modal verb: necessity
+wollen|will, wollte, hat gewollt|to want|Wir wollen ein Haus kaufen.|We want to buy a house.|Modal verb; not English "will"
+mögen|mag, mochte, hat gemocht|to like|Magst du Fisch?|Do you like fish?|Food and people
+ich möchte|-|I would like|Ich möchte ein Glas Wasser.|I would like a glass of water.|Polite form of wollen; from mögen
+geben|gibt, gab, hat gegeben|to give|Gib mir bitte das Salz.|Please pass me the salt.|es gibt = there is/are
+nehmen|nimmt, nahm, hat genommen|to take|Ich nehme die Suppe, bitte.|I'll have the soup, please.|Ordering; transport
+mitnehmen|nimmt mit, nahm mit, hat mitgenommen|to take along|Nimm eine Jacke mit!|Take a jacket with you!|Going out; takeaway food: zum Mitnehmen
+mitkommen|kommt mit, kam mit, ist mitgekommen|to come along|Möchtest du mitkommen?|Would you like to come along?|Invitations
+zeigen|zeigt, zeigte, hat gezeigt|to show|Können Sie mir das auf der Karte zeigen?|Can you show me that on the map?|Directions
+schenken|schenkt, schenkte, hat geschenkt|to give (as a present)|Was schenkst du ihm zum Geburtstag?|What are you giving him for his birthday?|Presents
+lieben|liebt, liebte, hat geliebt|to love|Ich liebe dich.|I love you.|Feelings
+küssen|küsst, küsste, hat geküsst|to kiss|Sie küsst das Baby auf die Nase.|She kisses the baby on the nose.|Family
+sitzen|sitzt, saß, hat gesessen|to sit|Wer sitzt neben dir?|Who is sitting next to you?|Position
+stehen|steht, stand, hat gestanden|to stand|Das Auto steht vor der Tür.|The car is in front of the door.|Position
+liegen|liegt, lag, hat gelegen|to lie, be situated|Der Brief liegt auf dem Tisch.|The letter is on the table.|Position; places
+aufmachen|macht auf, machte auf, hat aufgemacht|to open|Kannst du das Fenster aufmachen?|Can you open the window?|Everyday
+zumachen|macht zu, machte zu, hat zugemacht|to close|Wann machen die Läden zu?|When do the shops close?|Everyday
+anfangen|fängt an, fing an, hat angefangen|to start|Wann fängt der Film an?|When does the film start?|Times
+halten|hält, hielt, hat gehalten|to hold; to stop|Hält der Bus am Rathaus?|Does the bus stop at the town hall?|Transport
+parken|parkt, parkte, hat geparkt|to park|Wo kann ich hier parken?|Where can I park here?|Car
+telefonieren|telefoniert, telefonierte, hat telefoniert|to talk on the phone|Sie telefoniert gerade mit ihrer Mutter.|She's on the phone to her mother right now.|With mit + dative
+ausmachen|macht aus, machte aus, hat ausgemacht|to switch off|Mach bitte den Fernseher aus.|Please switch off the television.|Everyday
+anmachen|macht an, machte an, hat angemacht|to switch on|Soll ich das Licht anmachen?|Shall I switch on the light?|Everyday
+grillen|grillt, grillte, hat gegrillt|to barbecue|Bei gutem Wetter grillen wir.|In good weather we have a barbecue.|Parties
+# Grundwörter: Adjektive & kleine Wörter (Basis) | Adjectives & small words (basics)
+gut|-|good|Das ist eine gute Frage.|That's a good question.|besser, am besten
+schlecht|-|bad|Das Wetter ist heute schlecht.|The weather is bad today.|Descriptions
+schön|-|beautiful, nice|Ihr habt eine schöne Wohnung.|You have a beautiful flat.|Compliments
+neu|-|new|Ist das Handy neu?|Is that phone new?|Descriptions
+lang|-|long|Der Film war sehr lang.|The film was very long.|Length and time
+kurz|-|short|Die Pause ist zu kurz.|The break is too short.|Length and time
+hoch|-|high|Die Mauer ist zwei Meter hoch.|The wall is two metres high.|Before a noun: hoh- (ein hoher Berg)
+niedrig|-|low|Die Tür ist sehr niedrig.|The door is very low.|Height; prices
+schnell|-|fast, quick|Der Zug fährt sehr schnell.|The train goes very fast.|Speed
+langsam|-|slow|Das Internet ist heute langsam.|The internet is slow today.|Speed
+leicht|-|easy; light|Der Koffer ist ganz leicht.|The suitcase is very light.|Two meanings: easy, light
+schwer|-|heavy; difficult|Die Tasche ist zu schwer für dich.|The bag is too heavy for you.|Two meanings: heavy, difficult
+dick|-|thick; fat|Das ist ein dickes Buch.|That's a thick book.|Impolite about people
+dünn|-|thin|Die Jacke ist zu dünn für den Winter.|The jacket is too thin for winter.|Descriptions
+breit|-|wide|Der Schrank ist zwei Meter breit.|The wardrobe is two metres wide.|Measurements
+richtig|-|right, correct|Ist die Antwort richtig?|Is the answer correct?|Exams: richtig oder falsch
+falsch|-|wrong, false|Sie haben die falsche Nummer.|You have the wrong number.|Exams; phone
+interessant|-|interesting|Der Artikel ist sehr interessant.|The article is very interesting.|Giving opinions
+frei|-|free; vacant|Haben Sie noch ein Zimmer frei?|Do you still have a room free?|Hotels; time off
+besetzt|-|occupied, engaged|Die Leitung ist immer besetzt.|The line is always engaged.|Phone; toilet; seats
+sehr|-|very|Das Essen war sehr gut.|The food was very good.|Degree
+viel|-|much, a lot|Er arbeitet viel.|He works a lot.|mehr, am meisten
+mehr|-|more|Möchtest du noch mehr Reis?|Would you like more rice?|Comparative of viel
+alles|-|everything|Ist alles in Ordnung?|Is everything all right?|Everyday
+nichts|-|nothing|Ich habe nichts gehört.|I heard nothing.|Everyday
+etwas|-|something; a little|Möchten Sie etwas trinken?|Would you like something to drink?|Offers
+jemand|-|someone|Da ist jemand an der Tür.|There's someone at the door.|Everyday
+niemand|-|nobody|Niemand war zu Hause.|Nobody was at home.|Everyday
+man|-|one, you, people|Hier spricht man Deutsch.|German is spoken here.|General statements; der Mann = the man
+nicht|-|not|Ich komme heute nicht.|I'm not coming today.|Negation
+kein|-|no, not a|Ich habe kein Auto.|I don't have a car.|Negates nouns; takes endings
+auch|-|also, too|Ich komme auch aus Polen.|I come from Poland too.|Everyday
+nur|-|only|Ich habe nur fünf Euro.|I only have five euros.|Everyday
+gern|-|gladly; to like doing|Ich koche gern.|I like cooking.|With verbs: lieber, am liebsten
+sehr gern|-|with pleasure|Kommst du mit? – Sehr gern!|Are you coming? – I'd love to!|Accepting an invitation
+zu|-|too; to|Das ist zu viel.|That's too much.|Degree; also a preposition with dative
+hier|-|here|Hier ist mein Ausweis.|Here is my identity card.|Place
+dort|-|there|Dort ist die Haltestelle.|The stop is over there.|Place
+oben|-|upstairs, at the top|Die Schlafzimmer sind oben.|The bedrooms are upstairs.|Place
+unten|-|downstairs, at the bottom|Ich warte unten auf dich.|I'll wait for you downstairs.|Place
+vorn|-|at the front|Wir sitzen ganz vorn.|We're sitting right at the front.|Place; also vorne
+hinten|-|at the back|Hinten im Bus ist noch Platz.|There's still space at the back of the bus.|Place
+und|-|and|Ich heiße Mia und wohne in Graz.|My name is Mia and I live in Graz.|Connector; normal word order
+oder|-|or|Möchtest du Tee oder Kaffee?|Would you like tea or coffee?|Connector; normal word order
+aber|-|but|Ich bin müde, aber glücklich.|I'm tired but happy.|Connector; normal word order
+in|-|in, into|Wir gehen in den Park.|We're going to the park.|Dative = where, accusative = where to
+an|-|at, on|Das Bild hängt an der Wand.|The picture is hanging on the wall.|Vertical surfaces; days: am Montag
+auf|-|on, onto|Das Buch liegt auf dem Stuhl.|The book is on the chair.|Dative = where, accusative = where to
+unter|-|under|Die Katze sitzt unter dem Tisch.|The cat is sitting under the table.|Dative = where, accusative = where to
+über|-|over, above; about|Die Lampe hängt über dem Tisch.|The lamp hangs above the table.|Place; topic: sprechen über
+vor|-|in front of; before; ago|Vor zwei Jahren war ich in Prag.|Two years ago I was in Prague.|Place and time
+hinter|-|behind|Der Garten ist hinter dem Haus.|The garden is behind the house.|Dative = where, accusative = where to
+neben|-|next to|Er sitzt neben seiner Frau.|He's sitting next to his wife.|Dative = where, accusative = where to
+zwischen|-|between|Das Café liegt zwischen Bank und Post.|The café is between the bank and the post office.|Place and time
+mit|-|with|Ich fahre mit meinem Bruder.|I'm going with my brother.|Always dative
+ohne|-|without|Ich trinke Tee ohne Zucker.|I drink tea without sugar.|Always accusative
+für|-|for|Das Geschenk ist für dich.|The present is for you.|Always accusative
+gegen|-|against; around (time)|Wir kommen gegen sieben Uhr.|We're coming at around seven o'clock.|Always accusative
+durch|-|through|Wir laufen durch den Park.|We're walking through the park.|Always accusative
+um|-|at (time); around|Der Film beginnt um acht.|The film starts at eight.|Clock times; accusative
+aus|-|from, out of|Sie kommt aus Kenia.|She comes from Kenya.|Always dative
+bei|-|at, near, with|Ich wohne bei meinen Eltern.|I live with my parents.|Always dative
+nach|-|to (cities, countries); after|Wir fahren nach Italien.|We're going to Italy.|Always dative; nach Hause = home
+von|-|from, of|Das ist das Auto von meinem Chef.|That's my boss's car.|Always dative
+seit|-|since, for|Ich lerne seit einem Jahr Deutsch.|I have been learning German for a year.|Dative; present tense in German
+# Fragen & Höflichkeit (Basis) | Questions & courtesy (basics)
+wer|-|who|Wer hat angerufen?|Who called?|Question word; accusative wen, dative wem
+was|-|what|Was ist das?|What is that?|Question word
+wo|-|where|Wo wohnst du?|Where do you live?|Question word: position
+wohin|-|where to|Wohin fährst du im Urlaub?|Where are you going on holiday?|Question word: direction
+woher|-|where from|Woher kennst du ihn?|Where do you know him from?|Question word: origin
+wann|-|when|Wann kommst du nach Hause?|When are you coming home?|Question word only; not for "when I was ten"
+wie|-|how|Wie geht es Ihnen?|How are you?|Question word; comparing: so groß wie
+warum|-|why|Warum lernst du Deutsch?|Why are you learning German?|Question word; answer with weil
+wie viel|-|how much|Wie viel kostet das?|How much does that cost?|Shopping
+wie viele|-|how many|Wie viele Kinder haben Sie?|How many children do you have?|With plural nouns
+wie lange|-|how long|Wie lange bleibst du?|How long are you staying?|Asking about duration
+welcher|-|which|Welcher Bus fährt zum Zoo?|Which bus goes to the zoo?|Question word; takes article endings
+ja|-|yes|Ja, das stimmt.|Yes, that's right.|Everyday
+nein|-|no|Nein, danke.|No, thank you.|Everyday
+doch|-|yes (contradicting a "no")|Kommst du nicht? – Doch!|Aren't you coming? – Yes, I am!|Answer to a negative question
+bitte|-|please; you're welcome|Einen Kaffee, bitte.|A coffee, please.|Also the reply to danke
+danke|-|thank you|Danke für deine Hilfe!|Thank you for your help!|With für + accusative
+Entschuldigung|-|excuse me; sorry|Entschuldigung, wie komme ich zum Bahnhof?|Excuse me, how do I get to the station?|Getting someone's attention; apologising
+Guten Morgen|-|good morning|Guten Morgen, Frau Weber!|Good morning, Ms Weber!|Greeting until about 11
+Guten Tag|-|good afternoon, hello|Guten Tag, ich habe einen Termin.|Hello, I have an appointment.|Neutral, polite greeting
+Guten Abend|-|good evening|Guten Abend, haben Sie einen Tisch für zwei?|Good evening, do you have a table for two?|Greeting from about 6 pm
+Gute Nacht|-|good night|Gute Nacht, schlaf gut!|Good night, sleep well!|Only before going to bed
+hallo|-|hello|Hallo, wie geht's?|Hello, how are you?|Informal greeting
+tschüss|-|bye|Tschüss, bis morgen!|Bye, see you tomorrow!|Informal goodbye
+Auf Wiedersehen|-|goodbye|Auf Wiedersehen und gute Reise!|Goodbye and have a good trip!|Formal goodbye; on the phone: Auf Wiederhören
+bis bald|-|see you soon|Bis bald, ich freue mich!|See you soon, I'm looking forward to it!|Goodbye; ending messages
+willkommen|-|welcome|Herzlich willkommen in unserem Kurs!|Welcome to our course!|Greeting guests
+die Hilfe|die Hilfen|help|Ich brauche deine Hilfe.|I need your help.|Requests

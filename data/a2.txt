@@ -1,0 +1,161 @@
+# Einkaufen & Kleidung (Basis) | Shopping & clothes (basics)
+das Geschäft|die Geschäfte|shop; business|Das Geschäft macht um acht auf.|The shop opens at eight.|Shopping
+der Laden|die Läden|shop|In unserer Straße ist ein kleiner Laden.|There is a small shop in our street.|Shopping
+der Supermarkt|die Supermärkte|supermarket|Ich gehe schnell in den Supermarkt.|I'm just popping to the supermarket.|Shopping
+der Markt|die Märkte|market|Samstags ist hier Markt.|There is a market here on Saturdays.|Shopping
+die Bäckerei|die Bäckereien|bakery|Die Bäckerei hat auch sonntags offen.|The bakery is open on Sundays too.|Shopping
+die Metzgerei|die Metzgereien|butcher's shop|Das Fleisch kaufe ich in der Metzgerei.|I buy meat at the butcher's.|Shopping
+das Kaufhaus|die Kaufhäuser|department store|Im Kaufhaus findest du alles.|You can find everything in the department store.|Shopping
+der Kiosk|die Kioske|kiosk, newsstand|Am Kiosk gibt es Zeitungen.|You can get newspapers at the kiosk.|Shopping
+der Verkäufer|die Verkäufer|salesman, shop assistant|Fragen Sie bitte den Verkäufer.|Please ask the shop assistant.|Shopping
+der Preis|die Preise|price; prize|Der Preis steht auf dem Schild.|The price is on the sign.|Shopping; competitions
+das Geld|die Gelder|money|Ich habe kein Geld dabei.|I have no money on me.|Shopping
+der Euro|die Euros|euro|Das macht zwölf Euro.|That comes to twelve euros.|With numbers no plural ending: zwölf Euro
+der Cent|die Cents|cent|Es fehlen noch zehn Cent.|You're still ten cents short.|With numbers no plural ending
+das Kilo|die Kilos|kilo|Ein Kilo Äpfel, bitte.|A kilo of apples, please.|With numbers: zwei Kilo
+der Liter|die Liter|litre|Ich brauche einen Liter Milch.|I need a litre of milk.|Shopping
+das Stück|die Stücke|piece|Zwei Stück Kuchen, bitte.|Two pieces of cake, please.|After numbers: zwei Stück
+die Dose|die Dosen|can, tin|Kauf bitte eine Dose Tomaten.|Please buy a tin of tomatoes.|Shopping
+die Packung|die Packungen|packet|In der Packung sind zwölf Stück.|There are twelve in the packet.|Shopping
+die Tüte|die Tüten|bag (paper, plastic)|Brauchen Sie eine Tüte?|Do you need a bag?|At the checkout
+die Tasche|die Taschen|bag; pocket|Mein Handy ist in der Tasche.|My phone is in the bag.|Everyday things
+die Hose|die Hosen|trousers|Diese Hose ist mir zu lang.|These trousers are too long for me.|Singular in German
+das Hemd|die Hemden|shirt|Er trägt ein weißes Hemd.|He is wearing a white shirt.|Clothes
+das T-Shirt|die T-Shirts|T-shirt|Das T-Shirt gibt es auch in Blau.|The T-shirt also comes in blue.|Clothes
+die Bluse|die Blusen|blouse|Die Bluse passt gut zum Rock.|The blouse goes well with the skirt.|Clothes
+der Pullover|die Pullover|jumper, sweater|Zieh einen Pullover an, es ist kalt.|Put on a jumper, it's cold.|Clothes
+die Jacke|die Jacken|jacket|Meine Jacke hängt im Flur.|My jacket is hanging in the hallway.|Clothes
+der Rock|die Röcke|skirt|Der rote Rock war billig.|The red skirt was cheap.|Clothes
+das Kleid|die Kleider|dress|Das Kleid steht dir gut.|The dress suits you.|Clothes
+der Schuh|die Schuhe|shoe|Welche Schuhe ziehst du an?|Which shoes are you putting on?|Clothes
+die Socke|die Socken|sock|Wo ist meine zweite Socke?|Where is my other sock?|Clothes
+der Hut|die Hüte|hat|Der Hut schützt vor der Sonne.|The hat protects you from the sun.|Clothes
+die Mütze|die Mützen|cap, woolly hat|Im Winter trage ich eine Mütze.|I wear a woolly hat in winter.|Clothes
+der Schal|die Schals|scarf|Der Schal ist schön warm.|The scarf is nice and warm.|Clothes
+der Regenschirm|die Regenschirme|umbrella|Nimm lieber den Regenschirm mit.|You'd better take the umbrella.|Weather
+kaufen|kauft, kaufte, hat gekauft|to buy|Ich kaufe heute neue Schuhe.|I'm buying new shoes today.|Shopping
+verkaufen|verkauft, verkaufte, hat verkauft|to sell|Wir verkaufen unser altes Auto.|We're selling our old car.|Small ads
+einkaufen|kauft ein, kaufte ein, hat eingekauft|to go shopping|Freitags kaufe ich für die Woche ein.|On Fridays I do the shopping for the week.|Mainly groceries
+bezahlen|bezahlt, bezahlte, hat bezahlt|to pay|Ich möchte bitte bezahlen.|I would like to pay, please.|Restaurant and shops
+teuer|-|expensive|Die Uhr ist mir zu teuer.|The watch is too expensive for me.|Shopping
+billig|-|cheap|Der Flug war sehr billig.|The flight was very cheap.|Shopping
+günstig|-|good value, reasonably priced|Das Hotel ist günstig und sauber.|The hotel is good value and clean.|Sounds more positive than billig
+offen|-|open|Der Laden ist bis acht offen.|The shop is open until eight.|Opening times
+geschlossen|-|closed|Montags ist das Museum geschlossen.|The museum is closed on Mondays.|Opening times
+# Stadt & Unterwegs (Basis) | Town & getting around (basics)
+die Stadt|die Städte|town, city|Die Stadt liegt an einem Fluss.|The town is on a river.|Describing places
+das Dorf|die Dörfer|village|Im Dorf gibt es nur einen Laden.|There is only one shop in the village.|Describing places
+das Land|die Länder|country; countryside|Aus welchem Land kommst du?|Which country are you from?|auf dem Land = in the countryside
+der Ort|die Orte|place|Das ist ein schöner Ort für ein Picknick.|This is a nice place for a picnic.|Places and forms
+der Platz|die Plätze|place, seat; square|Ist der Platz hier frei?|Is this seat free?|Train; town
+die Straße|die Straßen|street, road|Die Straße ist abends sehr ruhig.|The street is very quiet in the evening.|Town
+der Weg|die Wege|way, path|Kennen Sie den Weg zum Hafen?|Do you know the way to the harbour?|Directions
+die Ecke|die Ecken|corner|Der Bäcker ist gleich an der Ecke.|The baker's is right on the corner.|Directions
+das Zentrum|die Zentren|centre|Das Hotel liegt im Zentrum.|The hotel is in the centre.|Town
+der Bahnhof|die Bahnhöfe|railway station|Vom Bahnhof nehme ich den Bus.|I take the bus from the station.|Travel
+die Post|no plural|post office; mail|Ich bringe den Brief zur Post.|I'm taking the letter to the post office.|Town
+die Bank|die Banken|bank|Die Bank ist heute geschlossen.|The bank is closed today.|die Bänke = benches
+die Kirche|die Kirchen|church|Die alte Kirche steht am Marktplatz.|The old church is on the market square.|Town
+der Park|die Parks|park|Im Park spielen viele Kinder.|Many children play in the park.|Town
+das Hotel|die Hotels|hotel|Unser Hotel liegt am Meer.|Our hotel is by the sea.|Travel
+das Museum|die Museen|museum|Ins Museum gehen wir morgen.|We're going to the museum tomorrow.|Sightseeing
+das Kino|die Kinos|cinema|Gehst du heute mit ins Kino?|Are you coming to the cinema today?|Free time
+das Theater|die Theater|theatre|Wir haben Karten fürs Theater.|We have tickets for the theatre.|Free time
+das Auto|die Autos|car|Ich fahre nicht gern Auto.|I don't like driving.|Transport
+der Bus|die Busse|bus|Der Bus kommt alle zehn Minuten.|The bus comes every ten minutes.|Transport
+der Zug|die Züge|train|Der Zug nach Bonn ist schon weg.|The train to Bonn has already gone.|Transport
+die Bahn|die Bahnen|railway, train|Ich komme mit der Bahn.|I'm coming by train.|Transport
+die U-Bahn|die U-Bahnen|underground, metro|Die U-Bahn ist morgens sehr voll.|The underground is very full in the morning.|Transport
+das Taxi|die Taxis|taxi|Wir nehmen ein Taxi zum Flughafen.|We're taking a taxi to the airport.|Transport
+das Fahrrad|die Fahrräder|bicycle|Mein Fahrrad steht im Hof.|My bicycle is in the courtyard.|Transport
+das Flugzeug|die Flugzeuge|aeroplane|Das Flugzeug landet um sechs.|The plane lands at six.|Travel
+das Schiff|die Schiffe|ship|Das Schiff fährt zur Insel.|The ship goes to the island.|Travel
+der Fahrer|die Fahrer|driver|Fragen Sie den Fahrer nach der Haltestelle.|Ask the driver about the stop.|Transport
+die Karte|die Karten|card; ticket; map|Kann ich mit Karte zahlen?|Can I pay by card?|Several meanings: bank card, ticket, map
+der Stadtplan|die Stadtpläne|town map|Haben Sie einen Stadtplan?|Do you have a town map?|Tourist information
+der Eingang|die Eingänge|entrance|Wir warten am Eingang.|We're waiting at the entrance.|Signs
+der Ausgang|die Ausgänge|exit|Der Ausgang ist dort hinten.|The exit is back there.|Signs
+das Schild|die Schilder|sign|Auf dem Schild steht „Eintritt verboten“.|The sign says "No entry".|Signs
+der Urlaub|die Urlaube|holiday (from work)|Im August haben wir Urlaub.|We're on holiday in August.|Travel
+die Ferien|plural only|(school) holidays|In den Ferien fahren wir zu Oma.|We're going to Grandma's in the holidays.|School holidays
+fahren|fährt, fuhr, ist gefahren|to go (by vehicle), drive|Wir fahren mit dem Zug nach Rom.|We're going to Rome by train.|Travel
+gehen|geht, ging, ist gegangen|to go, walk|Ich gehe jetzt nach Hause.|I'm going home now.|On foot; also "Wie geht's?"
+kommen|kommt, kam, ist gekommen|to come|Woher kommen Sie?|Where do you come from?|Introducing yourself
+fliegen|fliegt, flog, ist geflogen|to fly|Im Mai fliegen wir nach Kreta.|We're flying to Crete in May.|Travel
+laufen|läuft, lief, ist gelaufen|to run; to walk|Er läuft jeden Morgen im Park.|He runs in the park every morning.|Sport; on foot
+reisen|reist, reiste, ist gereist|to travel|Sie reist gern allein.|She likes travelling alone.|Travel
+ankommen|kommt an, kam an, ist angekommen|to arrive|Der Zug kommt um neun an.|The train arrives at nine.|Travel
+abfahren|fährt ab, fuhr ab, ist abgefahren|to depart|Der Bus ist gerade abgefahren.|The bus has just left.|Travel
+besuchen|besucht, besuchte, hat besucht|to visit|Am Sonntag besuche ich meine Tante.|I'm visiting my aunt on Sunday.|People, schools, courses
+der Besuch|die Besuche|visit; visitors|Morgen bekommen wir Besuch.|We're having visitors tomorrow.|Invitations
+links|-|left, on the left|Die Post ist links neben der Bank.|The post office is on the left next to the bank.|Directions
+rechts|-|right, on the right|Dann gehen Sie rechts.|Then go right.|Directions
+nah|-|near|Der See ist ganz nah.|The lake is very near.|Directions
+weit|-|far|Ist es weit bis zum Zentrum?|Is it far to the centre?|Directions
+# Schule, Arbeit & Alltag (Basis) | School, work & daily life (basics)
+die Schule|die Schulen|school|Die Schule beginnt um acht.|School starts at eight.|School
+der Schüler|die Schüler|pupil|In der Klasse sind 25 Schüler.|There are 25 pupils in the class.|School; at university: der Student
+der Student|die Studenten|student|Der Student wohnt bei seinen Eltern.|The student lives with his parents.|Weak noun (den Studenten)
+der Lehrer|die Lehrer|teacher (m.)|Unser Lehrer spricht sehr schnell.|Our teacher speaks very fast.|School
+die Lehrerin|die Lehrerinnen|teacher (f.)|Die Lehrerin gibt uns viele Übungen.|The teacher gives us a lot of exercises.|School
+die Klasse|die Klassen|class|Meine Tochter geht in die dritte Klasse.|My daughter is in year three.|School
+die Hausaufgabe|die Hausaufgaben|homework|Hast du die Hausaufgaben gemacht?|Have you done your homework?|Mostly plural
+die Übung|die Übungen|exercise, practice|Diese Übung ist leicht.|This exercise is easy.|School
+der Test|die Tests|test|Morgen schreiben wir einen Test.|We have a test tomorrow.|School
+die Pause|die Pausen|break|In der Pause trinke ich Tee.|I drink tea during the break.|School and work
+das Buch|die Bücher|book|Das Buch gehört meiner Schwester.|The book belongs to my sister.|School; free time
+das Heft|die Hefte|exercise book|Schreiben Sie die Wörter ins Heft.|Write the words in your exercise book.|School
+der Stift|die Stifte|pen, pencil|Hast du einen Stift für mich?|Do you have a pen for me?|School
+der Kugelschreiber|die Kugelschreiber|ballpoint pen|Der Kugelschreiber schreibt nicht mehr.|The pen doesn't write any more.|Often shortened to Kuli
+der Bleistift|die Bleistifte|pencil|Markieren Sie die Antwort mit Bleistift.|Mark your answer in pencil.|Exam instructions
+das Papier|die Papiere|paper|Ich brauche ein Blatt Papier.|I need a sheet of paper.|plural die Papiere = documents
+das Wort|die Wörter|word|Dieses Wort kenne ich nicht.|I don't know this word.|Learning; die Worte = connected speech
+der Satz|die Sätze|sentence|Bilden Sie einen Satz mit „weil“.|Make a sentence with "weil".|Learning
+der Buchstabe|die Buchstaben|letter (of the alphabet)|Das deutsche Alphabet hat besondere Buchstaben.|The German alphabet has special letters.|Weak noun; der Brief is a letter you send
+die Sprache|die Sprachen|language|Welche Sprachen sprechen Sie?|Which languages do you speak?|Introducing yourself
+das Deutsch|no plural|German (language)|Mein Deutsch wird jeden Tag besser.|My German is getting better every day.|auf Deutsch = in German
+die Frage|die Fragen|question|Haben Sie noch Fragen?|Do you have any more questions?|Lessons
+die Antwort|die Antworten|answer|Die Antwort ist falsch.|The answer is wrong.|Lessons
+der Text|die Texte|text|Lesen Sie zuerst den Text.|Read the text first.|Exam instructions
+die Seite|die Seiten|page; side|Öffnen Sie das Buch auf Seite zehn.|Open the book at page ten.|Lessons
+die Arbeit|die Arbeiten|work; written test|Ich fahre mit dem Rad zur Arbeit.|I cycle to work.|Work
+der Job|die Jobs|job|Neben dem Studium hat sie einen Job.|She has a job alongside her studies.|Work
+das Büro|die Büros|office|Das Büro ist im fünften Stock.|The office is on the fifth floor.|Work
+der Chef|die Chefs|boss|Mein Chef ist heute nicht da.|My boss isn't here today.|False friend: not a cook
+der Computer|die Computer|computer|Am Computer arbeite ich den ganzen Tag.|I work on the computer all day.|Work
+das Telefon|die Telefone|telephone|Das Telefon klingelt.|The telephone is ringing.|Home and work
+das Handy|die Handys|mobile phone|Mein Handy liegt noch im Auto.|My mobile is still in the car.|Not the English adjective "handy"
+die Nummer|die Nummern|number|Können Sie mir Ihre Nummer geben?|Can you give me your number?|Phone; house; size
+die E-Mail|die E-Mails|e-mail|Ich schreibe dir morgen eine E-Mail.|I'll write you an e-mail tomorrow.|Messages
+der Brief|die Briefe|letter|Der Brief ist gestern gekommen.|The letter came yesterday.|telc writing part
+die Briefmarke|die Briefmarken|stamp|Auf dem Brief fehlt eine Briefmarke.|There's no stamp on the letter.|Post
+das Internet|no plural|internet|Im Internet findet man viele Übungen.|You can find lots of exercises on the internet.|Media
+die Zeitung|die Zeitungen|newspaper|Mein Vater liest jeden Morgen Zeitung.|My father reads the newspaper every morning.|Media
+das Radio|die Radios|radio|Im Auto höre ich Radio.|I listen to the radio in the car.|Media
+das Foto|die Fotos|photo|Schickst du mir die Fotos?|Will you send me the photos?|Media
+der Bäcker|die Bäcker|baker|Der Bäcker steht um drei Uhr auf.|The baker gets up at three o'clock.|Jobs
+der Koch|die Köche|cook, chef|Der Koch kommt aus Frankreich.|The chef comes from France.|Jobs
+der Polizist|die Polizisten|police officer (m.)|Der Polizist hilft den Touristen.|The police officer helps the tourists.|Weak noun (den Polizisten)
+die Krankenschwester|die Krankenschwestern|nurse (f.)|Die Krankenschwester arbeitet nachts.|The nurse works at night.|Official job title now: Pflegefachfrau
+der Friseur|die Friseure|hairdresser|Ich habe um vier einen Termin beim Friseur.|I have an appointment at the hairdresser's at four.|Services
+arbeiten|arbeitet, arbeitete, hat gearbeitet|to work|Sie arbeitet bei einer Bank.|She works at a bank.|Work
+lernen|lernt, lernte, hat gelernt|to learn, study|Seit wann lernen Sie Deutsch?|How long have you been learning German?|Introducing yourself
+lesen|liest, las, hat gelesen|to read|Abends lese ich gern im Bett.|I like reading in bed in the evening.|Free time
+schreiben|schreibt, schrieb, hat geschrieben|to write|Schreib mir, wenn du da bist.|Write to me when you're there.|Messages
+rechnen|rechnet, rechnete, hat gerechnet|to calculate|Er kann gut rechnen.|He is good at sums.|School
+buchstabieren|buchstabiert, buchstabierte, hat buchstabiert|to spell|Buchstabieren Sie das bitte.|Please spell that.|Phone; introductions
+duschen|duscht, duschte, hat geduscht|to shower|Ich dusche immer am Morgen.|I always shower in the morning.|Daily routine
+waschen|wäscht, wusch, hat gewaschen|to wash|Kannst du die Pullover waschen?|Can you wash the jumpers?|Housework
+schlafen|schläft, schlief, hat geschlafen|to sleep|Hast du gut geschlafen?|Did you sleep well?|Daily routine
+fernsehen|sieht fern, sah fern, hat ferngesehen|to watch TV|Am Abend sehen wir manchmal fern.|We sometimes watch TV in the evening.|Free time
+spielen|spielt, spielte, hat gespielt|to play|Die Kinder spielen Karten.|The children are playing cards.|Free time
+schwimmen|schwimmt, schwamm, ist geschwommen|to swim|Ich kann nicht gut schwimmen.|I can't swim well.|Free time
+tanzen|tanzt, tanzte, hat getanzt|to dance|Auf der Hochzeit haben alle getanzt.|Everyone danced at the wedding.|Parties
+singen|singt, sang, hat gesungen|to sing|Sie singt oft unter der Dusche.|She often sings in the shower.|Free time
+spazieren gehen|geht spazieren, ging spazieren, ist spazieren gegangen|to go for a walk|Nach dem Essen gehen wir spazieren.|We're going for a walk after the meal.|Free time
+der Sport|no plural|sport|Machst du gern Sport?|Do you like doing sport?|Free time
+der Fußball|die Fußbälle|football|Sonntags spielt er Fußball.|He plays football on Sundays.|Free time
+der Ball|die Bälle|ball|Der Ball liegt unter dem Auto.|The ball is under the car.|Children; sport
+das Spiel|die Spiele|game, match|Das Spiel beginnt um drei.|The match starts at three.|Sport; children
+die Party|die Partys|party|Kommst du zu meiner Party?|Are you coming to my party?|Invitations
+das Lied|die Lieder|song|Dieses Lied kenne ich gut.|I know this song well.|Music
