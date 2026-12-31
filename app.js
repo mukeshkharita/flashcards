@@ -187,3 +187,5 @@ document.addEventListener('keydown', e => {
 });
 addEventListener('hashchange', show);
 show();
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

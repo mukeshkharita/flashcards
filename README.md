@@ -8,6 +8,8 @@ verbs their principal forms.
 - **der die das**: article practice
 - **Word list**: searchable, by topic
 
+It can be installed as an app and works offline after the first visit.
+
 Plain HTML, CSS and JavaScript, hosted with GitHub Pages.
 
 ## Add or fix words
