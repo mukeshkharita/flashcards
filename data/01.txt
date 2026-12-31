@@ -1,0 +1,126 @@
+# Person & Charakter | Person & character
+die Eigenschaft|die Eigenschaften|characteristic, trait|Geduld ist eine wichtige Eigenschaft für Lehrer.|Patience is an important trait for teachers.|Describing people
+der Charakter|die Charaktere|character, personality|Sie hat einen starken Charakter.|She has a strong character.|Describing people
+das Aussehen|no plural|appearance, looks|Das Aussehen ist mir nicht so wichtig.|Looks are not that important to me.|Describing people
+die Herkunft|die Herkünfte|origin|Bitte geben Sie Ihre Herkunft an.|Please state your origin.|Introductions and forms
+die Muttersprache|die Muttersprachen|native language|Meine Muttersprache ist Hindi.|My native language is Hindi.|Speaking part 1: introducing yourself
+der Erwachsene|die Erwachsenen|adult (m.)|Erwachsene zahlen zwölf Euro Eintritt.|Adults pay twelve euros admission.|Prices and tickets; declined like an adjective
+der Jugendliche|die Jugendlichen|teenager, young person (m.)|Viele Jugendliche treffen sich im Park.|Many teenagers meet in the park.|Texts about youth; declined like an adjective
+das Alter|die Alter|age; old age|Im Alter von sechs Jahren kam er zur Schule.|He started school at the age of six.|Talking about life stages
+die Kindheit|die Kindheiten|childhood|Ich habe meine Kindheit auf dem Land verbracht.|I spent my childhood in the countryside.|Talking about your past
+die Jugend|no plural|youth|In meiner Jugend gab es noch keine Handys.|In my youth there were no mobile phones yet.|Comparing past and present
+ehrlich|-|honest|Sei bitte ehrlich zu mir.|Please be honest with me.|Character
+zuverlässig|-|reliable|Wir suchen einen zuverlässigen Mitarbeiter.|We are looking for a reliable employee.|Character; job adverts
+geduldig|-|patient|Die Lehrerin erklärt alles sehr geduldig.|The teacher explains everything very patiently.|Character
+neugierig|-|curious|Kinder sind von Natur aus neugierig.|Children are curious by nature.|Character
+schüchtern|-|shy|Als Kind war ich sehr schüchtern.|As a child I was very shy.|Character
+selbstbewusst|-|self-confident|Sie wirkt im Gespräch sehr selbstbewusst.|She seems very self-confident in conversation.|Character; interviews
+höflich|-|polite|Er hat höflich um Hilfe gebeten.|He politely asked for help.|Manners
+unhöflich|-|impolite, rude|Es ist unhöflich, andere zu unterbrechen.|It is rude to interrupt others.|Manners; complaints
+großzügig|-|generous|Meine Tante ist sehr großzügig.|My aunt is very generous.|Character
+fleißig|-|hard-working|Die fleißigen Schüler bekamen gute Noten.|The hard-working pupils got good grades.|School and work
+faul|-|lazy|Am Sonntag bin ich gern faul.|I like being lazy on Sundays.|Character
+ernst|-|serious|Er macht ein ernstes Gesicht.|He has a serious look on his face.|Character and mood
+humorvoll|-|humorous|Ich mag humorvolle Menschen.|I like people with a sense of humour.|Describing friends
+vernünftig|-|sensible, reasonable|Das ist eine vernünftige Entscheidung.|That is a sensible decision.|Giving opinions
+hilfsbereit|-|helpful|Unsere Nachbarn sind sehr hilfsbereit.|Our neighbours are very helpful.|Describing neighbours and colleagues
+kreativ|-|creative|In diesem Beruf muss man kreativ sein.|You have to be creative in this profession.|Job adverts
+stolz|-|proud|Ich bin stolz auf meine Tochter.|I am proud of my daughter.|With auf + accusative
+mutig|-|brave|Es war mutig, die Wahrheit zu sagen.|It was brave to tell the truth.|Character
+sensibel|-|sensitive|Er ist ein sensibler Mensch.|He is a sensitive person.|False friend: not "sensible"
+sympathisch|-|likeable, nice|Die neue Kollegin ist mir sympathisch.|I like the new colleague.|First impressions; with dative
+schlank|-|slim|Der schlanke Mann links ist mein Bruder.|The slim man on the left is my brother.|Describing appearance
+ähnlich|-|similar|Die Schwestern sehen sich sehr ähnlich.|The sisters look very similar.|Comparing people and things
+aussehen|sieht aus, sah aus, hat ausgesehen|to look, appear|Du siehst heute müde aus.|You look tired today.|Describing appearance
+wirken|wirkt, wirkte, hat gewirkt|to seem; to have an effect|Das Medikament wirkt schnell.|The medicine works quickly.|Impressions; medicine
+sich verhalten|verhält sich, verhielt sich, hat sich verhalten|to behave|Er hat sich komisch verhalten.|He behaved strangely.|Describing behaviour
+das Verhalten|no plural|behaviour|Ich kann sein Verhalten nicht verstehen.|I cannot understand his behaviour.|Describing behaviour
+die Gewohnheit|die Gewohnheiten|habit|Kaffee am Morgen ist eine alte Gewohnheit.|Coffee in the morning is an old habit.|Daily life
+das Vorbild|die Vorbilder|role model|Meine Großmutter ist mein Vorbild.|My grandmother is my role model.|Talking about people you admire
+# Familie & Beziehungen | Family & relationships
+die Beziehung|die Beziehungen|relationship|Sie haben eine gute Beziehung zu ihren Eltern.|They have a good relationship with their parents.|Family and friends
+die Ehe|die Ehen|marriage|Ihre Ehe hält schon dreißig Jahre.|Their marriage has already lasted thirty years.|Family
+die Hochzeit|die Hochzeiten|wedding|Wir sind zur Hochzeit eingeladen.|We are invited to the wedding.|Invitations and letters
+das Ehepaar|die Ehepaare|married couple|Das Ehepaar wohnt im dritten Stock.|The married couple lives on the third floor.|Family
+der Verwandte|die Verwandten|relative (m.)|An Weihnachten besuchen wir unsere Verwandten.|At Christmas we visit our relatives.|Family; declined like an adjective
+der Schwager|die Schwäger|brother-in-law|Mein Schwager arbeitet bei der Post.|My brother-in-law works at the post office.|Family
+die Schwägerin|die Schwägerinnen|sister-in-law|Meine Schwägerin erwartet ein Kind.|My sister-in-law is expecting a child.|Family
+die Schwiegereltern|plural only|parents-in-law|Am Wochenende kommen meine Schwiegereltern.|My parents-in-law are coming at the weekend.|Family
+der Neffe|die Neffen|nephew|Mein Neffe wird morgen fünf.|My nephew turns five tomorrow.|Family; weak noun (den Neffen)
+die Nichte|die Nichten|niece|Ich passe heute auf meine Nichte auf.|I am looking after my niece today.|Family
+der Enkel|die Enkel|grandson, grandchild|Die Großeltern spielen mit ihren Enkeln.|The grandparents are playing with their grandchildren.|Family
+der Zwilling|die Zwillinge|twin|Die Zwillinge gehen in dieselbe Klasse.|The twins are in the same class.|Family
+die Geburt|die Geburten|birth|Herzlichen Glückwunsch zur Geburt eurer Tochter!|Congratulations on the birth of your daughter!|Congratulations; cards
+der Single|die Singles|single person|In Großstädten leben viele Singles.|Many single people live in big cities.|Texts about society
+alleinerziehend|-|single-parent|Als alleinerziehende Mutter hat sie wenig Zeit.|As a single mother she has little time.|Family; society
+ledig|-|single, unmarried|Sind Sie ledig oder verheiratet?|Are you single or married?|Official forms
+geschieden|-|divorced|Meine Eltern sind geschieden.|My parents are divorced.|Family status
+getrennt|-|separate(d)|Sie leben seit einem Jahr getrennt.|They have lived apart for a year.|Family; also paying separately
+verlobt|-|engaged|Meine Schwester ist seit Mai verlobt.|My sister has been engaged since May.|Family status
+heiraten|heiratet, heiratete, hat geheiratet|to marry, get married|Sie haben im Sommer geheiratet.|They got married in the summer.|Family
+sich scheiden lassen|lässt sich scheiden, ließ sich scheiden, hat sich scheiden lassen|to get divorced|Das Paar will sich scheiden lassen.|The couple wants to get divorced.|Family
+sich trennen|trennt sich, trennte sich, hat sich getrennt|to separate, split up|Er hat sich von seiner Freundin getrennt.|He split up with his girlfriend.|With von + dative
+sich verlieben|verliebt sich, verliebte sich, hat sich verliebt|to fall in love|Sie hat sich in einen Kollegen verliebt.|She fell in love with a colleague.|With in + accusative
+erziehen|erzieht, erzog, hat erzogen|to bring up, raise|Sie erziehen ihre Kinder zweisprachig.|They are raising their children bilingually.|Family and children
+die Erziehung|no plural|upbringing|Über Erziehung gibt es viele Meinungen.|There are many opinions about bringing up children.|Speaking part 2 topic
+aufwachsen|wächst auf, wuchs auf, ist aufgewachsen|to grow up|Ich bin in einem kleinen Dorf aufgewachsen.|I grew up in a small village.|Introducing yourself
+sich kümmern um|kümmert sich, kümmerte sich, hat sich gekümmert|to take care of|Er kümmert sich um seine kranke Mutter.|He takes care of his sick mother.|With accusative
+sich verstehen|versteht sich, verstand sich, hat sich verstanden|to get along|Ich verstehe mich gut mit meinem Bruder.|I get along well with my brother.|With mit + dative
+streiten|streitet, stritt, hat gestritten|to argue, quarrel|Die Kinder streiten den ganzen Tag.|The children argue all day long.|Conflicts
+der Streit|die Streite|argument, quarrel|Gestern gab es Streit mit den Nachbarn.|There was an argument with the neighbours yesterday.|Conflicts
+sich entschuldigen|entschuldigt sich, entschuldigte sich, hat sich entschuldigt|to apologise|Ich möchte mich für den Fehler entschuldigen.|I would like to apologise for the mistake.|Letters; with für + accusative
+verzeihen|verzeiht, verzieh, hat verziehen|to forgive|Kannst du mir noch einmal verzeihen?|Can you forgive me once more?|With dative person
+vertrauen|vertraut, vertraute, hat vertraut|to trust|Ich vertraue meinem besten Freund.|I trust my best friend.|With dative
+das Vertrauen|no plural|trust|Vertrauen ist in einer Freundschaft wichtig.|Trust is important in a friendship.|Friendship
+die Freundschaft|die Freundschaften|friendship|Unsere Freundschaft besteht seit der Schule.|Our friendship has existed since school.|Friendship
+der Bekannte|die Bekannten|acquaintance (m.)|Ein Bekannter hat mir den Tipp gegeben.|An acquaintance gave me the tip.|Social life; declined like an adjective
+kennenlernen|lernt kennen, lernte kennen, hat kennengelernt|to get to know, meet|Wo habt ihr euch kennengelernt?|Where did you meet?|Speaking part 1
+gemeinsam|-|together, common|Wir haben viele gemeinsame Interessen.|We have many interests in common.|Planning together
+gegenseitig|-|mutual(ly), each other|Wir helfen uns gegenseitig.|We help each other.|Friends and neighbours
+begleiten|begleitet, begleitete, hat begleitet|to accompany|Ich begleite dich zum Bahnhof.|I'll accompany you to the station.|Offering help
+der Haushalt|die Haushalte|household, housework|Wir teilen uns den Haushalt.|We share the housework.|Family roles
+# Gefühle | Feelings
+das Gefühl|die Gefühle|feeling|Ich habe ein gutes Gefühl bei der Sache.|I have a good feeling about it.|Expressing impressions
+die Freude|die Freuden|joy, pleasure|Dein Brief hat mir große Freude gemacht.|Your letter gave me great pleasure.|Personal letters
+die Angst|die Ängste|fear|Sie hat Angst vor Hunden.|She is afraid of dogs.|With vor + dative
+die Sorge|die Sorgen|worry|Mach dir keine Sorgen!|Don't worry!|Comforting someone
+die Trauer|no plural|grief, sadness|Nach seinem Tod war die Trauer groß.|After his death there was great sadness.|Serious occasions
+die Wut|no plural|rage, anger|Vor Wut schlug er die Tür zu.|He slammed the door in anger.|Conflicts
+der Ärger|no plural|trouble, annoyance|Ich hatte Ärger mit meinem Chef.|I had trouble with my boss.|Problems and conflicts
+das Glück|no plural|luck, happiness|Zum Glück ist nichts passiert.|Luckily nothing happened.|Everyday phrase: zum Glück
+die Hoffnung|die Hoffnungen|hope|Wir dürfen die Hoffnung nicht verlieren.|We must not lose hope.|Feelings
+die Überraschung|die Überraschungen|surprise|Die Party soll eine Überraschung sein.|The party is supposed to be a surprise.|Speaking part 3: planning a party
+die Enttäuschung|die Enttäuschungen|disappointment|Das Hotel war eine große Enttäuschung.|The hotel was a big disappointment.|Complaints and reviews
+die Laune|die Launen|mood|Heute hat er schlechte Laune.|He is in a bad mood today.|Feelings
+die Stimmung|die Stimmungen|atmosphere, mood|Auf dem Fest war die Stimmung toll.|The atmosphere at the party was great.|Events
+das Heimweh|no plural|homesickness|Im ersten Jahr hatte ich oft Heimweh.|In the first year I was often homesick.|Living abroad
+der Stress|no plural|stress|Ich habe zurzeit viel Stress bei der Arbeit.|I have a lot of stress at work at the moment.|Work and health
+enttäuscht|-|disappointed|Wir waren vom Service enttäuscht.|We were disappointed by the service.|Complaints; with von + dative
+überrascht|-|surprised|Ich war überrascht, wie gut es schmeckte.|I was surprised how good it tasted.|Reactions
+aufgeregt|-|excited, nervous|Vor der Prüfung war ich sehr aufgeregt.|I was very nervous before the exam.|Exams and events
+nervös|-|nervous|Wer nervös ist, sollte tief atmen.|If you are nervous, you should breathe deeply.|Exams
+wütend|-|furious|Der Kunde war wütend auf den Verkäufer.|The customer was furious with the salesman.|Conflicts; with auf + accusative
+eifersüchtig|-|jealous|Der Kleine ist auf seine Schwester eifersüchtig.|The little boy is jealous of his sister.|Relationships; with auf + accusative
+einsam|-|lonely|Viele ältere Menschen fühlen sich einsam.|Many elderly people feel lonely.|Texts about society
+zufrieden|-|satisfied, content|Ich bin mit meiner Arbeit zufrieden.|I am satisfied with my work.|With mit + dative
+unzufrieden|-|dissatisfied|Viele Fahrgäste sind mit der Bahn unzufrieden.|Many passengers are dissatisfied with the railway.|Complaints
+dankbar|-|grateful|Ich bin Ihnen für die Hilfe sehr dankbar.|I am very grateful to you for the help.|Formal thanks
+begeistert|-|enthusiastic, thrilled|Die Kinder waren vom Zoo begeistert.|The children were thrilled with the zoo.|Reviews; with von + dative
+peinlich|-|embarrassing|Der Fehler war mir sehr peinlich.|I was very embarrassed by the mistake.|With dative person
+traurig|-|sad|Sie ist traurig über den Abschied.|She is sad about the goodbye.|Feelings
+gelassen|-|calm, relaxed|Er bleibt auch bei Problemen gelassen.|He stays calm even when there are problems.|Character and mood
+sich freuen auf|freut sich, freute sich, hat sich gefreut|to look forward to|Ich freue mich auf deinen Besuch.|I am looking forward to your visit.|Closing a personal letter; future events
+sich freuen über|freut sich, freute sich, hat sich gefreut|to be happy about|Sie hat sich über das Geschenk gefreut.|She was happy about the present.|Things that already happened
+sich ärgern|ärgert sich, ärgerte sich, hat sich geärgert|to be annoyed|Ich ärgere mich über den Lärm.|I am annoyed about the noise.|With über + accusative
+sich aufregen|regt sich auf, regte sich auf, hat sich aufgeregt|to get upset|Reg dich nicht so auf!|Don't get so worked up!|Conflicts
+sich fürchten|fürchtet sich, fürchtete sich, hat sich gefürchtet|to be afraid|Als Kind habe ich mich vor Gewittern gefürchtet.|As a child I was afraid of thunderstorms.|With vor + dative
+sich wundern|wundert sich, wunderte sich, hat sich gewundert|to be surprised, wonder|Ich wundere mich über seine Antwort.|I am surprised at his answer.|With über + accusative
+sich langweilen|langweilt sich, langweilte sich, hat sich gelangweilt|to be bored|Im Urlaub habe ich mich nie gelangweilt.|I was never bored on holiday.|Free time
+hoffen|hofft, hoffte, hat gehofft|to hope|Ich hoffe, dass es dir gut geht.|I hope you are doing well.|Opening a personal letter
+weinen|weint, weinte, hat geweint|to cry|Beim Abschied haben alle geweint.|Everyone cried when saying goodbye.|Feelings
+lachen|lacht, lachte, hat gelacht|to laugh|Über diesen Witz lachen alle.|Everyone laughs at this joke.|With über + accusative
+lächeln|lächelt, lächelte, hat gelächelt|to smile|Die Verkäuferin lächelte freundlich.|The saleswoman smiled in a friendly way.|Feelings
+vermissen|vermisst, vermisste, hat vermisst|to miss (someone)|Ich vermisse meine Familie sehr.|I miss my family very much.|Living abroad; personal letters
+genießen|genießt, genoss, hat genossen|to enjoy|Wir haben die Ruhe am See genossen.|We enjoyed the peace by the lake.|Holidays
+träumen|träumt, träumte, hat geträumt|to dream|Er träumt von einer Reise nach Japan.|He dreams of a trip to Japan.|With von + dative
+bedauern|bedauert, bedauerte, hat bedauert|to regret|Wir bedauern, dass Sie Probleme hatten.|We regret that you had problems.|Formal letters

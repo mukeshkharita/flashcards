@@ -1,0 +1,220 @@
+# Gesundheit | Health
+die Gesundheit|no plural|health|Rauchen schadet der Gesundheit.|Smoking damages your health.|Speaking part 2 topic
+die Krankheit|die Krankheiten|illness|Die Krankheit ist nicht gefährlich.|The illness is not dangerous.|Doctor
+die Erkältung|die Erkältungen|cold|Wegen einer Erkältung bleibe ich zu Hause.|I am staying at home because of a cold.|Doctor; calling in sick
+die Grippe|die Grippen|flu|Im Februar hatten viele Kollegen Grippe.|Many colleagues had the flu in February.|Doctor
+der Husten|no plural|cough|Gegen den Husten hilft warmer Tee.|Warm tea helps against the cough.|Doctor
+der Schnupfen|no plural|runny nose, cold|Ich habe seit Tagen Schnupfen.|I have had a runny nose for days.|Doctor
+das Fieber|no plural|fever|Das Kind hat hohes Fieber.|The child has a high fever.|Doctor
+der Schmerz|die Schmerzen|pain|Wo genau haben Sie Schmerzen?|Where exactly do you have pain?|Doctor; mostly plural
+die Verletzung|die Verletzungen|injury|Zum Glück war die Verletzung nicht schlimm.|Luckily the injury was not bad.|Accidents
+die Wunde|die Wunden|wound|Die Wunde muss sauber bleiben.|The wound must stay clean.|First aid
+das Pflaster|die Pflaster|plaster|Hast du ein Pflaster? Ich habe mich geschnitten.|Have you got a plaster? I have cut myself.|First aid
+die Behandlung|die Behandlungen|treatment|Die Behandlung dauert mehrere Wochen.|The treatment takes several weeks.|Doctor
+behandeln|behandelt, behandelte, hat behandelt|to treat|Die Ärztin behandelt viele Kinder.|The doctor treats many children.|Doctor; also how you treat people
+die Untersuchung|die Untersuchungen|examination|Bitte kommen Sie nüchtern zur Untersuchung.|Please come to the examination on an empty stomach.|Doctor
+untersuchen|untersucht, untersuchte, hat untersucht|to examine|Der Arzt hat mein Knie untersucht.|The doctor examined my knee.|Doctor
+die Sprechstunde|die Sprechstunden|surgery hours, office hours|Die Sprechstunde beginnt um acht Uhr.|Surgery hours begin at eight o'clock.|Phone messages (listening part 3)
+das Wartezimmer|die Wartezimmer|waiting room|Nehmen Sie bitte im Wartezimmer Platz.|Please take a seat in the waiting room.|Doctor
+der Patient|die Patienten|patient|Der Patient darf morgen nach Hause.|The patient can go home tomorrow.|Weak noun (den Patienten)
+die Praxis|die Praxen|doctor's practice|Die Praxis ist im August geschlossen.|The practice is closed in August.|Phone messages
+die Krankenkasse|die Krankenkassen|health insurance company|Die Krankenkasse übernimmt die Kosten.|The health insurance covers the costs.|Doctor; authorities
+die Krankmeldung|die Krankmeldungen|sick note|Sie müssen die Krankmeldung heute abgeben.|You must hand in the sick note today.|Work
+das Medikament|die Medikamente|medicine|Dieses Medikament gibt es nur in der Apotheke.|This medicine is only available at the pharmacy.|Pharmacy
+die Tablette|die Tabletten|tablet, pill|Nehmen Sie dreimal täglich eine Tablette.|Take one tablet three times a day.|Pharmacy
+die Salbe|die Salben|ointment|Tragen Sie die Salbe dünn auf.|Apply a thin layer of the ointment.|Pharmacy
+die Spritze|die Spritzen|injection, syringe|Der Zahnarzt gab mir eine Spritze.|The dentist gave me an injection.|Doctor
+die Impfung|die Impfungen|vaccination|Für die Reise brauchst du eine Impfung.|You need a vaccination for the trip.|Doctor; travel
+die Operation|die Operationen|operation|Die Operation ist gut verlaufen.|The operation went well.|Hospital
+der Notfall|die Notfälle|emergency|Rufen Sie im Notfall die 112 an.|In an emergency call 112.|Safety information
+der Krankenwagen|die Krankenwagen|ambulance|Jemand hat sofort einen Krankenwagen gerufen.|Someone called an ambulance immediately.|Accidents
+die Allergie|die Allergien|allergy|Haben Sie Allergien?|Do you have any allergies?|Doctor; restaurant
+der Körper|die Körper|body|Der Körper braucht genug Schlaf.|The body needs enough sleep.|Health
+der Rücken|die Rücken|back|Mir tut der Rücken weh.|My back hurts.|Body
+der Magen|die Mägen|stomach|Kaffee ist nicht gut für meinen Magen.|Coffee is not good for my stomach.|Body
+die Haut|die Häute|skin|Sie hat eine sehr empfindliche Haut.|She has very sensitive skin.|Body
+das Blut|no plural|blood|Man hat mir Blut abgenommen.|They took a blood sample from me.|Doctor
+die Bewegung|die Bewegungen|movement, exercise|Bewegung an der frischen Luft tut gut.|Exercise in the fresh air does you good.|Health advice
+das Übergewicht|no plural|excess weight|Übergewicht kann zu Krankheiten führen.|Being overweight can lead to illnesses.|Health texts
+der Raucher|die Raucher|smoker|Für Raucher gibt es einen eigenen Bereich.|There is a separate area for smokers.|Rules and discussions
+gesund|-|healthy|Obst und Gemüse sind gesund.|Fruit and vegetables are healthy.|Health advice
+schwanger|-|pregnant|Meine Kollegin ist im fünften Monat schwanger.|My colleague is five months pregnant.|Family; doctor
+erschöpft|-|exhausted|Nach dem Umzug waren wir völlig erschöpft.|We were completely exhausted after the move.|Stress and health
+müde|-|tired|Abends bin ich oft zu müde zum Kochen.|In the evening I am often too tired to cook.|Daily life
+schwindlig|-|dizzy|Mir ist plötzlich schwindlig geworden.|I suddenly felt dizzy.|Doctor; with dative
+blind|-|blind|Der blinde Mann hat einen Hund als Hilfe.|The blind man has a dog to help him.|Society
+sich fühlen|fühlt sich, fühlte sich, hat sich gefühlt|to feel|Ich fühle mich heute nicht wohl.|I don't feel well today.|Doctor; feelings
+sich erkälten|erkältet sich, erkältete sich, hat sich erkältet|to catch a cold|Zieh eine Jacke an, sonst erkältest du dich.|Put on a jacket or you'll catch a cold.|Health
+sich verletzen|verletzt sich, verletzte sich, hat sich verletzt|to injure oneself|Beim Fußball hat er sich am Fuß verletzt.|He injured his foot playing football.|Accidents
+wehtun|tut weh, tat weh, hat wehgetan|to hurt|Seit gestern tut mir der Hals weh.|My throat has hurt since yesterday.|Doctor; with dative
+brechen|bricht, brach, hat gebrochen|to break|Sie hat sich den Arm gebrochen.|She broke her arm.|Accidents
+bluten|blutet, blutete, hat geblutet|to bleed|Dein Finger blutet ja!|Your finger is bleeding!|First aid
+husten|hustet, hustete, hat gehustet|to cough|Er hat die ganze Nacht gehustet.|He coughed all night.|Doctor
+verschreiben|verschreibt, verschrieb, hat verschrieben|to prescribe|Die Ärztin hat mir Tabletten verschrieben.|The doctor prescribed me tablets.|Doctor
+sich ausruhen|ruht sich aus, ruhte sich aus, hat sich ausgeruht|to rest|Du solltest dich heute ausruhen.|You should rest today.|Giving advice
+sich erholen|erholt sich, erholte sich, hat sich erholt|to recover, relax|Am Meer haben wir uns gut erholt.|We had a good rest by the sea.|Holidays and illness
+zunehmen|nimmt zu, nahm zu, hat zugenommen|to gain weight; to increase|Im Urlaub habe ich zwei Kilo zugenommen.|I gained two kilos on holiday.|Health; statistics
+abnehmen|nimmt ab, nahm ab, hat abgenommen|to lose weight; to decrease|Ich möchte bis zum Sommer abnehmen.|I would like to lose weight by summer.|Health; statistics
+atmen|atmet, atmete, hat geatmet|to breathe|Atmen Sie bitte tief ein und aus.|Please breathe deeply in and out.|Doctor
+aufhören|hört auf, hörte auf, hat aufgehört|to stop, quit|Er hat vor einem Jahr mit dem Rauchen aufgehört.|He quit smoking a year ago.|With mit + dative
+sterben|stirbt, starb, ist gestorben|to die|Mein Großvater ist mit neunzig gestorben.|My grandfather died at ninety.|Life events
+pflegen|pflegt, pflegte, hat gepflegt|to care for, nurse|Sie pflegt ihren kranken Vater zu Hause.|She cares for her sick father at home.|Family and health jobs
+# Arbeit & Beruf | Work & career
+der Beruf|die Berufe|profession, occupation|Was sind Sie von Beruf?|What do you do for a living?|Speaking part 1
+der Arbeitgeber|die Arbeitgeber|employer|Mein Arbeitgeber zahlt den Deutschkurs.|My employer pays for the German course.|Work
+der Arbeitnehmer|die Arbeitnehmer|employee|Arbeitnehmer haben Recht auf Urlaub.|Employees are entitled to holiday.|Work
+der Angestellte|die Angestellten|employee (m.)|Die Firma hat zwanzig Angestellte.|The company has twenty employees.|Work; declined like an adjective
+der Mitarbeiter|die Mitarbeiter|staff member, co-worker|Alle Mitarbeiter treffen sich um neun.|All staff members are meeting at nine.|Work
+der Kollege|die Kollegen|colleague (m.)|Ein Kollege hat mich nach Hause gefahren.|A colleague drove me home.|Weak noun (den Kollegen)
+der Vorgesetzte|die Vorgesetzten|superior, manager (m.)|Sprechen Sie zuerst mit Ihrem Vorgesetzten.|Speak to your superior first.|Work; declined like an adjective
+der Selbstständige|die Selbstständigen|self-employed person (m.)|Selbstständige müssen sich selbst versichern.|Self-employed people must insure themselves.|Work; declined like an adjective
+die Firma|die Firmen|company|Die Firma sucht neue Fahrer.|The company is looking for new drivers.|Work
+der Betrieb|die Betriebe|business, company|Der Betrieb gehört der Familie seit 1950.|The business has belonged to the family since 1950.|Work and training
+das Unternehmen|die Unternehmen|enterprise, company|Das Unternehmen hat Büros in zehn Ländern.|The enterprise has offices in ten countries.|Newspaper texts
+die Fabrik|die Fabriken|factory|In der Fabrik arbeitet man in drei Schichten.|People work in three shifts in the factory.|Work
+die Schicht|die Schichten|shift; layer|Diese Woche habe ich die späte Schicht.|I'm on the late shift this week.|Work
+die Arbeitszeit|die Arbeitszeiten|working hours|Flexible Arbeitszeiten sind für Eltern wichtig.|Flexible working hours are important for parents.|Job adverts
+die Teilzeit|no plural|part-time|Seit der Geburt arbeitet sie in Teilzeit.|She has worked part-time since the birth.|Job adverts
+die Vollzeit|no plural|full-time|Wir suchen eine Köchin in Vollzeit.|We are looking for a full-time cook.|Job adverts
+die Überstunde|die Überstunden|overtime hour|Letzte Woche habe ich fünf Überstunden gemacht.|I did five hours' overtime last week.|Work
+der Feierabend|die Feierabende|end of the working day|Um fünf habe ich Feierabend.|I finish work at five.|Daily life
+die Kantine|die Kantinen|canteen|Mittags essen wir in der Kantine.|We eat in the canteen at lunchtime.|Work
+die Besprechung|die Besprechungen|meeting|Die Besprechung wurde auf Dienstag verschoben.|The meeting was postponed to Tuesday.|Phone messages; office
+der Termin|die Termine|appointment|Leider muss ich den Termin absagen.|Unfortunately I have to cancel the appointment.|Phone and email
+die Aufgabe|die Aufgaben|task|Meine Aufgabe ist die Beratung der Kunden.|My task is advising the customers.|Job descriptions
+die Verantwortung|die Verantwortungen|responsibility|Sie trägt viel Verantwortung.|She bears a lot of responsibility.|Work
+die Erfahrung|die Erfahrungen|experience|Haben Sie Erfahrung in diesem Beruf?|Do you have experience in this profession?|Applications
+die Kenntnis|die Kenntnisse|knowledge, skill|Gute Kenntnisse in Englisch sind notwendig.|Good knowledge of English is necessary.|Applications; usually plural
+die Fähigkeit|die Fähigkeiten|ability|Diese Fähigkeit kann man lernen.|This ability can be learned.|Applications
+die Stelle|die Stellen|job, position|Ich interessiere mich für die Stelle als Verkäufer.|I am interested in the position as a salesman.|Applications
+die Stellenanzeige|die Stellenanzeigen|job advert|Ich habe Ihre Stellenanzeige gelesen.|I have read your job advert.|Applications
+die Bewerbung|die Bewerbungen|application|Schicken Sie Ihre Bewerbung per E-Mail.|Send your application by e-mail.|Applications
+der Bewerber|die Bewerber|applicant|Es gab über hundert Bewerber.|There were more than a hundred applicants.|Applications
+der Lebenslauf|die Lebensläufe|CV|Mein Lebenslauf ist eine Seite lang.|My CV is one page long.|Applications
+das Vorstellungsgespräch|die Vorstellungsgespräche|job interview|Morgen habe ich ein Vorstellungsgespräch.|I have a job interview tomorrow.|Applications
+das Zeugnis|die Zeugnisse|certificate, school report|Bitte legen Sie Ihre Zeugnisse bei.|Please enclose your certificates.|Applications; school
+das Gehalt|die Gehälter|salary|Das Gehalt kommt am Monatsende.|The salary comes at the end of the month.|Work; der Gehalt means content
+der Lohn|die Löhne|wage|Die Löhne sind um drei Prozent gestiegen.|Wages have risen by three per cent.|Work
+die Karriere|die Karrieren|career|Karriere ist ihr wichtiger als Freizeit.|Career is more important to her than leisure.|Discussions
+die Rente|die Renten|pension, retirement|Mein Vater geht nächstes Jahr in Rente.|My father is retiring next year.|Life stages
+der Rentner|die Rentner|pensioner|Rentner zahlen weniger Eintritt.|Pensioners pay less for admission.|Society; prices
+die Arbeitslosigkeit|no plural|unemployment|Die Arbeitslosigkeit ist leicht gesunken.|Unemployment has fallen slightly.|News
+arbeitslos|-|unemployed|Er ist seit drei Monaten arbeitslos.|He has been unemployed for three months.|Work
+das Praktikum|die Praktika|internship|Im Sommer mache ich ein Praktikum.|I am doing an internship in the summer.|Training
+die Werkstatt|die Werkstätten|workshop, garage|Das Auto steht in der Werkstatt.|The car is at the garage.|Work; car repairs
+das Werkzeug|die Werkzeuge|tool|Ohne Werkzeug kann ich das nicht reparieren.|I can't repair that without tools.|Work
+die Baufirma|die Baufirmen|construction company|Die Baufirma beginnt im März.|The construction company starts in March.|Work
+der Ingenieur|die Ingenieure|engineer|Sie arbeitet mit vielen Ingenieuren zusammen.|She works with many engineers.|Jobs
+der Beamte|die Beamten|civil servant (m.)|Der Beamte hat meinen Pass kontrolliert.|The official checked my passport.|Jobs; declined like an adjective
+sich bewerben|bewirbt sich, bewarb sich, hat sich beworben|to apply|Ich bewerbe mich um die Stelle als Kellner.|I am applying for the position as a waiter.|With um + accusative
+einstellen|stellt ein, stellte ein, hat eingestellt|to hire; to adjust|Die Firma stellt neue Leute ein.|The company is hiring new people.|Work; devices
+entlassen|entlässt, entließ, hat entlassen|to dismiss, discharge|Fünfzig Arbeiter wurden entlassen.|Fifty workers were dismissed.|News; also leaving hospital
+leiten|leitet, leitete, hat geleitet|to lead, manage|Frau Kaya leitet das Projekt.|Ms Kaya is leading the project.|Work
+erledigen|erledigt, erledigte, hat erledigt|to get done, deal with|Ich muss heute noch viel erledigen.|I still have a lot to get done today.|Daily life and work
+arbeiten als|arbeitet, arbeitete, hat gearbeitet|to work as|Früher habe ich als Kellnerin gearbeitet.|I used to work as a waitress.|Speaking part 1; no article before the job
+sich verspäten|verspätet sich, verspätete sich, hat sich verspätet|to be late|Ich verspäte mich um zehn Minuten.|I'll be ten minutes late.|Phone messages
+vereinbaren|vereinbart, vereinbarte, hat vereinbart|to arrange, agree on|Ich möchte einen Termin vereinbaren.|I would like to arrange an appointment.|Phone calls
+verschieben|verschiebt, verschob, hat verschoben|to postpone|Können wir das Treffen verschieben?|Can we postpone the meeting?|Appointments
+absagen|sagt ab, sagte ab, hat abgesagt|to cancel, call off|Der Kurs wurde kurzfristig abgesagt.|The course was cancelled at short notice.|Appointments and events
+zusagen|sagt zu, sagte zu, hat zugesagt|to accept, confirm|Die meisten Gäste haben schon zugesagt.|Most guests have already accepted.|Invitations
+vertreten|vertritt, vertrat, hat vertreten|to stand in for, represent|Wer vertritt dich im Urlaub?|Who is standing in for you while you're on holiday?|Work
+beruflich|-|professional, work-related|Ich bin beruflich oft unterwegs.|I often travel for work.|Work
+selbstständig|-|independent, self-employed|Sie hat sich vor zwei Jahren selbstständig gemacht.|She became self-employed two years ago.|Job adverts
+flexibel|-|flexible|Für die Stelle muss man flexibel sein.|You have to be flexible for the position.|Job adverts
+anstrengend|-|strenuous, exhausting|Die Arbeit ist anstrengend, aber interessant.|The work is exhausting but interesting.|Giving opinions on jobs
+abwechslungsreich|-|varied|Ich suche eine abwechslungsreiche Tätigkeit.|I am looking for varied work.|Job adverts
+die Tätigkeit|die Tätigkeiten|activity, job|Beschreiben Sie Ihre jetzige Tätigkeit.|Describe your current job.|Applications
+# Schule & Lernen | School & learning
+die Ausbildung|die Ausbildungen|vocational training|Er macht eine Ausbildung zum Bäcker.|He is training to be a baker.|Speaking part 1; with zu + dative
+der Auszubildende|die Auszubildenden|trainee, apprentice (m.)|Unsere Auszubildenden lernen drei Jahre.|Our apprentices train for three years.|Often shortened to Azubi
+das Studium|die Studien|studies, degree|Nach dem Studium ging sie ins Ausland.|After her degree she went abroad.|Education
+studieren|studiert, studierte, hat studiert|to study (at university)|Meine Tochter studiert Medizin in Bonn.|My daughter studies medicine in Bonn.|Only for university; otherwise lernen
+die Hochschule|die Hochschulen|college, university|Die Hochschule bietet auch Abendkurse an.|The college also offers evening courses.|Education
+das Gymnasium|die Gymnasien|academic secondary school|Nach der vierten Klasse ging er aufs Gymnasium.|After year four he went to grammar school.|German school system; not a gym
+die Grundschule|die Grundschulen|primary school|Die Grundschule liegt gleich um die Ecke.|The primary school is just round the corner.|German school system
+das Abitur|die Abiture|school-leaving exam for university|Mit dem Abitur kann man studieren.|With the Abitur you can go to university.|German school system
+der Abschluss|die Abschlüsse|degree, qualification|Welchen Abschluss haben Sie?|What qualification do you have?|Applications
+die Prüfung|die Prüfungen|exam|Ich habe die Prüfung bestanden!|I passed the exam!|Exams
+die Note|die Noten|grade; musical note|In Mathe hatte ich immer gute Noten.|I always had good grades in maths.|School
+das Fach|die Fächer|subject|Welches Fach magst du am liebsten?|Which subject do you like best?|School
+der Unterricht|no plural|lessons, teaching|Der Unterricht fällt morgen aus.|Lessons are cancelled tomorrow.|School
+der Stundenplan|die Stundenpläne|timetable|Der neue Stundenplan hängt an der Tür.|The new timetable is on the door.|School; der Fahrplan is for trains
+der Kurs|die Kurse|course|Der Kurs findet zweimal pro Woche statt.|The course takes place twice a week.|Course adverts
+der Teilnehmer|die Teilnehmer|participant|Der Kurs hat maximal zwölf Teilnehmer.|The course has a maximum of twelve participants.|Course adverts
+die Volkshochschule|die Volkshochschulen|adult education centre|An der Volkshochschule kann man Kochen lernen.|You can learn cooking at the adult education centre.|Often shortened to VHS; course adverts
+die Anmeldung|die Anmeldungen|registration|Die Anmeldung ist bis Ende Mai möglich.|Registration is possible until the end of May.|Courses and offices
+sich anmelden|meldet sich an, meldete sich an, hat sich angemeldet|to register, sign up|Ich habe mich zur Prüfung angemeldet.|I have registered for the exam.|With zu + dative or für + accusative
+die Weiterbildung|die Weiterbildungen|further training|Die Firma bezahlt die Weiterbildung.|The company pays for the further training.|Work and learning
+Kenntnisse auffrischen|frischt auf, frischte auf, hat aufgefrischt|to brush up one's knowledge|Ich möchte meine Kenntnisse in Französisch auffrischen.|I would like to brush up my French.|Course enquiries
+die Fremdsprache|die Fremdsprachen|foreign language|Wie viele Fremdsprachen sprichst du?|How many foreign languages do you speak?|Speaking part 1
+der Wortschatz|die Wortschätze|vocabulary|Mit Karten kann man den Wortschatz üben.|You can practise vocabulary with cards.|Language learning
+die Aussprache|die Aussprachen|pronunciation|Deine Aussprache ist schon sehr gut.|Your pronunciation is already very good.|Language learning
+die Übersetzung|die Übersetzungen|translation|Die Übersetzung ist nicht ganz richtig.|The translation is not quite right.|Language learning
+übersetzen|übersetzt, übersetzte, hat übersetzt|to translate|Kannst du mir diesen Brief übersetzen?|Can you translate this letter for me?|Language learning
+das Wörterbuch|die Wörterbücher|dictionary|In der Prüfung darf man kein Wörterbuch benutzen.|You may not use a dictionary in the exam.|Exams
+der Fehler|die Fehler|mistake|Aus Fehlern lernt man.|You learn from mistakes.|Learning
+der Fortschritt|die Fortschritte|progress|Sie macht große Fortschritte.|She is making great progress.|Learning
+das Ergebnis|die Ergebnisse|result|Das Ergebnis der Prüfung kommt per Post.|The exam result comes by post.|Exams; sports
+die Lösung|die Lösungen|solution, answer|Tragen Sie Ihre Lösungen in das Blatt ein.|Enter your answers on the sheet.|Exam instructions
+die Bedeutung|die Bedeutungen|meaning; importance|Dieses Wort hat zwei Bedeutungen.|This word has two meanings.|Language learning
+bedeuten|bedeutet, bedeutete, hat bedeutet|to mean|Was bedeutet dieses Wort?|What does this word mean?|Asking for clarification
+bestehen|besteht, bestand, hat bestanden|to pass (exam); to exist|Hoffentlich bestehe ich die Prüfung.|Hopefully I'll pass the exam.|Exams
+durchfallen|fällt durch, fiel durch, ist durchgefallen|to fail (exam)|Beim ersten Mal bin ich leider durchgefallen.|Unfortunately I failed the first time.|Exams; with durch or bei
+sich vorbereiten|bereitet sich vor, bereitete sich vor, hat sich vorbereitet|to prepare (oneself)|Wir bereiten uns auf die Prüfung vor.|We are preparing for the exam.|With auf + accusative
+teilnehmen|nimmt teil, nahm teil, hat teilgenommen|to take part|Möchtest du am Ausflug teilnehmen?|Would you like to take part in the outing?|With an + dative
+wiederholen|wiederholt, wiederholte, hat wiederholt|to repeat, revise|Könnten Sie das bitte wiederholen?|Could you repeat that, please?|Asking for clarification
+üben|übt, übte, hat geübt|to practise|Ich übe jeden Tag eine halbe Stunde.|I practise for half an hour every day.|Learning
+auswendig lernen|lernt auswendig, lernte auswendig, hat auswendig gelernt|to learn by heart|Wir mussten das Gedicht auswendig lernen.|We had to learn the poem by heart.|School
+sich konzentrieren|konzentriert sich, konzentrierte sich, hat sich konzentriert|to concentrate|Bei Lärm kann ich mich nicht konzentrieren.|I can't concentrate when it's noisy.|With auf + accusative
+sich merken|merkt sich, merkte sich, hat sich gemerkt|to memorise, remember|Namen kann ich mir schlecht merken.|I'm bad at remembering names.|With dative reflexive pronoun
+erklären|erklärt, erklärte, hat erklärt|to explain|Kannst du mir die Regel erklären?|Can you explain the rule to me?|School
+korrigieren|korrigiert, korrigierte, hat korrigiert|to correct|Die Lehrerin korrigiert unsere Briefe.|The teacher corrects our letters.|School
+abschreiben|schreibt ab, schrieb ab, hat abgeschrieben|to copy (writing)|Im Test darf man nicht abschreiben.|You are not allowed to copy in the test.|School
+ankreuzen|kreuzt an, kreuzte an, hat angekreuzt|to tick, mark with a cross|Kreuzen Sie die richtige Antwort an.|Tick the correct answer.|Exam instructions
+schriftlich|-|written, in writing|Die schriftliche Prüfung ist am Vormittag.|The written exam is in the morning.|Exams; formal rules
+mündlich|-|oral, spoken|Vor der mündlichen Prüfung bin ich nervös.|I am nervous before the oral exam.|Exams
+fließend|-|fluent(ly)|Sie spricht fließend Spanisch.|She speaks fluent Spanish.|Applications
+begabt|-|gifted, talented|Der Junge ist musikalisch sehr begabt.|The boy is very gifted musically.|School
+# Reisen | Travel
+die Reise|die Reisen|trip, journey|Die Reise nach Portugal war wunderbar.|The trip to Portugal was wonderful.|Holidays
+der Aufenthalt|die Aufenthalte|stay|Wir wünschen Ihnen einen angenehmen Aufenthalt.|We wish you a pleasant stay.|Hotels
+die Unterkunft|die Unterkünfte|accommodation|Hast du schon eine Unterkunft gefunden?|Have you found accommodation yet?|Travel planning
+die Übernachtung|die Übernachtungen|overnight stay|Eine Übernachtung kostet 70 Euro.|One night costs 70 euros.|Hotels
+übernachten|übernachtet, übernachtete, hat übernachtet|to stay overnight|Ihr könnt bei uns übernachten.|You can stay the night with us.|Invitations
+die Jugendherberge|die Jugendherbergen|youth hostel|Die Jugendherberge liegt direkt am See.|The youth hostel is right by the lake.|Travel planning
+die Ferienwohnung|die Ferienwohnungen|holiday flat|Wir haben eine Ferienwohnung an der Nordsee gemietet.|We rented a holiday flat on the North Sea.|Adverts
+die Halbpension|die Halbpensionen|half board|Das Angebot gilt mit Halbpension.|The offer includes half board.|Travel adverts
+das Reisebüro|die Reisebüros|travel agency|Ich habe die Reise im Reisebüro gebucht.|I booked the trip at the travel agency.|Travel; complaints
+der Reiseführer|die Reiseführer|guidebook; tour guide|Laut Reiseführer ist das Schloss sehenswert.|According to the guidebook, the castle is worth seeing.|Sightseeing
+die Sehenswürdigkeit|die Sehenswürdigkeiten|sight, place of interest|Welche Sehenswürdigkeiten gibt es hier?|What sights are there here?|Sightseeing
+die Besichtigungstour|die Besichtigungstouren|sightseeing tour|Die Besichtigungstour beginnt am Rathaus.|The sightseeing tour starts at the town hall.|Sightseeing
+die Führung|die Führungen|guided tour|Die nächste Führung beginnt in zehn Minuten.|The next guided tour starts in ten minutes.|Museum announcements
+der Ausflug|die Ausflüge|excursion, outing|Am Sonntag machen wir einen Ausflug.|We are going on an outing on Sunday.|Speaking part 3: planning
+das Gepäck|no plural|luggage|Mein Gepäck ist nicht angekommen.|My luggage has not arrived.|Airport; complaints
+der Koffer|die Koffer|suitcase|Ich muss noch meinen Koffer packen.|I still have to pack my suitcase.|Travel
+der Ausweis|die Ausweise|identity card|Haben Sie Ihren Ausweis dabei?|Do you have your identity card with you?|Travel and offices
+der Reisepass|die Reisepässe|passport|Mein Reisepass ist abgelaufen.|My passport has expired.|Travel
+das Visum|die Visa|visa|Für dieses Land brauchst du ein Visum.|You need a visa for this country.|Travel
+die Grenze|die Grenzen|border|An der Grenze wurden wir kontrolliert.|We were checked at the border.|Travel
+der Zoll|die Zölle|customs|Der Zoll hat unseren Koffer geöffnet.|Customs opened our suitcase.|Airport
+der Flughafen|die Flughäfen|airport|Kannst du mich vom Flughafen abholen?|Can you pick me up from the airport?|Letters and messages
+der Flug|die Flüge|flight|Der Flug hat zwei Stunden Verspätung.|The flight is two hours late.|Airport announcements
+der Abflug|die Abflüge|departure (plane)|Seien Sie zwei Stunden vor Abflug da.|Be there two hours before departure.|Airport
+die Landung|die Landungen|landing|Nach der Landung klatschten einige Passagiere.|Some passengers clapped after landing.|Airport
+der Strand|die Strände|beach|Vom Hotel sind es fünf Minuten zum Strand.|It's five minutes from the hotel to the beach.|Holidays
+die Küste|die Küsten|coast|An der Küste ist es oft windig.|It is often windy on the coast.|Holidays; weather
+die Insel|die Inseln|island|Die Insel erreicht man nur mit dem Schiff.|You can only reach the island by ship.|Holidays
+das Gebirge|die Gebirge|mountains|Im Gebirge liegt schon Schnee.|There is already snow in the mountains.|Weather; holidays
+das Ausland|no plural|foreign countries, abroad|Ich habe zwei Jahre im Ausland gelebt.|I lived abroad for two years.|Introducing yourself
+die Fremde|no plural|foreign parts, away from home|In der Fremde fand sie bald neue Freunde.|Away from home she soon found new friends.|Living abroad; literary
+das Souvenir|die Souvenirs|souvenir|Ich bringe dir ein Souvenir mit.|I'll bring you back a souvenir.|Holidays
+die Saison|die Saisons|season|Außerhalb der Saison ist es viel billiger.|It is much cheaper out of season.|Travel adverts
+buchen|bucht, buchte, hat gebucht|to book|Wir haben den Flug schon gebucht.|We have already booked the flight.|Travel
+reservieren|reserviert, reservierte, hat reserviert|to reserve|Ich möchte einen Tisch für vier Personen reservieren.|I would like to reserve a table for four.|Restaurant, hotel
+stornieren|storniert, stornierte, hat storniert|to cancel (a booking)|Kann man die Reise kostenlos stornieren?|Can the trip be cancelled free of charge?|Bookings
+verreisen|verreist, verreiste, ist verreist|to go away on a trip|Über Ostern verreisen wir.|We are going away over Easter.|Holidays
+besichtigen|besichtigt, besichtigte, hat besichtigt|to visit (a sight), view|Morgen besichtigen wir den Dom.|Tomorrow we are visiting the cathedral.|Sights only; people: besuchen
+packen|packt, packte, hat gepackt|to pack|Hast du die Badesachen gepackt?|Have you packed the swimming things?|Travel
+unterwegs|-|on the way, on the road|Wir sind schon unterwegs zu euch.|We are already on our way to you.|Phone messages
+exotisch|-|exotic|Auf dem Markt gibt es exotische Früchte.|There are exotic fruits at the market.|Travel
+sehenswert|-|worth seeing|Die Altstadt ist wirklich sehenswert.|The old town is really worth seeing.|Recommendations

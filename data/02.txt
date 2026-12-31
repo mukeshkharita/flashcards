@@ -1,0 +1,169 @@
+# Wohnen | Home & housing
+der Mieter|die Mieter|tenant|Der Mieter muss die Wohnung sauber halten.|The tenant must keep the flat clean.|Renting
+der Vermieter|die Vermieter|landlord|Ich habe den Vermieter wegen der Heizung angerufen.|I called the landlord about the heating.|Renting; complaints
+die Miete|die Mieten|rent|Die Miete ist schon wieder gestiegen.|The rent has gone up again.|Renting
+die Nebenkosten|plural only|additional costs, utilities|Die Nebenkosten betragen 150 Euro im Monat.|The additional costs are 150 euros a month.|Flat adverts
+die Kaution|die Kautionen|deposit|Die Kaution beträgt zwei Monatsmieten.|The deposit is two months' rent.|Rental contracts
+der Mietvertrag|die Mietverträge|rental contract|Bitte lesen Sie den Mietvertrag genau.|Please read the rental contract carefully.|Renting
+die Wohngemeinschaft|die Wohngemeinschaften|shared flat (WG)|Als Student wohnte er in einer Wohngemeinschaft.|As a student he lived in a shared flat.|Usually shortened to WG
+der Mitbewohner|die Mitbewohner|flatmate|Unser neuer Mitbewohner kocht sehr gut.|Our new flatmate cooks very well.|Shared flats
+der Umzug|die Umzüge|move (house)|Könntest du mir beim Umzug helfen?|Could you help me with the move?|Letters: asking for help
+umziehen|zieht um, zog um, ist umgezogen|to move house|Nächsten Monat ziehen wir nach Köln um.|We are moving to Cologne next month.|Perfect tense with sein
+einziehen|zieht ein, zog ein, ist eingezogen|to move in|Wann können wir einziehen?|When can we move in?|Renting
+ausziehen|zieht aus, zog aus, ist ausgezogen|to move out|Mit zwanzig bin ich zu Hause ausgezogen.|I moved out of home at twenty.|Renting; with hat: to undress
+kündigen|kündigt, kündigte, hat gekündigt|to give notice, cancel|Ich möchte meine Wohnung zum 1. Mai kündigen.|I would like to give notice on my flat as of 1 May.|Flats, jobs and contracts
+die Kündigung|die Kündigungen|notice, termination|Die Kündigung muss schriftlich erfolgen.|Notice must be given in writing.|Formal letters
+vermieten|vermietet, vermietete, hat vermietet|to rent out, let|Sie vermietet ein Zimmer an Studenten.|She rents out a room to students.|The owner does this
+mieten|mietet, mietete, hat gemietet|to rent|Für den Urlaub mieten wir ein Haus.|We are renting a house for the holiday.|The tenant does this
+die Besichtigung|die Besichtigungen|viewing, tour|Die Besichtigung ist am Freitag um 17 Uhr.|The viewing is on Friday at 5 pm.|Flat hunting
+der Makler|die Makler|estate agent|Der Makler zeigt uns heute zwei Häuser.|The estate agent is showing us two houses today.|Flat hunting
+die Lage|die Lagen|location; situation|Die Wohnung hat eine sehr zentrale Lage.|The flat is in a very central location.|Flat adverts
+die Umgebung|die Umgebungen|surroundings|In der Umgebung gibt es viele Geschäfte.|There are many shops in the surrounding area.|Describing where you live
+das Erdgeschoss|die Erdgeschosse|ground floor|Die Praxis ist im Erdgeschoss.|The surgery is on the ground floor.|Buildings and directions
+das Stockwerk|die Stockwerke|floor, storey|Das Gebäude hat acht Stockwerke.|The building has eight storeys.|Buildings
+der Dachboden|die Dachböden|attic|Die alten Möbel stehen auf dem Dachboden.|The old furniture is in the attic.|Buildings
+der Keller|die Keller|cellar, basement|Die Fahrräder stehen im Keller.|The bicycles are in the cellar.|Buildings
+der Aufzug|die Aufzüge|lift, elevator|Der Aufzug ist leider außer Betrieb.|Unfortunately the lift is out of order.|Announcements and signs
+der Hof|die Höfe|courtyard, yard|Die Kinder spielen im Hof.|The children are playing in the courtyard.|Buildings
+das Dach|die Dächer|roof|Auf dem Dach sitzt eine Katze.|A cat is sitting on the roof.|Buildings
+der Boden|die Böden|floor, ground|Der Boden ist noch nass.|The floor is still wet.|Home
+die Decke|die Decken|ceiling; blanket|Die Decke im Altbau ist sehr hoch.|The ceiling in the old building is very high.|Two meanings: ceiling, blanket
+die Heizung|die Heizungen|heating|Seit gestern funktioniert die Heizung nicht.|The heating has not worked since yesterday.|Complaints to the landlord
+die Einrichtung|die Einrichtungen|furnishings; institution|Die Einrichtung ist modern und hell.|The furnishings are modern and bright.|Describing rooms
+das Möbelstück|die Möbelstücke|piece of furniture|Dieses Möbelstück gehörte meinem Opa.|This piece of furniture belonged to my grandpa.|Home
+das Regal|die Regale|shelf|Stell die Bücher bitte ins Regal.|Please put the books on the shelf.|Home
+der Teppich|die Teppiche|carpet, rug|Der rote Teppich passt gut ins Wohnzimmer.|The red rug goes well in the living room.|Home
+der Vorhang|die Vorhänge|curtain|Kannst du die Vorhänge zuziehen?|Can you draw the curtains?|Home
+die Steckdose|die Steckdosen|socket, power outlet|Neben dem Bett fehlt eine Steckdose.|There is no socket next to the bed.|Home; hotel
+die Waschmaschine|die Waschmaschinen|washing machine|Die Waschmaschine ist schon wieder kaputt.|The washing machine is broken again.|Household appliances
+der Geschirrspüler|die Geschirrspüler|dishwasher|Räumst du bitte den Geschirrspüler aus?|Would you empty the dishwasher, please?|Household appliances
+der Müll|no plural|rubbish, waste|Wer bringt heute den Müll raus?|Who is taking out the rubbish today?|Housework; environment
+die Hausordnung|die Hausordnungen|house rules|Laut Hausordnung ist ab 22 Uhr Ruhe.|According to the house rules, it is quiet from 10 pm.|Living in a block of flats
+der Lärm|no plural|noise|Der Lärm von der Baustelle stört uns.|The noise from the building site bothers us.|Complaints
+die Baustelle|die Baustellen|building site, roadworks|Wegen der Baustelle ist die Straße gesperrt.|The road is closed because of the roadworks.|Traffic; complaints
+die Nachbarschaft|die Nachbarschaften|neighbourhood|In unserer Nachbarschaft kennt jeder jeden.|In our neighbourhood everyone knows everyone.|Describing where you live
+renovieren|renoviert, renovierte, hat renoviert|to renovate|Wir müssen das Bad renovieren.|We have to renovate the bathroom.|Home
+einrichten|richtet ein, richtete ein, hat eingerichtet|to furnish, set up|Sie hat ihr Zimmer gemütlich eingerichtet.|She has furnished her room cosily.|Home; also devices
+aufräumen|räumt auf, räumte auf, hat aufgeräumt|to tidy up|Räum bitte dein Zimmer auf!|Please tidy your room!|Housework
+putzen|putzt, putzte, hat geputzt|to clean|Samstags putze ich die Wohnung.|I clean the flat on Saturdays.|Housework
+bügeln|bügelt, bügelte, hat gebügelt|to iron|Ich muss noch zwei Hemden bügeln.|I still have to iron two shirts.|Housework
+heizen|heizt, heizte, hat geheizt|to heat|Im Winter heizen wir mit Gas.|In winter we heat with gas.|Energy costs
+gemütlich|-|cosy, comfortable|Das kleine Café ist sehr gemütlich.|The small café is very cosy.|Describing places
+möbliert|-|furnished|Ich suche ein möbliertes Zimmer.|I am looking for a furnished room.|Flat adverts
+geräumig|-|spacious|Die Küche ist hell und geräumig.|The kitchen is bright and spacious.|Flat adverts
+ruhig|-|quiet, calm|Wir wohnen in einer ruhigen Straße.|We live on a quiet street.|Flat adverts
+# Essen & Trinken | Food & drink
+das Lebensmittel|die Lebensmittel|food, groceries|Lebensmittel sind teurer geworden.|Groceries have become more expensive.|Mostly plural; shopping
+die Ernährung|no plural|nutrition, diet|Eine gesunde Ernährung ist wichtig.|A healthy diet is important.|Speaking part 2 topic
+sich ernähren|ernährt sich, ernährte sich, hat sich ernährt|to eat, have a diet|Sie ernährt sich seit Jahren vegetarisch.|She has eaten a vegetarian diet for years.|Health and diet
+das Gericht|die Gerichte|dish; court|Mein Lieblingsgericht ist Linsensuppe.|My favourite dish is lentil soup.|Two meanings: dish, court of law
+die Mahlzeit|die Mahlzeiten|meal|Nehmen Sie die Tabletten nach den Mahlzeiten.|Take the tablets after meals.|Food and medicine
+die Vorspeise|die Vorspeisen|starter|Als Vorspeise nehme ich einen Salat.|I'll have a salad as a starter.|Restaurant
+die Nachspeise|die Nachspeisen|dessert|Zur Nachspeise gibt es Eis.|There is ice cream for dessert.|Restaurant
+die Beilage|die Beilagen|side dish|Als Beilage können Sie Reis oder Kartoffeln wählen.|You can choose rice or potatoes as a side.|Restaurant
+die Spezialität|die Spezialitäten|speciality|Fisch ist eine Spezialität dieser Region.|Fish is a speciality of this region.|Travel; restaurant
+das Rezept|die Rezepte|recipe; prescription|Kannst du mir das Rezept für den Kuchen schicken?|Can you send me the recipe for the cake?|Two meanings: cooking, doctor
+die Zutat|die Zutaten|ingredient|Für die Suppe brauchen wir nur fünf Zutaten.|We need only five ingredients for the soup.|Cooking
+das Gewürz|die Gewürze|spice|In diesem Laden gibt es Gewürze aus aller Welt.|This shop has spices from all over the world.|Cooking
+der Geschmack|die Geschmäcker|taste, flavour|Der Geschmack erinnert mich an zu Hause.|The taste reminds me of home.|Food; also personal taste
+der Imbiss|die Imbisse|snack; snack bar|Am Bahnhof gibt es einen kleinen Imbiss.|There is a small snack bar at the station.|Eating out
+die Bedienung|die Bedienungen|service; waiter|Die Bedienung war freundlich und schnell.|The service was friendly and quick.|Reviews and complaints
+das Trinkgeld|die Trinkgelder|tip|Wie viel Trinkgeld gibt man in Deutschland?|How much do you tip in Germany?|Restaurant; customs
+die Rechnung|die Rechnungen|bill, invoice|Könnten wir bitte die Rechnung bekommen?|Could we have the bill, please?|Restaurant; purchases
+der Vegetarier|die Vegetarier|vegetarian|Gibt es auch etwas für Vegetarier?|Is there something for vegetarians too?|Restaurant; planning a party
+das Getränk|die Getränke|drink|Wer kümmert sich um die Getränke?|Who is taking care of the drinks?|Speaking part 3: planning
+der Hunger|no plural|hunger|Nach dem Sport habe ich immer Hunger.|I am always hungry after sport.|Food
+der Durst|no plural|thirst|Hast du Durst? Hier ist Wasser.|Are you thirsty? Here is some water.|Food
+der Kühlschrank|die Kühlschränke|refrigerator|Die Milch steht im Kühlschrank.|The milk is in the fridge.|Kitchen
+der Herd|die Herde|cooker, stove|Hast du den Herd ausgemacht?|Did you switch off the cooker?|Kitchen
+der Topf|die Töpfe|pot, saucepan|Der Topf ist noch heiß.|The pot is still hot.|Kitchen
+die Pfanne|die Pfannen|frying pan|Braten Sie die Zwiebeln in der Pfanne.|Fry the onions in the pan.|Kitchen
+das Geschirr|no plural|dishes, crockery|Wer spült heute das Geschirr?|Who is washing the dishes today?|Housework
+das Besteck|die Bestecke|cutlery|Das Besteck liegt schon auf dem Tisch.|The cutlery is already on the table.|Kitchen
+braten|brät, briet, hat gebraten|to fry, roast|Er brät das Fleisch in Öl.|He fries the meat in oil.|Cooking
+backen|backt, backte, hat gebacken|to bake|Ich backe einen Kuchen für die Feier.|I am baking a cake for the party.|Planning a party
+schneiden|schneidet, schnitt, hat geschnitten|to cut|Schneide das Gemüse in kleine Stücke.|Cut the vegetables into small pieces.|Cooking
+probieren|probiert, probierte, hat probiert|to try, taste|Möchten Sie den Käse probieren?|Would you like to try the cheese?|Food and shopping
+zubereiten|bereitet zu, bereitete zu, hat zubereitet|to prepare (food)|Das Essen wird frisch zubereitet.|The food is freshly prepared.|Cooking
+schmecken|schmeckt, schmeckte, hat geschmeckt|to taste (good)|Hat es Ihnen geschmeckt?|Did you enjoy your meal?|Restaurant; with dative person
+bestellen|bestellt, bestellte, hat bestellt|to order|Ich habe die Schuhe im Internet bestellt.|I ordered the shoes on the internet.|Restaurant and shopping
+verzichten|verzichtet, verzichtete, hat verzichtet|to do without|Ich verzichte seit einem Monat auf Zucker.|I have gone without sugar for a month.|With auf + accusative
+satt|-|full (after eating)|Danke, ich bin schon satt.|Thank you, I am already full.|Meals
+scharf|-|spicy; sharp|Das Curry ist mir zu scharf.|The curry is too spicy for me.|Food; knives
+sauer|-|sour; angry|Die Milch ist sauer geworden.|The milk has gone sour.|Food; informal: angry
+roh|-|raw|Rohes Fleisch gehört in den Kühlschrank.|Raw meat belongs in the fridge.|Food
+frisch|-|fresh|Auf dem Markt ist das Obst frischer.|The fruit is fresher at the market.|Shopping
+haltbar|-|having a shelf life, non-perishable|Der Joghurt ist noch eine Woche haltbar.|The yoghurt will keep for another week.|Food labels
+# Einkaufen & Dienstleistungen | Shopping & services
+das Angebot|die Angebote|offer|Diese Woche gibt es tolle Angebote.|There are great offers this week.|Adverts (reading part 3)
+der Rabatt|die Rabatte|discount|Studenten bekommen zehn Prozent Rabatt.|Students get a ten per cent discount.|Adverts
+der Sonderpreis|die Sonderpreise|special price|Das Sofa gibt es heute zum Sonderpreis.|The sofa is available at a special price today.|Shop announcements (listening)
+die Quittung|die Quittungen|receipt|Ohne Quittung können Sie nichts umtauschen.|You cannot exchange anything without a receipt.|Shopping
+der Kassenbon|die Kassenbons|till receipt|Heben Sie den Kassenbon gut auf.|Keep the till receipt safe.|Shopping
+die Garantie|die Garantien|guarantee, warranty|Auf das Gerät haben Sie zwei Jahre Garantie.|You have a two-year guarantee on the device.|Shopping; complaints
+die Reklamation|die Reklamationen|complaint (about goods)|Für Reklamationen gehen Sie bitte in den ersten Stock.|For complaints please go to the first floor.|Complaints
+reklamieren|reklamiert, reklamierte, hat reklamiert|to complain about (goods)|Ich möchte diese Kaffeemaschine reklamieren.|I would like to return this faulty coffee machine.|Complaints
+umtauschen|tauscht um, tauschte um, hat umgetauscht|to exchange|Kann ich die Hose umtauschen?|Can I exchange the trousers?|Shopping
+zurückgeben|gibt zurück, gab zurück, hat zurückgegeben|to give back, return|Ich muss das Buch bis Montag zurückgeben.|I have to return the book by Monday.|Shopping; library
+anprobieren|probiert an, probierte an, hat anprobiert|to try on|Darf ich das Kleid anprobieren?|May I try on the dress?|Clothes shopping
+die Umkleidekabine|die Umkleidekabinen|changing room|Die Umkleidekabinen sind hinten links.|The changing rooms are at the back on the left.|Clothes shopping
+die Größe|die Größen|size; height|Haben Sie das Hemd eine Größe größer?|Do you have the shirt one size bigger?|Clothes shopping
+die Ware|die Waren|goods, merchandise|Die Ware ist beschädigt angekommen.|The goods arrived damaged.|Complaint letters
+die Lieferung|die Lieferungen|delivery|Die Lieferung dauert drei bis fünf Tage.|Delivery takes three to five days.|Online shopping
+liefern|liefert, lieferte, hat geliefert|to deliver|Wir liefern direkt zu Ihnen nach Hause.|We deliver directly to your home.|Adverts
+das Paket|die Pakete|parcel|Der Nachbar hat mein Paket angenommen.|The neighbour accepted my parcel.|Post
+der Versand|no plural|shipping, dispatch|Der Versand ist ab 50 Euro kostenlos.|Shipping is free from 50 euros.|Online shopping
+der Kunde|die Kunden|customer|Der Kunde möchte sein Geld zurück.|The customer wants his money back.|Weak noun (den Kunden)
+der Kundendienst|die Kundendienste|customer service|Rufen Sie bitte unseren Kundendienst an.|Please call our customer service.|Complaints; phone messages
+die Auswahl|die Auswahlen|selection, choice|Der Laden hat eine große Auswahl an Schuhen.|The shop has a large selection of shoes.|Adverts
+die Qualität|die Qualitäten|quality|Gute Qualität hat ihren Preis.|Good quality comes at a price.|Shopping
+der Flohmarkt|die Flohmärkte|flea market|Die Lampe habe ich auf dem Flohmarkt gefunden.|I found the lamp at the flea market.|Free time and shopping
+die Abteilung|die Abteilungen|department|Die Abteilung für Bücher ist im zweiten Stock.|The book department is on the second floor.|Department stores; companies
+die Kasse|die Kassen|checkout, till|An der Kasse war eine lange Schlange.|There was a long queue at the checkout.|Shopping
+die Schlange|die Schlangen|queue; snake|Wir standen eine Stunde in der Schlange.|We stood in the queue for an hour.|Two meanings: queue, snake
+das Schaufenster|die Schaufenster|shop window|Der Mantel im Schaufenster gefällt mir.|I like the coat in the shop window.|Shopping
+die Öffnungszeit|die Öffnungszeiten|opening time|Die Öffnungszeiten stehen an der Tür.|The opening times are on the door.|Usually plural
+die Reparatur|die Reparaturen|repair|Die Reparatur kostet mehr als ein neues Gerät.|The repair costs more than a new device.|Services
+reparieren|repariert, reparierte, hat repariert|to repair|Können Sie das bis morgen reparieren?|Can you repair that by tomorrow?|Services
+das Gerät|die Geräte|device, appliance|Schalten Sie das Gerät nach Gebrauch aus.|Switch the device off after use.|Instructions
+die Gebrauchsanweisung|die Gebrauchsanweisungen|instructions for use|Lesen Sie zuerst die Gebrauchsanweisung.|Read the instructions for use first.|Reading short texts
+der Handwerker|die Handwerker|tradesman, craftsman|Morgen kommt der Handwerker wegen der Tür.|The tradesman is coming about the door tomorrow.|Services
+sich beschweren|beschwert sich, beschwerte sich, hat sich beschwert|to complain|Er hat sich beim Chef über den Service beschwert.|He complained to the boss about the service.|With bei + dative, über + accusative
+die Beschwerde|die Beschwerden|complaint; ailment|Ich habe eine Beschwerde an die Firma geschrieben.|I wrote a complaint to the company.|Formal letters
+sparen|spart, sparte, hat gespart|to save (money)|Wir sparen für ein neues Auto.|We are saving for a new car.|With für + accusative
+ausgeben|gibt aus, gab aus, hat ausgegeben|to spend (money)|Sie gibt viel Geld für Kleidung aus.|She spends a lot of money on clothes.|With für + accusative
+preiswert|-|good value, inexpensive|Hier kann man preiswert essen.|You can eat here at good prices.|Adverts
+kostenlos|-|free of charge|Der Eintritt ist für Kinder kostenlos.|Admission is free for children.|Adverts
+gebraucht|-|used, second-hand|Ich habe ein gebrauchtes Fahrrad gekauft.|I bought a second-hand bicycle.|Small ads
+defekt|-|defective|Das Gerät war von Anfang an defekt.|The device was defective from the start.|Complaint letters
+beschädigt|-|damaged|Das Paket ist beschädigt angekommen.|The parcel arrived damaged.|Complaint letters
+ausverkauft|-|sold out|Das Konzert ist leider ausverkauft.|Unfortunately the concert is sold out.|Tickets and shopping
+passen|passt, passte, hat gepasst|to fit, suit|Passt dir Samstag um acht?|Does Saturday at eight suit you?|Clothes; arranging appointments
+# Geld & Bank | Money & banking
+das Konto|die Konten|account|Ich möchte ein Konto eröffnen.|I would like to open an account.|Bank
+die Überweisung|die Überweisungen|bank transfer|Die Überweisung dauert einen Tag.|The transfer takes one day.|Bank
+überweisen|überweist, überwies, hat überwiesen|to transfer|Bitte überweisen Sie den Betrag bis Freitag.|Please transfer the amount by Friday.|Bills and bank
+abheben|hebt ab, hob ab, hat abgehoben|to withdraw|Ich muss noch Geld abheben.|I still have to withdraw money.|Bank
+einzahlen|zahlt ein, zahlte ein, hat eingezahlt|to pay in, deposit|Sie hat 200 Euro auf ihr Konto eingezahlt.|She paid 200 euros into her account.|Bank
+der Geldautomat|die Geldautomaten|cash machine|Wo ist der nächste Geldautomat?|Where is the nearest cash machine?|Travel and bank
+das Bargeld|no plural|cash|Hier können Sie nur mit Bargeld zahlen.|You can only pay with cash here.|Paying
+bar|-|in cash|Zahlen Sie bar oder mit Karte?|Are you paying in cash or by card?|Paying
+der Betrag|die Beträge|amount|Der Betrag steht unten auf der Rechnung.|The amount is at the bottom of the bill.|Bills
+die Gebühr|die Gebühren|fee|Für die Anmeldung zahlt man eine Gebühr.|You pay a fee for registration.|Courses and authorities
+die Schulden|plural only|debts|Er hat endlich seine Schulden bezahlt.|He has finally paid his debts.|Money problems
+der Kredit|die Kredite|loan, credit|Für das Haus haben sie einen Kredit aufgenommen.|They took out a loan for the house.|Bank
+die Zinsen|plural only|interest|Die Zinsen sind zurzeit niedrig.|Interest rates are low at the moment.|Bank
+die Steuer|die Steuern|tax|Jeder Arbeitnehmer zahlt Steuern.|Every employee pays taxes.|Work; das Steuer means steering wheel
+das Einkommen|die Einkommen|income|Sie hat ein regelmäßiges Einkommen.|She has a regular income.|Work and money
+die Kosten|plural only|costs|Wir teilen uns die Kosten.|We share the costs.|Speaking part 3: planning
+die Ausgabe|die Ausgaben|expense; edition|Unsere Ausgaben sind höher als geplant.|Our expenses are higher than planned.|Money; newspapers
+die Versicherung|die Versicherungen|insurance|Die Versicherung zahlt den Schaden.|The insurance pays for the damage.|Accidents and contracts
+der Vertrag|die Verträge|contract|Beide Seiten haben den Vertrag unterschrieben.|Both sides signed the contract.|Work, phone, flat
+die Unterschrift|die Unterschriften|signature|Hier fehlt noch Ihre Unterschrift.|Your signature is still missing here.|Forms
+leihen|leiht, lieh, hat geliehen|to lend, borrow|Kannst du mir bis morgen zehn Euro leihen?|Can you lend me ten euros until tomorrow?|Asking a favour
+verdienen|verdient, verdiente, hat verdient|to earn; to deserve|Als Koch verdient er nicht viel.|As a cook he does not earn much.|Work
+sich leisten|leistet sich, leistete sich, hat sich geleistet|to afford|Das kann ich mir nicht leisten.|I can't afford that.|With dative reflexive pronoun
+kosten|kostet, kostete, hat gekostet|to cost; to taste|Der Kurs kostet 90 Euro.|The course costs 90 euros.|Prices
+arm|-|poor|Viele arme Familien brauchen Unterstützung.|Many poor families need support.|Society
+reich|-|rich|Er ist durch das Internet reich geworden.|He became rich through the internet.|Society
+finanziell|-|financial|Meine Eltern unterstützen mich finanziell.|My parents support me financially.|Money and studies

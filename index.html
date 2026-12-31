@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B1 Wortschatz: German flashcards for telc B1</title>
+<meta name="description" content="German B1 vocabulary with articles, plurals, example sentences and English meanings, as flashcards. For telc Deutsch B1 preparation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2323303b'/><text x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='white'>B1</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>B1 Wortschatz</h1>
+  <nav aria-label="Sections">
+    <a href="#cards">Flashcards</a>
+    <a href="#articles">der die das</a>
+    <a href="#list">Word list</a>
+  </nav>
+</header>
+<main>
+  <div class="filters">
+    <label>Topic <select id="topic"></select></label>
+    <label data-for="cards">Show first
+      <select id="dir"><option value="de">German</option><option value="en">English</option></select>
+    </label>
+    <label data-for="list" class="grow">Search
+      <input id="search" type="search" placeholder="German or English" autocomplete="off">
+    </label>
+  </div>
+
+  <section data-view="cards" aria-label="Flashcards">
+    <div id="card-area"></div>
+  </section>
+  <section data-view="articles" aria-label="Article practice">
+    <div id="article-area"></div>
+  </section>
+  <section data-view="list" aria-label="Word list">
+    <p id="count" class="muted" role="status"></p>
+    <div id="list"></div>
+  </section>
+</main>
+<footer>
+  <p>Independent study aid for the telc Deutsch B1 exam, not affiliated with telc. Your progress is saved only in this browser.
+  <button id="reset" class="link">Reset progress</button></p>
+</footer>
+<noscript>This site needs JavaScript.</noscript>
+<script src="vocab.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

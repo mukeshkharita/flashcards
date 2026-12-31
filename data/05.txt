@@ -1,0 +1,236 @@
+# Kleidung & Dinge | Clothes & objects
+die Kleidung|no plural|clothing|Nehmen Sie warme Kleidung mit.|Take warm clothing with you.|Travel advice
+der Anzug|die Anzüge|suit|Zum Gespräch trug er einen Anzug.|He wore a suit to the interview.|Clothes
+der Mantel|die Mäntel|coat|Der Mantel hängt an der Garderobe.|The coat is hanging in the cloakroom.|Clothes
+der Gürtel|die Gürtel|belt|Ohne Gürtel rutscht die Hose.|Without a belt the trousers slip down.|Clothes
+der Handschuh|die Handschuhe|glove|Ich habe einen Handschuh verloren.|I have lost a glove.|Lost property
+der Stiefel|die Stiefel|boot|Für den Schnee brauchst du Stiefel.|You need boots for the snow.|Clothes
+der Schmuck|no plural|jewellery|Sie trägt selten Schmuck.|She rarely wears jewellery.|Presents
+der Ring|die Ringe|ring|Der Ring ist aus Gold.|The ring is made of gold.|Jewellery
+die Brille|die Brillen|glasses|Ohne Brille kann ich nichts lesen.|I can't read anything without glasses.|Singular in German
+der Stoff|die Stoffe|fabric, material|Der Stoff fühlt sich weich an.|The fabric feels soft.|Clothes
+die Baumwolle|no plural|cotton|Das Hemd ist aus Baumwolle.|The shirt is made of cotton.|Materials
+das Leder|die Leder|leather|Schuhe aus Leder halten länger.|Leather shoes last longer.|Materials
+der Schlüssel|die Schlüssel|key|Der Schlüssel liegt beim Nachbarn.|The key is at the neighbour's.|Daily life
+der Gegenstand|die Gegenstände|object, item|Bitte lassen Sie keine Gegenstände zurück.|Please do not leave any items behind.|Announcements
+das Fundbüro|die Fundbüros|lost property office|Fragen Sie doch mal im Fundbüro.|Why don't you ask at the lost property office?|Lost property
+die Schachtel|die Schachteln|box, packet|In der Schachtel sind alte Fotos.|There are old photos in the box.|Objects
+das Spielzeug|die Spielzeuge|toy|Überall liegt Spielzeug herum.|There are toys lying around everywhere.|Children
+modisch|-|fashionable|Sie ist immer modisch gekleidet.|She is always fashionably dressed.|Clothes
+eng|-|tight, narrow|Die Schuhe sind mir zu eng.|The shoes are too tight for me.|Clothes; streets
+bequem|-|comfortable|Dieser Stuhl ist sehr bequem.|This chair is very comfortable.|Clothes and furniture
+anziehen|zieht an, zog an, hat angezogen|to put on; to dress|Was soll ich zur Party anziehen?|What should I wear to the party?|Clothes
+tragen|trägt, trug, hat getragen|to wear; to carry|Kannst du die Tasche tragen?|Can you carry the bag?|Clothes; luggage
+# Meinung & Diskussion | Opinions & discussion
+die Meinung|die Meinungen|opinion|Meiner Meinung nach ist das falsch.|In my opinion that is wrong.|Speaking part 2; verb comes second
+der Vorteil|die Vorteile|advantage|Ein großer Vorteil ist der niedrige Preis.|A big advantage is the low price.|Speaking part 2
+der Nachteil|die Nachteile|disadvantage|Das hat Vorteile und Nachteile.|That has advantages and disadvantages.|Speaking part 2
+der Grund|die Gründe|reason|Aus diesem Grund bin ich dagegen.|For this reason I am against it.|Giving reasons
+die Ursache|die Ursachen|cause|Die Ursache des Feuers ist unklar.|The cause of the fire is unclear.|News
+die Folge|die Folgen|consequence; episode|Stress kann schlimme Folgen haben.|Stress can have bad consequences.|Discussions; TV series
+das Argument|die Argumente|argument (reason)|Das ist ein gutes Argument.|That's a good argument.|Discussions; a quarrel is der Streit
+das Thema|die Themen|topic|Das Thema interessiert mich sehr.|The topic interests me a lot.|Speaking part 2
+das Beispiel|die Beispiele|example|Ich möchte ein Beispiel nennen.|I would like to give an example.|Speaking part 2
+der Vorschlag|die Vorschläge|suggestion|Ich habe einen Vorschlag.|I have a suggestion.|Speaking part 3
+vorschlagen|schlägt vor, schlug vor, hat vorgeschlagen|to suggest|Ich schlage vor, dass wir grillen.|I suggest that we have a barbecue.|Speaking part 3
+der Rat|die Ratschläge|advice|Kannst du mir einen Rat geben?|Can you give me some advice?|Letters: asking for advice
+raten|rät, riet, hat geraten|to advise; to guess|Ich rate dir, früh zu buchen.|I advise you to book early.|With dative person
+empfehlen|empfiehlt, empfahl, hat empfohlen|to recommend|Welches Restaurant können Sie empfehlen?|Which restaurant can you recommend?|Travel; letters
+die Empfehlung|die Empfehlungen|recommendation|Danke für die gute Empfehlung!|Thanks for the good recommendation!|Travel; services
+die Entscheidung|die Entscheidungen|decision|Das war keine leichte Entscheidung.|That was not an easy decision.|With treffen: eine Entscheidung treffen
+sich entscheiden|entscheidet sich, entschied sich, hat sich entschieden|to decide|Ich habe mich für das blaue Kleid entschieden.|I decided on the blue dress.|With für + accusative
+entscheiden|entscheidet, entschied, hat entschieden|to decide (a matter)|Das müssen Sie selbst entscheiden.|You have to decide that yourself.|Discussions
+sich entschließen|entschließt sich, entschloss sich, hat sich entschlossen|to make up one's mind|Sie hat sich zu einem Umzug entschlossen.|She has made up her mind to move.|With zu + dative
+der Zweifel|die Zweifel|doubt|Ich habe Zweifel an diesem Plan.|I have doubts about this plan.|With an + dative
+bezweifeln|bezweifelt, bezweifelte, hat bezweifelt|to doubt|Ich bezweifle, dass das stimmt.|I doubt that is true.|Disagreeing
+der Kompromiss|die Kompromisse|compromise|Am Ende fanden wir einen Kompromiss.|In the end we found a compromise.|Speaking part 3
+die Möglichkeit|die Möglichkeiten|possibility, opportunity|Es gibt noch eine andere Möglichkeit.|There is another possibility.|Suggestions
+die Gelegenheit|die Gelegenheiten|opportunity, occasion|Ich nutze die Gelegenheit gern.|I'm glad to take the opportunity.|Letters
+die Schwierigkeit|die Schwierigkeiten|difficulty|Am Anfang hatte ich Schwierigkeiten mit der Sprache.|At first I had difficulties with the language.|Living abroad
+die Diskussion|die Diskussionen|discussion|Nach dem Film gab es eine Diskussion.|There was a discussion after the film.|Speaking part 2
+diskutieren|diskutiert, diskutierte, hat diskutiert|to discuss|Darüber haben wir lange diskutiert.|We discussed that for a long time.|With über + accusative
+meinen|meint, meinte, hat gemeint|to think; to mean|Was meinst du dazu?|What do you think about it?|Asking for opinions
+glauben|glaubt, glaubte, hat geglaubt|to believe, think|Ich glaube, dass er recht hat.|I believe he is right.|Giving opinions
+finden|findet, fand, hat gefunden|to find; to think|Ich finde die Idee gut.|I think the idea is good.|Giving opinions
+halten von|hält, hielt, hat gehalten|to think of|Was hältst du von meinem Vorschlag?|What do you think of my suggestion?|Speaking part 3
+zustimmen|stimmt zu, stimmte zu, hat zugestimmt|to agree|Da kann ich dir nur zustimmen.|I can only agree with you there.|With dative
+widersprechen|widerspricht, widersprach, hat widersprochen|to contradict|Da muss ich dir leider widersprechen.|I'm afraid I have to contradict you there.|With dative
+ablehnen|lehnt ab, lehnte ab, hat abgelehnt|to refuse, reject|Er hat das Angebot abgelehnt.|He rejected the offer.|Offers and suggestions
+annehmen|nimmt an, nahm an, hat angenommen|to accept; to assume|Ich nehme an, dass er krank ist.|I assume that he is ill.|Offers; assumptions
+behaupten|behauptet, behauptete, hat behauptet|to claim|Er behauptet, nichts zu wissen.|He claims to know nothing.|Texts and news
+überzeugen|überzeugt, überzeugte, hat überzeugt|to convince|Deine Argumente haben mich überzeugt.|Your arguments convinced me.|Discussions
+begründen|begründet, begründete, hat begründet|to give reasons for|Bitte begründen Sie Ihre Meinung.|Please give reasons for your opinion.|Exam instructions
+vergleichen|vergleicht, verglich, hat verglichen|to compare|Man sollte immer die Preise vergleichen.|You should always compare prices.|Shopping; discussions
+der Vergleich|die Vergleiche|comparison|Im Vergleich zu früher leben wir gesünder.|Compared with the past, we live more healthily.|Speaking part 2
+unterscheiden|unterscheidet, unterschied, hat unterschieden|to distinguish|Ich kann die Zwillinge nicht unterscheiden.|I can't tell the twins apart.|Comparing
+die Rolle|die Rollen|role|Geld spielt für mich keine große Rolle.|Money doesn't play a big role for me.|Phrase: eine Rolle spielen
+der Eindruck|die Eindrücke|impression|Mein erster Eindruck war sehr gut.|My first impression was very good.|Reviews; letters
+die Kritik|die Kritiken|criticism; review|Sie kann Kritik gut annehmen.|She takes criticism well.|Discussions; films
+kritisieren|kritisiert, kritisierte, hat kritisiert|to criticise|Mein Chef kritisiert mich ständig.|My boss constantly criticises me.|Work
+das Lob|die Lobe|praise|Über das Lob habe ich mich gefreut.|I was pleased about the praise.|Work and school
+loben|lobt, lobte, hat gelobt|to praise|Der Trainer lobte die ganze Mannschaft.|The coach praised the whole team.|Work and school
+einverstanden|-|in agreement|Bist du mit dem Plan einverstanden?|Do you agree with the plan?|Speaking part 3; with mit + dative
+dafür|-|in favour of it; for it|Die meisten waren dafür.|Most people were in favour.|Discussions
+dagegen|-|against it|Ich habe nichts dagegen.|I have nothing against it.|Discussions
+notwendig|-|necessary|Eine Anmeldung ist nicht notwendig.|Registration is not necessary.|Adverts
+wichtig|-|important|Mir ist wichtig, dass alle mitmachen.|It's important to me that everyone joins in.|Giving opinions
+sinnvoll|-|sensible, meaningful|Ich finde es sinnvoll, Energie zu sparen.|I think it makes sense to save energy.|Giving opinions
+nützlich|-|useful|Das war ein nützlicher Tipp.|That was a useful tip.|Giving opinions
+überflüssig|-|superfluous|Eine zweite Lampe ist überflüssig.|A second lamp is superfluous.|Giving opinions
+gerecht|-|fair, just|Die Aufgaben sind gerecht verteilt.|The tasks are fairly distributed.|Discussions
+unterschiedlich|-|different, varying|Die Meinungen sind sehr unterschiedlich.|Opinions vary a lot.|Summing up a discussion
+# telc: Briefe & E-Mails | telc: letters & e-mails
+der Absender|die Absender|sender|Der Absender steht oben links.|The sender's address is at the top left.|Formal letters
+der Empfänger|die Empfänger|recipient|Der Empfänger ist unbekannt verzogen.|The recipient has moved to an unknown address.|Post
+der Betreff|die Betreffe|subject (line)|Schreiben Sie einen kurzen Betreff.|Write a short subject line.|Formal e-mails
+die Anrede|die Anreden|salutation, form of address|Nach der Anrede kommt ein Komma.|There is a comma after the salutation.|Letter writing
+der Gruß|die Grüße|greeting|Viele Grüße an deine Eltern!|Best wishes to your parents!|Closing a personal letter
+Sehr geehrte Damen und Herren|-|Dear Sir or Madam|Sehr geehrte Damen und Herren, ich habe Ihre Anzeige gelesen.|Dear Sir or Madam, I have read your advert.|Formal opening, no name known
+Mit freundlichen Grüßen|-|Yours sincerely|Mit freundlichen Grüßen, Maria Lopez|Yours sincerely, Maria Lopez|Formal closing
+Herzliche Grüße|-|warm regards|Herzliche Grüße aus Wien!|Warm regards from Vienna!|Informal or friendly closing
+Vielen Dank für deinen Brief|-|thank you very much for your letter|Vielen Dank für deinen Brief, ich habe mich sehr gefreut.|Thank you very much for your letter; I was very pleased.|Opening a reply to a friend
+Ich würde mich freuen, wenn|-|I would be pleased if|Ich würde mich freuen, wenn du kommen könntest.|I'd be pleased if you could come.|Invitations; verb goes to the end
+Ich freue mich auf Ihre Antwort|-|I look forward to your reply|Ich freue mich auf Ihre Antwort und danke Ihnen im Voraus.|I look forward to your reply and thank you in advance.|Last line of a formal letter
+Es tut mir leid, dass|-|I am sorry that|Es tut mir leid, dass ich erst jetzt schreibe.|I'm sorry that I'm only writing now.|Apologising; verb goes to the end
+Könnten Sie mir bitte mitteilen|-|could you please let me know|Könnten Sie mir bitte mitteilen, wann der Kurs beginnt?|Could you please let me know when the course starts?|Formal enquiries
+im Voraus|-|in advance|Vielen Dank im Voraus!|Many thanks in advance!|Closing a request
+die Auskunft|die Auskünfte|information|Ich hätte gern eine Auskunft.|I would like some information.|Enquiries
+die Information|die Informationen|information|Weitere Informationen finden Sie auf unserer Webseite.|You can find more information on our website.|Enquiries and adverts
+sich erkundigen|erkundigt sich, erkundigte sich, hat sich erkundigt|to enquire|Ich möchte mich nach dem Preis erkundigen.|I would like to enquire about the price.|With nach + dative
+mitteilen|teilt mit, teilte mit, hat mitgeteilt|to inform, notify|Bitte teilen Sie uns Ihre neue Adresse mit.|Please notify us of your new address.|Formal letters
+die Mitteilung|die Mitteilungen|notice, message|An der Tür hängt eine Mitteilung.|There is a notice on the door.|Short texts
+beantworten|beantwortet, beantwortete, hat beantwortet|to answer (something)|Er hat meine E-Mail nicht beantwortet.|He hasn't answered my e-mail.|With accusative; antworten needs auf
+antworten|antwortet, antwortete, hat geantwortet|to answer, reply|Bitte antworte mir bald!|Please reply to me soon!|Personal letters; auf + accusative
+sich melden|meldet sich, meldete sich, hat sich gemeldet|to get in touch|Ich melde mich nächste Woche wieder.|I'll get in touch again next week.|Phone and letters
+sich bedanken|bedankt sich, bedankte sich, hat sich bedankt|to say thank you|Ich möchte mich für die Einladung bedanken.|I would like to thank you for the invitation.|With für + accusative
+bitten|bittet, bat, hat gebeten|to ask, request|Ich bitte Sie um eine schnelle Antwort.|I ask you for a quick reply.|With um + accusative
+die Bitte|die Bitten|request|Ich habe eine große Bitte an dich.|I have a big favour to ask of you.|Letters: asking a favour
+einladen|lädt ein, lud ein, hat eingeladen|to invite|Ich möchte dich herzlich zu meiner Party einladen.|I'd like to warmly invite you to my party.|With zu + dative
+bestätigen|bestätigt, bestätigte, hat bestätigt|to confirm|Bitte bestätigen Sie den Termin.|Please confirm the appointment.|Formal e-mails
+erhalten|erhält, erhielt, hat erhalten|to receive|Ich habe Ihren Brief am Montag erhalten.|I received your letter on Monday.|Formal for bekommen
+beilegen|legt bei, legte bei, hat beigelegt|to enclose|Eine Kopie der Rechnung habe ich beigelegt.|I have enclosed a copy of the bill.|Formal letters
+die Erstattung|die Erstattungen|refund|Ich verlange die Erstattung des Preises.|I demand a refund of the price.|Complaint letters
+verlangen|verlangt, verlangte, hat verlangt|to demand, ask for|Der Kunde verlangt sein Geld zurück.|The customer is demanding his money back.|Complaint letters
+der Schaden|die Schäden|damage|Wer bezahlt den Schaden?|Who is paying for the damage?|Complaints; insurance
+# telc: Planen & Gespräch | telc: planning & conversation
+der Plan|die Pläne|plan|Hast du Pläne fürs Wochenende?|Do you have plans for the weekend?|Speaking part 3
+planen|plant, plante, hat geplant|to plan|Wir planen einen Ausflug mit der Klasse.|We are planning an outing with the class.|Speaking part 3
+organisieren|organisiert, organisierte, hat organisiert|to organise|Wer organisiert die Musik?|Who is organising the music?|Speaking part 3
+besorgen|besorgt, besorgte, hat besorgt|to get, obtain|Ich besorge die Getränke.|I'll get the drinks.|Speaking part 3: sharing tasks
+mitbringen|bringt mit, brachte mit, hat mitgebracht|to bring along|Jeder bringt etwas zu essen mit.|Everyone brings something to eat.|Speaking part 3
+sich einigen|einigt sich, einigte sich, hat sich geeinigt|to agree, come to an agreement|Wir haben uns auf Samstag geeinigt.|We agreed on Saturday.|With auf + accusative
+Wie wäre es mit|-|how about|Wie wäre es mit einem Picknick im Park?|How about a picnic in the park?|Making suggestions; with dative
+Was hältst du davon, wenn|-|what do you think about ... if|Was hältst du davon, wenn wir mit dem Zug fahren?|What do you think about us going by train?|Making suggestions; verb goes to the end
+Wir könnten doch|-|we could (suggestion)|Wir könnten doch ins Museum gehen.|We could go to the museum.|Making suggestions
+Das ist eine gute Idee|-|that's a good idea|Das ist eine gute Idee, das machen wir!|That's a good idea, let's do that!|Accepting suggestions
+Das sehe ich anders|-|I see it differently|Das sehe ich anders, weil Autos auch praktisch sind.|I see it differently, because cars are practical too.|Disagreeing politely
+Da hast du recht|-|you're right there|Da hast du recht, das ist zu teuer.|You're right, that's too expensive.|Agreeing
+Es kommt darauf an|-|it depends|Es kommt darauf an, wie das Wetter wird.|It depends on what the weather will be like.|Hedging an opinion
+auf jeden Fall|-|definitely, in any case|Ich komme auf jeden Fall mit.|I'm definitely coming along.|Agreeing
+auf keinen Fall|-|under no circumstances|Das dürfen wir auf keinen Fall vergessen.|We must not forget that under any circumstances.|Disagreeing strongly
+Ich bin der Meinung, dass|-|I am of the opinion that|Ich bin der Meinung, dass Kinder weniger fernsehen sollten.|I am of the opinion that children should watch less TV.|Speaking part 2; verb goes to the end
+Ich habe das nicht verstanden|-|I didn't understand that|Entschuldigung, ich habe das nicht verstanden.|Sorry, I didn't understand that.|Asking for repetition in the oral exam
+In meinem Heimatland|-|in my home country|In meinem Heimatland feiert man anders.|In my home country people celebrate differently.|Speaking part 2; verb comes second
+einerseits ... andererseits|-|on the one hand ... on the other hand|Einerseits ist die Stadt laut, andererseits ist immer etwas los.|On the one hand the city is loud, on the other there's always something going on.|Weighing up arguments
+zum Schluss|-|finally, in conclusion|Zum Schluss möchte ich noch etwas sagen.|Finally, I'd like to say one more thing.|Structuring a talk
+zunächst|-|first of all|Zunächst möchte ich das Thema vorstellen.|First of all I'd like to introduce the topic.|Structuring a talk
+außerdem|-|besides, moreover|Es ist billig, außerdem macht es Spaß.|It's cheap, and besides, it's fun.|Adding arguments; verb follows directly
+zum Beispiel|-|for example|Ich mag Sport, zum Beispiel Tennis.|I like sports, for example tennis.|Abbreviated z. B.
+# Sprachbausteine: Konnektoren | Connectors & grammar words
+weil|-|because|Ich bleibe zu Hause, weil ich krank bin.|I'm staying at home because I'm ill.|Verb goes to the end
+denn|-|because, for|Ich bleibe zu Hause, denn ich bin krank.|I'm staying at home because I'm ill.|Normal word order after denn
+da|-|since, as; there|Da es regnete, blieben wir zu Hause.|Since it was raining, we stayed at home.|Verb goes to the end; often starts the sentence
+obwohl|-|although|Obwohl er müde war, arbeitete er weiter.|Although he was tired, he carried on working.|Verb goes to the end
+trotzdem|-|nevertheless|Es regnet. Trotzdem gehen wir spazieren.|It's raining. We're going for a walk nevertheless.|Main clause; verb follows directly
+deshalb|-|therefore, that's why|Ich war krank, deshalb konnte ich nicht kommen.|I was ill, that's why I couldn't come.|Verb follows directly
+deswegen|-|because of that|Der Bus kam nicht, deswegen bin ich zu spät.|The bus didn't come, that's why I'm late.|Verb follows directly
+daher|-|hence, therefore|Das Geschäft schließt, daher ist alles billiger.|The shop is closing, therefore everything is cheaper.|Verb follows directly
+nämlich|-|namely; you see|Ich muss gehen, ich habe nämlich einen Termin.|I have to go; you see, I have an appointment.|Gives a reason; never first in the sentence
+damit|-|so that; with it|Ich spreche langsam, damit alle mich verstehen.|I speak slowly so that everyone understands me.|Purpose with two subjects
+um ... zu|-|in order to|Sie lernt Deutsch, um in Berlin zu arbeiten.|She is learning German in order to work in Berlin.|Purpose with one subject
+ohne ... zu|-|without (doing)|Er ging, ohne sich zu verabschieden.|He left without saying goodbye.|Infinitive clause
+statt|-|instead of|Statt eines Autos kaufte er ein Fahrrad.|He bought a bicycle instead of a car.|With genitive; also statt ... zu
+sodass|-|so that (result)|Es war laut, sodass ich nicht schlafen konnte.|It was loud, so I couldn't sleep.|Verb goes to the end
+falls|-|in case, if|Falls du Zeit hast, ruf mich an.|If you have time, call me.|Verb goes to the end
+wenn|-|if; when(ever)|Wenn ich Zeit habe, koche ich gern.|When I have time, I like cooking.|Repeated or future events
+als|-|when (once, past); than; as|Als ich zehn war, zogen wir um.|When I was ten, we moved house.|Single past event
+ob|-|whether, if|Weißt du, ob der Laden offen ist?|Do you know if the shop is open?|Indirect yes/no question
+dass|-|that|Ich weiß, dass du recht hast.|I know that you're right.|Verb goes to the end; das is an article or pronoun
+während|-|while; during|Während der Prüfung darf man nicht sprechen.|You may not talk during the exam.|With genitive, or as a conjunction
+bevor|-|before (conjunction)|Bevor wir essen, waschen wir uns die Hände.|Before we eat, we wash our hands.|Verb goes to the end
+nachdem|-|after (conjunction)|Nachdem er gegessen hatte, ging er schlafen.|After he had eaten, he went to bed.|Often with past perfect
+bis|-|until, by|Warte bitte, bis ich fertig bin.|Please wait until I'm finished.|Conjunction or preposition
+seitdem|-|since (then)|Seitdem ich Sport mache, schlafe ich besser.|Since I started doing sport, I've slept better.|Conjunction or adverb
+sobald|-|as soon as|Ich rufe an, sobald ich zu Hause bin.|I'll call as soon as I'm home.|Verb goes to the end
+solange|-|as long as|Solange es regnet, bleiben wir hier.|As long as it's raining, we'll stay here.|Verb goes to the end
+sondern|-|but rather|Er kommt nicht heute, sondern morgen.|He's not coming today but tomorrow.|After a negative
+nicht nur ... sondern auch|-|not only ... but also|Sie spricht nicht nur Englisch, sondern auch Russisch.|She speaks not only English but also Russian.|Two-part connector
+sowohl ... als auch|-|both ... and|Das Hotel ist sowohl schön als auch günstig.|The hotel is both nice and inexpensive.|Two-part connector
+entweder ... oder|-|either ... or|Wir fahren entweder ans Meer oder in die Berge.|We're going either to the sea or to the mountains.|Two-part connector
+weder ... noch|-|neither ... nor|Ich trinke weder Kaffee noch Tee.|I drink neither coffee nor tea.|Two-part connector
+zwar ... aber|-|it's true ... but|Die Wohnung ist zwar klein, aber gemütlich.|The flat is small, it's true, but cosy.|Two-part connector
+je ... desto|-|the ... the|Je mehr ich übe, desto besser werde ich.|The more I practise, the better I get.|With comparatives
+wegen|-|because of|Wegen des Schnees fällt die Schule aus.|School is cancelled because of the snow.|With genitive
+trotz|-|despite|Trotz der Kälte war der Markt voll.|The market was full despite the cold.|With genitive
+außer|-|except (for)|Außer mir war niemand da.|Nobody was there except me.|With dative
+innerhalb|-|within, inside|Sie bekommen innerhalb einer Woche Antwort.|You'll get an answer within a week.|With genitive
+außerhalb|-|outside (of)|Wir wohnen außerhalb der Stadt.|We live outside the city.|With genitive
+gegenüber|-|opposite|Die Bank ist gegenüber dem Bahnhof.|The bank is opposite the station.|With dative
+gemäß|-|in accordance with|Gemäß dem Vertrag zahlen wir monatlich.|In accordance with the contract we pay monthly.|Formal; with dative
+laut|-|according to; loud|Laut Zeitung wird es morgen heiß.|According to the paper it will be hot tomorrow.|Reporting information
+jedoch|-|however|Der Kurs ist gut, jedoch sehr teuer.|The course is good, however very expensive.|Formal alternative to aber
+dennoch|-|nonetheless|Es war schwer, dennoch gab sie nicht auf.|It was hard, nonetheless she didn't give up.|Verb follows directly
+sonst|-|otherwise, else|Beeil dich, sonst kommen wir zu spät!|Hurry up, otherwise we'll be late!|Warnings
+inzwischen|-|in the meantime, by now|Inzwischen spricht sie sehr gut Deutsch.|By now she speaks very good German.|Time
+# Zeit & Menge | Time & quantity
+die Gegenwart|no plural|present|Der Film spielt in der Gegenwart.|The film is set in the present.|Time
+die Vergangenheit|no plural|past|Er spricht nicht gern über die Vergangenheit.|He doesn't like talking about the past.|Time
+die Zukunft|no plural|future|Was sind deine Pläne für die Zukunft?|What are your plans for the future?|Speaking part 1
+das Jahrhundert|die Jahrhunderte|century|Die Kirche stammt aus dem 13. Jahrhundert.|The church dates from the 13th century.|Sightseeing
+der Zeitpunkt|die Zeitpunkte|point in time|Das ist ein schlechter Zeitpunkt.|This is a bad time.|Appointments
+die Hälfte|die Hälften|half|Die Hälfte der Teilnehmer war krank.|Half of the participants were ill.|Statistics
+das Viertel|die Viertel|quarter; district|Ein Viertel der Deutschen lebt auf dem Land.|A quarter of Germans live in the countryside.|Statistics; parts of a city
+der Teil|die Teile|part|Der erste Teil der Prüfung ist leicht.|The first part of the exam is easy.|Exams
+die Menge|die Mengen|amount; crowd|Eine Menge Leute kam zum Konzert.|A lot of people came to the concert.|Quantity
+die Anzahl|no plural|number, quantity|Die Anzahl der Plätze ist begrenzt.|The number of places is limited.|Adverts
+der Durchschnitt|die Durchschnitte|average|Im Durchschnitt schlafe ich sieben Stunden.|On average I sleep seven hours.|Statistics
+das Prozent|die Prozente|per cent|Achtzig Prozent haben die Prüfung bestanden.|Eighty per cent passed the exam.|Statistics
+die Mehrheit|die Mehrheiten|majority|Die Mehrheit ist für den neuen Plan.|The majority is in favour of the new plan.|Statistics; votes
+damals|-|back then, at that time|Damals hatten wir kein Telefon.|Back then we had no telephone.|Talking about the past
+früher|-|formerly, in the past; earlier|Früher habe ich auf dem Land gewohnt.|I used to live in the countryside.|Talking about the past
+neulich|-|recently, the other day|Neulich habe ich deinen Bruder getroffen.|I met your brother the other day.|Conversation
+vor kurzem|-|recently|Ich habe vor kurzem angefangen zu arbeiten.|I recently started working.|Conversation
+kürzlich|-|recently|Das Museum wurde kürzlich renoviert.|The museum was recently renovated.|News
+zurzeit|-|at the moment|Zurzeit habe ich wenig Zeit.|At the moment I have little time.|Letters; phone messages
+gleichzeitig|-|at the same time|Ich kann nicht gleichzeitig kochen und telefonieren.|I can't cook and phone at the same time.|Daily life
+plötzlich|-|suddenly|Plötzlich ging das Licht aus.|Suddenly the light went out.|Telling a story
+endlich|-|finally, at last|Endlich haben wir Ferien!|At last we're on holiday!|Relief after waiting
+schließlich|-|finally, in the end; after all|Schließlich fanden wir den Weg.|In the end we found the way.|Telling a story
+rechtzeitig|-|in good time|Kommen Sie bitte rechtzeitig zum Bahnhof.|Please come to the station in good time.|Travel
+regelmäßig|-|regular(ly)|Ich gehe regelmäßig zum Zahnarzt.|I go to the dentist regularly.|Habits
+häufig|-|frequent(ly)|Das ist ein häufiger Fehler.|That is a frequent mistake.|Habits; statistics
+selten|-|rare(ly)|Wir gehen nur selten ins Kino.|We only rarely go to the cinema.|Habits
+manchmal|-|sometimes|Manchmal arbeite ich am Wochenende.|I sometimes work at the weekend.|Habits
+ständig|-|constantly|Er schaut ständig auf sein Handy.|He constantly looks at his mobile phone.|Habits; complaints
+bereits|-|already|Alle Zimmer sind bereits belegt.|All rooms are already taken.|Formal for schon
+sofort|-|immediately|Kommen Sie bitte sofort in die Praxis.|Please come to the surgery immediately.|Urgent messages
+bald|-|soon|Schreib mir bald wieder!|Write to me again soon!|Personal letters
+übermorgen|-|the day after tomorrow|Übermorgen fahre ich nach Hause.|I'm going home the day after tomorrow.|Appointments
+vorgestern|-|the day before yesterday|Vorgestern war ich beim Arzt.|I was at the doctor's the day before yesterday.|Telling a story
+täglich|-|daily|Das Museum ist täglich geöffnet.|The museum is open daily.|Opening times
+jährlich|-|annual(ly)|Das Fest findet jährlich im Mai statt.|The festival takes place annually in May.|Events
+fast|-|almost|Ich hätte dich fast vergessen.|I almost forgot you.|False friend: not "fast"
+ungefähr|-|approximately|Die Fahrt dauert ungefähr zwei Stunden.|The journey takes approximately two hours.|Numbers
+etwa|-|about, approximately|Etwa hundert Leute waren da.|About a hundred people were there.|Numbers
+mindestens|-|at least|Man sollte mindestens acht Stunden schlafen.|You should sleep at least eight hours.|Numbers
+höchstens|-|at most|Das kostet höchstens zwanzig Euro.|It costs twenty euros at most.|Numbers
+insgesamt|-|in total, altogether|Insgesamt waren wir zwölf Personen.|Altogether we were twelve people.|Numbers
+wenigstens|-|at least|Ruf wenigstens kurz an!|At least give me a quick call!|Reproach; minimum hope
+kaum|-|hardly|Ich habe in der Nacht kaum geschlafen.|I hardly slept during the night.|Degree
+genügend|-|enough, sufficient|Es sind genügend Stühle da.|There are enough chairs.|Planning
+mehrere|-|several|Ich habe mehrere Male angerufen.|I called several times.|Complaints
+einige|-|some, a few|Einige Fragen waren sehr schwer.|Some questions were very difficult.|Quantity
+verschiedene|-|various, different|Es gibt verschiedene Möglichkeiten.|There are various possibilities.|Quantity
+dauern|dauert, dauerte, hat gedauert|to last, take (time)|Wie lange dauert der Film?|How long does the film last?|Time
+steigen|steigt, stieg, ist gestiegen|to rise, climb|Die Preise steigen jedes Jahr.|Prices rise every year.|Statistics
+sinken|sinkt, sank, ist gesunken|to fall, sink|Die Zahl der Unfälle ist gesunken.|The number of accidents has fallen.|Statistics
