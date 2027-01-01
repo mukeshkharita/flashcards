@@ -62,16 +62,21 @@ function speak(text) {
 
 /* Flashcards */
 let queue = [], open = false, total = 0;
+// Up to half a round is words to repeat, longest waiting first, spread among new ones.
+function mixed(repeat, fresh) {
+  repeat.sort((a, b) => saved.box[a.de][1] - saved.box[b.de][1]);
+  const n = Math.max(ROUND / 2, ROUND - fresh.length);
+  const old = repeat.slice(0, n);
+  return shuffle(old.concat(fresh.slice(0, ROUND - old.length)));
+}
 function newRound() {
   const pool = inTopic(), of = s => shuffle(pool.filter(w => stateOf(w) === s));
   queue = (state === 'missed' ? shuffle(missed()).sort((a, b) => // not known yet first, then most often missed
       (stateOf(a) === 'known') - (stateOf(b) === 'known') || saved.missed[b.de] - saved.missed[a.de])
-    : state ? of(state) : of('repeat').concat(of('new'))).slice(0, ROUND);
+    : state ? of(state) : mixed(of('repeat'), of('new'))).slice(0, ROUND);
   total = queue.length; open = false;
   drawCard();
 }
-const progress = w => saved.box[w.de]?.[0] === 0
-  ? `<p class="context">Missed before: known ${saved.box[w.de][2] || 0} of ${RIGHTS} times</p>` : '';
 function drawCard(turned) {
   drawStats();
   const area = $('#card-area'), w = queue[0];
@@ -80,7 +85,7 @@ function drawCard(turned) {
   if (!w) {
     const more = state === 'missed' ? missed().length > 0 : inTopic().some(w => state ? stateOf(w) === state : stateOf(w) !== 'known');
     const [head, hint] = more ? ['Gut gemacht!', 'There are more words to practise here.']
-      : state === 'missed' ? ['Nothing here yet', 'Words you answer with “Again” are collected here.']
+      : state === 'missed' ? ['Nothing here yet', 'Words you answer with “I didn’t know” are collected here.']
       : state === 'known' ? ['No known words yet', 'Words you answer with “I knew it” appear here.']
       : state === 'repeat' ? ['Nothing to repeat', 'Words you miss, and words due for review, appear here.']
       : state === 'new' ? ['No new words left', 'You have practised every word in this topic.']
@@ -99,13 +104,13 @@ function drawCard(turned) {
       ${w.forms ? `<p class="forms muted">${forms(w)}</p>` : ''}
       <p class="meaning">${esc(w.en)}</p>
       <div class="example"><p lang="de">${esc(w.ex)}</p><p class="muted">${esc(w.exEn)}</p></div>
-      <p class="context">Tip: ${esc(w.ctx)}</p>${progress(w)}${sayBtn(w.de + '. ' + w.ex)}`;
+      <p class="context">Tip: ${esc(w.ctx)}</p>${sayBtn(w.de + '. ' + w.ex)}`;
   }
   area.innerHTML = status(`${queue.length} left in this round`) +
     `<div class="card ${open ? '' : 'front'} ${turned ? 'turn' : ''}">${body}</div><div class="actions">` +
-    (open ? '<button class="btn" data-act="again">Again</button><button class="btn primary" data-act="good">I knew it</button>'
+    (open ? '<button class="btn" data-act="again">I didn’t know</button><button class="btn primary" data-act="good">I knew it</button>'
           : '<button class="btn primary" data-act="turn">Turn over</button>') +
-    `</div><p class="keys">${open ? 'Press 1 for Again, 2 for I knew it' : 'Press Space to turn over'}</p>`;
+    `</div><p class="keys">${open ? 'Press 1 for I didn’t know, 2 for I knew it' : 'Press Space to turn over'}</p>`;
 }
 function turn() { if (queue[0] && !open) { open = true; drawCard(true); } }
 function grade(good) {
@@ -120,9 +125,6 @@ function grade(good) {
       saved.box[w.de] = [box, Date.now() + GAPS[box] * DAY];
     }
   }
-  // Still to repeat: show it again a few cards later. A right answer needs other cards in between.
-  if (!good) queue.splice(Math.min(4, queue.length), 0, w);
-  else if (stateOf(w) === 'repeat' && queue.length > 1) queue.splice(Math.min(6, queue.length), 0, w);
   if (!good) saved.missed[w.de] = (saved.missed[w.de] || 0) + 1;
   save(); open = false; drawCard();
 }
@@ -178,7 +180,7 @@ function drawList() {
   }).join('');
 }
 
-/* Didn't know: every word answered with "Again", until it is removed */
+/* Didn't know: every word answered with "I didn't know", until it is removed */
 function drawMissed() {
   const ws = missed().sort((a, b) => saved.missed[b.de] - saved.missed[a.de]);
   $('#missed-area').innerHTML = ws.length ? `<div class="status"><p>${ws.length} ${ws.length === 1 ? 'word' : 'words'} you didn’t know, most missed first</p></div>
@@ -186,7 +188,7 @@ function drawMissed() {
       item(w, `<p class="context">Missed ${saved.missed[w.de] === 1 ? 'once' : saved.missed[w.de] + ' times'}</p>`,
         `<button class="say" data-remove="${esc(w.de)}" aria-label="Remove ${esc(w.de)} from this list">Remove</button>`)).join('') + '</ul>'
     : atLeast > 1 ? `<div class="card"><p class="word">No words</p><p class="hint">You haven’t missed any word here ${atLeast} times or more.</p></div>`
-    : `<div class="card"><p class="word">Nothing here yet</p><p class="hint">When you answer a flashcard with “Again”, the word is added to this list${saved.topic ? '. Other topics may already have some' : ''}.</p></div>`;
+    : `<div class="card"><p class="word">Nothing here yet</p><p class="hint">When you answer a flashcard with “I didn’t know”, the word is added to this list${saved.topic ? '. Other topics may already have some' : ''}.</p></div>`;
 }
 
 /* Navigation and events */
