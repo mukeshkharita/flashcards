@@ -1,6 +1,6 @@
 'use strict';
 const $ = s => document.querySelector(s);
-const KEY = 'b1-wortschatz', DAY = 864e5, ROUND = 20;
+const KEY = 'b1-wortschatz', DAY = 864e5, ROUND = 20, RIGHTS = 3; // a missed word must be known this many times in a row
 const GAPS = [0, 1, 3, 7, 16, 35]; // days until a word returns, by box
 
 const words = WORDS.map(([topic, de, forms, en, ex, exEn, ctx]) => {
@@ -70,6 +70,8 @@ function newRound() {
   total = queue.length; open = false;
   drawCard();
 }
+const progress = w => saved.box[w.de]?.[0] === 0
+  ? `<p class="context">Missed before: known ${saved.box[w.de][2] || 0} of ${RIGHTS} times</p>` : '';
 function drawCard(turned) {
   drawStats();
   const area = $('#card-area'), w = queue[0];
@@ -97,7 +99,7 @@ function drawCard(turned) {
       ${w.forms ? `<p class="forms muted">${forms(w)}</p>` : ''}
       <p class="meaning">${esc(w.en)}</p>
       <div class="example"><p lang="de">${esc(w.ex)}</p><p class="muted">${esc(w.exEn)}</p></div>
-      <p class="context">Tip: ${esc(w.ctx)}</p>${sayBtn(w.de + '. ' + w.ex)}`;
+      <p class="context">Tip: ${esc(w.ctx)}</p>${progress(w)}${sayBtn(w.de + '. ' + w.ex)}`;
   }
   area.innerHTML = status(`${queue.length} left in this round`) +
     `<div class="card ${open ? '' : 'front'} ${turned ? 'turn' : ''}">${body}</div><div class="actions">` +
@@ -110,10 +112,17 @@ function grade(good) {
   if (!open) return;
   const w = queue.shift(), early = good && stateOf(w) === 'known';
   if (!early) { // extra practice of a known word leaves its review date alone
-    const box = good ? Math.min((saved.box[w.de]?.[0] || 0) + 1, 5) : 0;
-    saved.box[w.de] = [box, Date.now() + GAPS[box] * DAY];
+    const [old, , rights = 0] = saved.box[w.de] || [];
+    if (!good) saved.box[w.de] = [0, Date.now(), 0];
+    else if (old === 0 && rights + 1 < RIGHTS) saved.box[w.de] = [0, Date.now(), rights + 1];
+    else {
+      const box = Math.min((old || 0) + 1, 5);
+      saved.box[w.de] = [box, Date.now() + GAPS[box] * DAY];
+    }
   }
-  if (!good) queue.splice(Math.min(4, queue.length), 0, w); // see it again a few cards later
+  // Still to repeat: show it again a few cards later. A right answer needs other cards in between.
+  if (!good) queue.splice(Math.min(4, queue.length), 0, w);
+  else if (stateOf(w) === 'repeat' && queue.length > 1) queue.splice(Math.min(6, queue.length), 0, w);
   if (!good) saved.missed[w.de] = (saved.missed[w.de] || 0) + 1;
   save(); open = false; drawCard();
 }
