@@ -62,6 +62,7 @@ function speak(text) {
 
 /* Flashcards */
 let queue = [], open = false, total = 0;
+let again = [], quick = false; // words missed this round, shown once more at its end
 // Up to half a round is words to repeat, longest waiting first, spread among new ones.
 function mixed(repeat, fresh) {
   repeat.sort((a, b) => saved.box[a.de][1] - saved.box[b.de][1]);
@@ -74,7 +75,7 @@ function newRound() {
   queue = (state === 'missed' ? shuffle(missed()).sort((a, b) => // not known yet first, then most often missed
       (stateOf(a) === 'known') - (stateOf(b) === 'known') || saved.missed[b.de] - saved.missed[a.de])
     : state ? of(state) : mixed(of('repeat'), of('new'))).slice(0, ROUND);
-  total = queue.length; open = false;
+  total = queue.length; open = false; again = []; quick = false;
   drawCard();
 }
 function drawCard(turned) {
@@ -106,7 +107,7 @@ function drawCard(turned) {
       <div class="example"><p lang="de">${esc(w.ex)}</p><p class="muted">${esc(w.exEn)}</p></div>
       <p class="context">Tip: ${esc(w.ctx)}</p>${sayBtn(w.de + '. ' + w.ex)}`;
   }
-  area.innerHTML = status(`${queue.length} left in this round`) +
+  area.innerHTML = status(quick ? `Quick repeat: ${queue.length} left` : `${queue.length} left in this round`) +
     `<div class="card ${open ? '' : 'front'} ${turned ? 'turn' : ''}">${body}</div><div class="actions">` +
     (open ? '<button class="btn" data-act="again">I didn’t know</button><button class="btn primary" data-act="good">I knew it</button>'
           : '<button class="btn primary" data-act="turn">Turn over</button>') +
@@ -115,8 +116,8 @@ function drawCard(turned) {
 function turn() { if (queue[0] && !open) { open = true; drawCard(true); } }
 function grade(good) {
   if (!open) return;
-  const w = queue.shift(), early = good && stateOf(w) === 'known';
-  if (!early) { // extra practice of a known word leaves its review date alone
+  const w = queue.shift(), early = good && (quick || stateOf(w) === 'known');
+  if (!early) { // extra practice of a known word, or a quick repeat, changes nothing
     const [old, , rights = 0] = saved.box[w.de] || [];
     if (!good) saved.box[w.de] = [0, Date.now(), 0];
     else if (old === 0 && rights + 1 < RIGHTS) saved.box[w.de] = [0, Date.now(), rights + 1];
@@ -126,6 +127,8 @@ function grade(good) {
     }
   }
   if (!good) saved.missed[w.de] = (saved.missed[w.de] || 0) + 1;
+  if (!good && !quick) again.push(w);
+  if (!queue.length && again.length) { queue = again; again = []; quick = true; }
   save(); open = false; drawCard();
 }
 
