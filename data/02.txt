@@ -54,7 +54,7 @@ geräumig|-|spacious|Die Küche ist hell und geräumig.|The kitchen is bright an
 ruhig|-|quiet, calm|Wir wohnen in einer ruhigen Straße.|We live on a quiet street.|Flat adverts
 # Essen & Trinken | Food & drink
 das Lebensmittel|die Lebensmittel|food, groceries|Lebensmittel sind teurer geworden.|Groceries have become more expensive.|Mostly plural; shopping
-die Ernährung|no plural|nutrition, diet|Eine gesunde Ernährung ist wichtig.|A healthy diet is important.|Speaking part 2 topic
+die Ernährung|no plural|nutrition, diet|Eine gesunde Ernährung ist wichtig.|A healthy diet is important.|Speaking exam: discussion topic
 sich ernähren|ernährt sich, ernährte sich, hat sich ernährt|to eat, have a diet|Sie ernährt sich seit Jahren vegetarisch.|She has eaten a vegetarian diet for years.|Health and diet
 das Gericht|die Gerichte|dish; court|Mein Lieblingsgericht ist Linsensuppe.|My favourite dish is lentil soup.|Two meanings: dish, court of law
 die Mahlzeit|die Mahlzeiten|meal|Nehmen Sie die Tabletten nach den Mahlzeiten.|Take the tablets after meals.|Food and medicine
@@ -71,7 +71,7 @@ die Bedienung|die Bedienungen|service; waiter|Die Bedienung war freundlich und s
 das Trinkgeld|die Trinkgelder|tip|Wie viel Trinkgeld gibt man in Deutschland?|How much do you tip in Germany?|Restaurant; customs
 die Rechnung|die Rechnungen|bill, invoice|Könnten wir bitte die Rechnung bekommen?|Could we have the bill, please?|Restaurant; purchases
 der Vegetarier|die Vegetarier|vegetarian|Gibt es auch etwas für Vegetarier?|Is there something for vegetarians too?|Restaurant; planning a party
-das Getränk|die Getränke|drink|Wer kümmert sich um die Getränke?|Who is taking care of the drinks?|Speaking part 3: planning
+das Getränk|die Getränke|drink|Wer kümmert sich um die Getränke?|Who is taking care of the drinks?|Speaking exam: planning together
 der Hunger|no plural|hunger|Nach dem Sport habe ich immer Hunger.|I am always hungry after sport.|Food
 der Durst|no plural|thirst|Hast du Durst? Hier ist Wasser.|Are you thirsty? Here is some water.|Food
 der Kühlschrank|die Kühlschränke|refrigerator|Die Milch steht im Kühlschrank.|The milk is in the fridge.|Kitchen
@@ -155,7 +155,7 @@ der Kredit|die Kredite|loan, credit|Für das Haus haben sie einen Kredit aufgeno
 die Zinsen|plural only|interest|Die Zinsen sind zurzeit niedrig.|Interest rates are low at the moment.|Bank
 die Steuer|die Steuern|tax|Jeder Arbeitnehmer zahlt Steuern.|Every employee pays taxes.|Work; das Steuer means steering wheel
 das Einkommen|die Einkommen|income|Sie hat ein regelmäßiges Einkommen.|She has a regular income.|Work and money
-die Kosten|plural only|costs|Wir teilen uns die Kosten.|We share the costs.|Speaking part 3: planning
+die Kosten|plural only|costs|Wir teilen uns die Kosten.|We share the costs.|Speaking exam: planning together
 die Ausgabe|die Ausgaben|expense; edition|Unsere Ausgaben sind höher als geplant.|Our expenses are higher than planned.|Money; newspapers
 die Versicherung|die Versicherungen|insurance|Die Versicherung zahlt den Schaden.|The insurance pays for the damage.|Accidents and contracts
 der Vertrag|die Verträge|contract|Beide Seiten haben den Vertrag unterschrieben.|Both sides signed the contract.|Work, phone, flat

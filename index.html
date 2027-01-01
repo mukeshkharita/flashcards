@@ -6,13 +6,18 @@
 <title>B1 Wortschatz: German flashcards for telc B1</title>
 <meta name="description" content="German A1 to B1 vocabulary with articles, plurals, example sentences and English meanings, as flashcards. For telc Deutsch B1 preparation.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2323303b'/><text x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='white'>B1</text></svg>">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#eef1f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141a1f" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <h1>B1 Wortschatz</h1>
   <nav aria-label="Sections">
-    <a href="#cards">Flashcards</a>
+    <a href="#cards">Cards</a>
+    <a href="#missed">Didn’t know</a>
     <a href="#articles">der die das</a>
     <a href="#list">Word list</a>
   </nav>
@@ -23,19 +28,27 @@
     <label data-for="cards">Show first
       <select id="dir"><option value="de">German</option><option value="en">English</option></select>
     </label>
+    <label data-for="missed">Times missed
+      <select id="times"><option value="1">All</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="5">5 or more</option></select>
+    </label>
     <label data-for="list" class="grow">Search
       <input id="search" type="search" placeholder="German or English" autocomplete="off">
     </label>
   </div>
 
+  <div id="stats" role="group" aria-label="Your words"></div>
+
   <section data-view="cards" aria-label="Flashcards">
     <div id="card-area"></div>
+  </section>
+  <section data-view="missed" aria-label="Words you didn’t know">
+    <div id="missed-area"></div>
   </section>
   <section data-view="articles" aria-label="Article practice">
     <div id="article-area"></div>
   </section>
   <section data-view="list" aria-label="Word list">
-    <p id="count" class="muted" role="status"></p>
+    <div class="status"><p id="count" role="status"></p><a id="practise" href="#cards">Practise these words</a></div>
     <div id="list"></div>
   </section>
 </main>
