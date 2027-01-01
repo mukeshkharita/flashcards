@@ -18,7 +18,7 @@ body {
 header, main, footer { width: 100%; max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
 header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1.5rem; padding-top: 1rem; }
 h1 { font-size: 1.25rem; margin: 0; letter-spacing: -.01em; }
-nav { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1rem; }
 nav a { color: var(--muted); text-decoration: none; padding: .6rem 0; border-bottom: 2px solid transparent; white-space: nowrap; }
 nav a:hover { color: var(--ink); }
 nav a[aria-current] { color: var(--ink); font-weight: 600; border-color: currentColor; }
@@ -88,6 +88,13 @@ button { font: inherit; cursor: pointer; color: inherit; }
 .words .ex { margin-top: .4rem; }
 .words .tools { display: grid; gap: .5rem; align-content: start; }
 .words .say { font-size: .9rem; }
-.wide { width: 100%; margin: .25rem 0 1rem; }
+.wide { margin: .25rem 0 1rem; }
 footer { padding-block: 2rem 1.5rem; font-size: .875rem; color: var(--muted); }
 .link { background: none; border: 0; padding: .5rem 0; text-decoration: underline; }
+
+.part { transition: opacity .2s; }
+.part.later { opacity: 0; }
+.part.now .meaning, .part.now > p[lang] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .25em; text-decoration-color: var(--line); }
+.check { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; margin-top: .5rem; font-size: 1rem; color: var(--ink); }
+.check input { width: 1.25rem; height: 1.25rem; }
+@media (max-width: 30rem) { nav { width: 100%; justify-content: space-between; gap: 0 .6rem; font-size: .925rem; } }
