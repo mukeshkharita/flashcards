@@ -14,6 +14,7 @@ if (!saved.missed) { // first visit since this list exists: start it with the wo
   saved.missed = {};
   for (const [de, [box]] of Object.entries(saved.box)) if (box === 0) saved.missed[de] = 1;
 }
+saved.heard ||= {}; // how many times each word was played to the end on the Listen page
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch {} };
 
 function fold(s) { // lets "uber" or "ueber" find "über"
@@ -164,7 +165,7 @@ function pick(a) {
 }
 
 /* Word list */
-const item = (w, extra = '', button = '') => `<li><div><p class="de" lang="de">${german(w)}${state && view === 'list' ? '' : mark(w)}</p>
+const item = (w, extra = '', button = '') => `<li><div><p class="de" lang="de">${german(w)}${state && view === 'list' ? '' : mark(w)}${saved.heard[w.de] ? ' <small class="mark" lang="en">Heard</small>' : ''}</p>
   ${w.forms ? `<p class="plural">${forms(w)}</p>` : ''}<p>${esc(w.en)}</p><p class="ex" lang="de">${esc(w.ex)}</p>
   <p class="muted">${esc(w.exEn)}</p><p class="context">Tip: ${esc(w.ctx)}</p>${extra}</div>
   <div class="tools">${sayBtn(w.de + '. ' + w.ex)}${button}</div></li>`;
@@ -206,9 +207,12 @@ const say = (text, lang) => new Promise(done => {
   setTimeout(done, 5000 + text.length * 200); // some phones never report the end
   speechSynthesis.speak(current);
 });
+const listenPool = () => state === 'missed' ? missed() : inTopic().filter(w => !state || stateOf(w) === state);
 function newTrack() {
   stop();
-  track = shuffle(state === 'missed' ? missed() : inTopic().filter(w => !state || stateOf(w) === state));
+  const want = $('#heard').value; // not heard yet first, then least heard
+  track = shuffle(listenPool().filter(w => !want || !!saved.heard[w.de] === (want === 'yes')))
+    .sort((a, b) => (saved.heard[a.de] || 0) - (saved.heard[b.de] || 0));
   at = step = 0;
   drawListen();
 }
@@ -225,10 +229,11 @@ async function play() {
       step = i + 1; drawListen();
       await say(parts[i][0], parts[i][1]);
       if (!live()) return;
+      if (i === parts.length - 1) { saved.heard[w.de] = (saved.heard[w.de] || 0) + 1; save(); }
       await wait(parts[i][2]);
       if (!live()) return;
     }
-    if (at === track.length - 1) { stop(); at = step = 0; drawListen(); return; }
+    if (at === track.length - 1) return newTrack();
     at++;
   }
 }
@@ -249,15 +254,20 @@ function drawListen() {
   $('#ex-en').checked = !!saved.exEn;
   if (!canSpeak || !w) {
     area.innerHTML = `<div class="card"><p class="word">${w ? 'No sound here' : 'No words here'}</p><p class="hint">${w
-      ? 'This browser can’t read text aloud. Try Chrome, Edge or Safari.' : 'Choose another topic or another group of words.'}</p></div>`;
+      ? 'This browser can’t read text aloud. Try Chrome, Edge or Safari.'
+      : $('#heard').value === 'no' ? 'You have heard every word here. Choose “All words” to hear them again.'
+      : $('#heard').value === 'yes' ? 'Words you play to the end appear here.'
+      : 'Choose another topic or another group of words.'}</p></div>`;
     return;
   }
+  const pool = listenPool(), times = saved.heard[w.de];
   const voices = speechSynthesis.getVoices(), noGerman = voices.length && !voices.some(v => v.lang.toLowerCase().startsWith('de'));
   const part = (n, html) => `<div class="part ${playing && step < n ? 'later' : ''} ${playing && step === n ? 'now' : ''}">${html}</div>`;
-  area.innerHTML = `<div class="status"><span>Word ${at + 1} of ${track.length}${state === 'missed' ? ', only words you didn’t know' : ''}</span></div>
+  area.innerHTML = `<div class="status"><span>Word ${at + 1} of ${track.length}${state === 'missed' ? ', only words you didn’t know' : ''}</span><span>${pool.filter(w => saved.heard[w.de]).length} of ${pool.length} heard</span></div>
     <div class="card">${part(1, `<p class="word" lang="de">${german(w)}</p>${w.forms ? `<p class="forms muted">${forms(w)}</p>` : ''}`)}
       ${part(2, `<p class="meaning">${esc(w.en)}</p>`)}
-      <div class="example">${part(3, `<p lang="de">${esc(w.ex)}</p>`)}${part(saved.exEn ? 4 : 3, `<p class="muted">${esc(w.exEn)}</p>`)}</div></div>
+      <div class="example">${part(3, `<p lang="de">${esc(w.ex)}</p>`)}${part(saved.exEn ? 4 : 3, `<p class="muted">${esc(w.exEn)}</p>`)}</div>
+      <p class="context">${times ? `Heard ${times === 1 ? 'once' : times + ' times'}` : 'Not heard yet'}</p></div>
     <div class="actions"><button class="btn" data-act="prev">Previous</button>
       <button class="btn primary" data-act="play">${playing ? 'Pause' : 'Play'}</button>
       <button class="btn" data-act="next">Next</button></div>
@@ -297,10 +307,11 @@ $('#topic').onchange = e => { saved.topic = e.target.value; save(); refresh(); }
 $('#dir').onchange = e => { saved.dir = e.target.value; save(); open = false; drawCard(); };
 $('#times').onchange = e => { atLeast = +e.target.value; drawMissed(); };
 $('#ex-en').onchange = e => { saved.exEn = e.target.checked; save(); if (playing) { stop(); play(); } else drawListen(); };
+$('#heard').onchange = newTrack;
 let timer;
 $('#search').oninput = () => { clearTimeout(timer); timer = setTimeout(drawList, 120); };
 $('#reset').onclick = () => {
-  if (confirm('Forget all learned words and start again?')) { saved.box = {}; saved.missed = {}; state = ''; score = [0, 0]; save(); refresh(); }
+  if (confirm('Forget all learned, missed and heard words and start again?')) { saved.box = {}; saved.missed = {}; saved.heard = {}; state = ''; score = [0, 0]; save(); refresh(); }
 };
 document.addEventListener('click', e => {
   if (e.target.closest('nav a') && state === 'missed') { state = ''; if (view === 'cards' || view === 'listen') refresh(); }
