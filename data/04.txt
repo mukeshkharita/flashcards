@@ -1,6 +1,6 @@
 # Verkehr & Orientierung | Transport & directions
 der Verkehr|no plural|traffic|Morgens ist der Verkehr besonders stark.|Traffic is particularly heavy in the morning.|Traffic reports
-das Verkehrsmittel|die Verkehrsmittel|means of transport|Welches Verkehrsmittel benutzen Sie täglich?|Which means of transport do you use every day?|Speaking part 2 topic
+das Verkehrsmittel|die Verkehrsmittel|means of transport|Welches Verkehrsmittel benutzen Sie täglich?|Which means of transport do you use every day?|Speaking exam: discussion topic
 der Stau|die Staus|traffic jam|Auf der A7 gibt es fünf Kilometer Stau.|There is a five-kilometre jam on the A7.|Radio traffic news (listening part 3)
 die Umleitung|die Umleitungen|diversion|Bitte folgen Sie der Umleitung.|Please follow the diversion.|Traffic reports
 der Unfall|die Unfälle|accident|Bei dem Unfall wurde niemand verletzt.|Nobody was injured in the accident.|News
@@ -50,7 +50,7 @@ pünktlich|-|punctual, on time|Der Zug kam ausnahmsweise pünktlich an.|For once
 entfernt|-|away, distant|Der Bahnhof ist nicht weit entfernt.|The station is not far away.|Directions
 öffentlich|-|public|Ich fahre mit öffentlichen Verkehrsmitteln.|I use public transport.|Transport; buildings
 # Medien & Technik | Media & technology
-die Medien|plural only|media|Die Medien berichten täglich darüber.|The media report on it daily.|Speaking part 2 topic
+die Medien|plural only|media|Die Medien berichten täglich darüber.|The media report on it daily.|Speaking exam: discussion topic
 die Nachricht|die Nachrichten|message; news item|Hinterlassen Sie bitte eine Nachricht.|Please leave a message.|Answering machine; news
 die Zeitschrift|die Zeitschriften|magazine|Im Wartezimmer liegen Zeitschriften.|There are magazines in the waiting room.|Media
 der Artikel|die Artikel|article|Ich habe einen Artikel über Schlaf gelesen.|I read an article about sleep.|Reading; discussions
@@ -95,7 +95,7 @@ digital|-|digital|Viele lesen die Zeitung nur noch digital.|Many people now only
 aktuell|-|current, up to date|Hier sind die aktuellen Nachrichten.|Here is the latest news.|False friend: not "actual"
 technisch|-|technical|Wegen eines technischen Problems fällt der Zug aus.|The train is cancelled due to a technical problem.|Announcements
 # Umwelt & Natur | Environment & nature
-die Umwelt|no plural|environment|Wir müssen die Umwelt besser schützen.|We must protect the environment better.|Speaking part 2 topic
+die Umwelt|no plural|environment|Wir müssen die Umwelt besser schützen.|We must protect the environment better.|Speaking exam: discussion topic
 der Umweltschutz|no plural|environmental protection|Umweltschutz beginnt zu Hause.|Environmental protection starts at home.|Discussions
 die Verschmutzung|die Verschmutzungen|pollution|Die Verschmutzung der Meere nimmt zu.|Pollution of the seas is increasing.|Discussions
 verschmutzen|verschmutzt, verschmutzte, hat verschmutzt|to pollute|Alte Fabriken verschmutzen die Luft.|Old factories pollute the air.|Discussions
@@ -202,12 +202,12 @@ spenden|spendet, spendete, hat gespendet|to donate|Ich habe alte Kleidung gespen
 fordern|fordert, forderte, hat gefordert|to demand|Die Arbeiter fordern höhere Löhne.|The workers are demanding higher wages.|News
 der Streik|die Streiks|strike|Wegen eines Streiks fahren keine Busse.|No buses are running because of a strike.|News; announcements
 # Freizeit, Kultur & Feste | Leisure, culture & celebrations
-die Freizeit|no plural|free time|In meiner Freizeit spiele ich Gitarre.|I play the guitar in my free time.|Speaking part 1
-das Hobby|die Hobbys|hobby|Mein liebstes Hobby ist Fotografieren.|My favourite hobby is photography.|Speaking part 1
+die Freizeit|no plural|free time|In meiner Freizeit spiele ich Gitarre.|I play the guitar in my free time.|Speaking exam: introducing yourself
+das Hobby|die Hobbys|hobby|Mein liebstes Hobby ist Fotografieren.|My favourite hobby is photography.|Speaking exam: introducing yourself
 das Interesse|die Interessen|interest|Er hat kein Interesse an Mode.|He has no interest in fashion.|With an + dative
 die Veranstaltung|die Veranstaltungen|event|Die Veranstaltung findet draußen statt.|The event takes place outside.|Adverts and announcements
 die Ausstellung|die Ausstellungen|exhibition|Die Ausstellung läuft noch bis März.|The exhibition runs until March.|Culture
-die Eintrittskarte|die Eintrittskarten|admission ticket|Ich kann die Eintrittskarten besorgen.|I can get the tickets.|Speaking part 3: planning
+die Eintrittskarte|die Eintrittskarten|admission ticket|Ich kann die Eintrittskarten besorgen.|I can get the tickets.|Speaking exam: planning together
 der Eintritt|die Eintritte|admission|Der Eintritt ist frei.|Admission is free.|Adverts
 die Vorstellung|die Vorstellungen|performance; idea|Die Vorstellung beginnt um 20 Uhr.|The performance begins at 8 pm.|Theatre and cinema
 die Bühne|die Bühnen|stage|Zum Schluss standen alle auf der Bühne.|At the end everyone stood on the stage.|Theatre
@@ -230,11 +230,11 @@ die Mannschaft|die Mannschaften|team|Unsere Mannschaft hat 2:1 gewonnen.|Our tea
 der Wettkampf|die Wettkämpfe|competition|Vor dem Wettkampf trainiert sie täglich.|She trains daily before the competition.|Sport
 der Sportler|die Sportler|sportsman, athlete|Der Sportler hat sich am Knie verletzt.|The athlete injured his knee.|Sport
 das Fest|die Feste|festival, celebration|Beim Fest gab es Musik und Tanz.|There was music and dancing at the festival.|Celebrations
-die Feier|die Feiern|party, celebration|Wo soll die Feier stattfinden?|Where should the party take place?|Speaking part 3: planning
+die Feier|die Feiern|party, celebration|Wo soll die Feier stattfinden?|Where should the party take place?|Speaking exam: planning together
 der Feiertag|die Feiertage|public holiday|Am Feiertag sind die Geschäfte geschlossen.|The shops are closed on the public holiday.|Daily life in Germany
 die Einladung|die Einladungen|invitation|Vielen Dank für die Einladung!|Thank you very much for the invitation!|Personal letters
 der Gast|die Gäste|guest|Wir erwarten ungefähr dreißig Gäste.|We are expecting about thirty guests.|Planning a party
-das Geschenk|die Geschenke|present|Wollen wir zusammen ein Geschenk kaufen?|Shall we buy a present together?|Speaking part 3: planning
+das Geschenk|die Geschenke|present|Wollen wir zusammen ein Geschenk kaufen?|Shall we buy a present together?|Speaking exam: planning together
 der Brauch|die Bräuche|custom, tradition|Dieser Brauch ist sehr alt.|This custom is very old.|Comparing countries
 die Tradition|die Traditionen|tradition|In unserer Familie ist das Tradition.|It's a tradition in our family.|Comparing countries
 das Silvester|die Silvester|New Year's Eve|An Silvester gibt es ein großes Feuerwerk.|There are big fireworks on New Year's Eve.|Festivals; mostly used without article
@@ -244,7 +244,7 @@ feiern|feiert, feierte, hat gefeiert|to celebrate|Wir feiern meinen Geburtstag i
 stattfinden|findet statt, fand statt, hat stattgefunden|to take place|Das Konzert findet bei jedem Wetter statt.|The concert takes place in any weather.|Event adverts
 sich unterhalten|unterhält sich, unterhielt sich, hat sich unterhalten|to chat, converse|Wir haben uns lange über Filme unterhalten.|We chatted about films for a long time.|With über + accusative
 sich verabreden|verabredet sich, verabredete sich, hat sich verabredet|to arrange to meet|Ich habe mich mit Anna verabredet.|I have arranged to meet Anna.|With mit + dative
-sich treffen|trifft sich, traf sich, hat sich getroffen|to meet|Wo wollen wir uns treffen?|Where shall we meet?|Speaking part 3: planning
+sich treffen|trifft sich, traf sich, hat sich getroffen|to meet|Wo wollen wir uns treffen?|Where shall we meet?|Speaking exam: planning together
 sich beschäftigen|beschäftigt sich, beschäftigte sich, hat sich beschäftigt|to occupy oneself|In der Freizeit beschäftige ich mich mit Fotografie.|I spend my free time on photography.|With mit + dative
 wandern|wandert, wanderte, ist gewandert|to hike|Im Herbst wandern wir oft in den Bergen.|We often hike in the mountains in autumn.|Free time
 trainieren|trainiert, trainierte, hat trainiert|to train, exercise|Er trainiert dreimal in der Woche.|He trains three times a week.|Sport

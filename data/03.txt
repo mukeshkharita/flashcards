@@ -1,5 +1,5 @@
 # Gesundheit | Health
-die Gesundheit|no plural|health|Rauchen schadet der Gesundheit.|Smoking damages your health.|Speaking part 2 topic
+die Gesundheit|no plural|health|Rauchen schadet der Gesundheit.|Smoking damages your health.|Speaking exam: discussion topic
 die Krankheit|die Krankheiten|illness|Die Krankheit ist nicht gefährlich.|The illness is not dangerous.|Doctor
 die Erkältung|die Erkältungen|cold|Wegen einer Erkältung bleibe ich zu Hause.|I am staying at home because of a cold.|Doctor; calling in sick
 die Grippe|die Grippen|flu|Im Februar hatten viele Kollegen Grippe.|Many colleagues had the flu in February.|Doctor
@@ -60,7 +60,7 @@ aufhören|hört auf, hörte auf, hat aufgehört|to stop, quit|Er hat vor einem J
 sterben|stirbt, starb, ist gestorben|to die|Mein Großvater ist mit neunzig gestorben.|My grandfather died at ninety.|Life events
 pflegen|pflegt, pflegte, hat gepflegt|to care for, nurse|Sie pflegt ihren kranken Vater zu Hause.|She cares for her sick father at home.|Family and health jobs
 # Arbeit & Beruf | Work & career
-der Beruf|die Berufe|profession, occupation|Was sind Sie von Beruf?|What do you do for a living?|Speaking part 1
+der Beruf|die Berufe|profession, occupation|Was sind Sie von Beruf?|What do you do for a living?|Speaking exam: introducing yourself
 der Arbeitgeber|die Arbeitgeber|employer|Mein Arbeitgeber zahlt den Deutschkurs.|My employer pays for the German course.|Work
 der Arbeitnehmer|die Arbeitnehmer|employee|Arbeitnehmer haben Recht auf Urlaub.|Employees are entitled to holiday.|Work
 der Angestellte|die Angestellten|employee (m.)|Die Firma hat zwanzig Angestellte.|The company has twenty employees.|Work; declined like an adjective
@@ -111,7 +111,7 @@ einstellen|stellt ein, stellte ein, hat eingestellt|to hire; to adjust|Die Firma
 entlassen|entlässt, entließ, hat entlassen|to dismiss, discharge|Fünfzig Arbeiter wurden entlassen.|Fifty workers were dismissed.|News; also leaving hospital
 leiten|leitet, leitete, hat geleitet|to lead, manage|Frau Kaya leitet das Projekt.|Ms Kaya is leading the project.|Work
 erledigen|erledigt, erledigte, hat erledigt|to get done, deal with|Ich muss heute noch viel erledigen.|I still have a lot to get done today.|Daily life and work
-arbeiten als|arbeitet, arbeitete, hat gearbeitet|to work as|Früher habe ich als Kellnerin gearbeitet.|I used to work as a waitress.|Speaking part 1; no article before the job
+arbeiten als|arbeitet, arbeitete, hat gearbeitet|to work as|Früher habe ich als Kellnerin gearbeitet.|I used to work as a waitress.|Speaking exam: introducing yourself; no article before the job
 sich verspäten|verspätet sich, verspätete sich, hat sich verspätet|to be late|Ich verspäte mich um zehn Minuten.|I'll be ten minutes late.|Phone messages
 vereinbaren|vereinbart, vereinbarte, hat vereinbart|to arrange, agree on|Ich möchte einen Termin vereinbaren.|I would like to arrange an appointment.|Phone calls
 verschieben|verschiebt, verschob, hat verschoben|to postpone|Können wir das Treffen verschieben?|Can we postpone the meeting?|Appointments
@@ -125,7 +125,7 @@ anstrengend|-|strenuous, exhausting|Die Arbeit ist anstrengend, aber interessant
 abwechslungsreich|-|varied|Ich suche eine abwechslungsreiche Tätigkeit.|I am looking for varied work.|Job adverts
 die Tätigkeit|die Tätigkeiten|activity, job|Beschreiben Sie Ihre jetzige Tätigkeit.|Describe your current job.|Applications
 # Schule & Lernen | School & learning
-die Ausbildung|die Ausbildungen|vocational training|Er macht eine Ausbildung zum Bäcker.|He is training to be a baker.|Speaking part 1; with zu + dative
+die Ausbildung|die Ausbildungen|vocational training|Er macht eine Ausbildung zum Bäcker.|He is training to be a baker.|Speaking exam: introducing yourself; with zu + dative
 der Auszubildende|die Auszubildenden|trainee, apprentice (m.)|Unsere Auszubildenden lernen drei Jahre.|Our apprentices train for three years.|Often shortened to Azubi
 das Studium|die Studien|studies, degree|Nach dem Studium ging sie ins Ausland.|After her degree she went abroad.|Education
 studieren|studiert, studierte, hat studiert|to study (at university)|Meine Tochter studiert Medizin in Bonn.|My daughter studies medicine in Bonn.|Only for university; otherwise lernen
@@ -146,7 +146,7 @@ die Anmeldung|die Anmeldungen|registration|Die Anmeldung ist bis Ende Mai mögli
 sich anmelden|meldet sich an, meldete sich an, hat sich angemeldet|to register, sign up|Ich habe mich zur Prüfung angemeldet.|I have registered for the exam.|With zu + dative or für + accusative
 die Weiterbildung|die Weiterbildungen|further training|Die Firma bezahlt die Weiterbildung.|The company pays for the further training.|Work and learning
 Kenntnisse auffrischen|frischt auf, frischte auf, hat aufgefrischt|to brush up one's knowledge|Ich möchte meine Kenntnisse in Französisch auffrischen.|I would like to brush up my French.|Course enquiries
-die Fremdsprache|die Fremdsprachen|foreign language|Wie viele Fremdsprachen sprichst du?|How many foreign languages do you speak?|Speaking part 1
+die Fremdsprache|die Fremdsprachen|foreign language|Wie viele Fremdsprachen sprichst du?|How many foreign languages do you speak?|Speaking exam: introducing yourself
 der Wortschatz|die Wortschätze|vocabulary|Mit Karten kann man den Wortschatz üben.|You can practise vocabulary with cards.|Language learning
 die Aussprache|die Aussprachen|pronunciation|Deine Aussprache ist schon sehr gut.|Your pronunciation is already very good.|Language learning
 die Übersetzung|die Übersetzungen|translation|Die Übersetzung ist nicht ganz richtig.|The translation is not quite right.|Language learning
@@ -189,7 +189,7 @@ der Reiseführer|die Reiseführer|guidebook; tour guide|Laut Reiseführer ist da
 die Sehenswürdigkeit|die Sehenswürdigkeiten|sight, place of interest|Welche Sehenswürdigkeiten gibt es hier?|What sights are there here?|Sightseeing
 die Besichtigungstour|die Besichtigungstouren|sightseeing tour|Die Besichtigungstour beginnt am Rathaus.|The sightseeing tour starts at the town hall.|Sightseeing
 die Führung|die Führungen|guided tour|Die nächste Führung beginnt in zehn Minuten.|The next guided tour starts in ten minutes.|Museum announcements
-der Ausflug|die Ausflüge|excursion, outing|Am Sonntag machen wir einen Ausflug.|We are going on an outing on Sunday.|Speaking part 3: planning
+der Ausflug|die Ausflüge|excursion, outing|Am Sonntag machen wir einen Ausflug.|We are going on an outing on Sunday.|Speaking exam: planning together
 das Gepäck|no plural|luggage|Mein Gepäck ist nicht angekommen.|My luggage has not arrived.|Airport; complaints
 der Koffer|die Koffer|suitcase|Ich muss noch meinen Koffer packen.|I still have to pack my suitcase.|Travel
 der Ausweis|die Ausweise|identity card|Haben Sie Ihren Ausweis dabei?|Do you have your identity card with you?|Travel and offices

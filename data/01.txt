@@ -3,7 +3,7 @@ die Eigenschaft|die Eigenschaften|characteristic, trait|Geduld ist eine wichtige
 der Charakter|die Charaktere|character, personality|Sie hat einen starken Charakter.|She has a strong character.|Describing people
 das Aussehen|no plural|appearance, looks|Das Aussehen ist mir nicht so wichtig.|Looks are not that important to me.|Describing people
 die Herkunft|die Herkünfte|origin|Bitte geben Sie Ihre Herkunft an.|Please state your origin.|Introductions and forms
-die Muttersprache|die Muttersprachen|native language|Meine Muttersprache ist Hindi.|My native language is Hindi.|Speaking part 1: introducing yourself
+die Muttersprache|die Muttersprachen|native language|Meine Muttersprache ist Hindi.|My native language is Hindi.|Speaking exam: introducing yourself
 der Erwachsene|die Erwachsenen|adult (m.)|Erwachsene zahlen zwölf Euro Eintritt.|Adults pay twelve euros admission.|Prices and tickets; declined like an adjective
 der Jugendliche|die Jugendlichen|teenager, young person (m.)|Viele Jugendliche treffen sich im Park.|Many teenagers meet in the park.|Texts about youth; declined like an adjective
 das Alter|die Alter|age; old age|Im Alter von sechs Jahren kam er zur Schule.|He started school at the age of six.|Talking about life stages
@@ -62,7 +62,7 @@ sich scheiden lassen|lässt sich scheiden, ließ sich scheiden, hat sich scheide
 sich trennen|trennt sich, trennte sich, hat sich getrennt|to separate, split up|Er hat sich von seiner Freundin getrennt.|He split up with his girlfriend.|With von + dative
 sich verlieben|verliebt sich, verliebte sich, hat sich verliebt|to fall in love|Sie hat sich in einen Kollegen verliebt.|She fell in love with a colleague.|With in + accusative
 erziehen|erzieht, erzog, hat erzogen|to bring up, raise|Sie erziehen ihre Kinder zweisprachig.|They are raising their children bilingually.|Family and children
-die Erziehung|no plural|upbringing|Über Erziehung gibt es viele Meinungen.|There are many opinions about bringing up children.|Speaking part 2 topic
+die Erziehung|no plural|upbringing|Über Erziehung gibt es viele Meinungen.|There are many opinions about bringing up children.|Speaking exam: discussion topic
 aufwachsen|wächst auf, wuchs auf, ist aufgewachsen|to grow up|Ich bin in einem kleinen Dorf aufgewachsen.|I grew up in a small village.|Introducing yourself
 sich kümmern um|kümmert sich, kümmerte sich, hat sich gekümmert|to take care of|Er kümmert sich um seine kranke Mutter.|He takes care of his sick mother.|With accusative
 sich verstehen|versteht sich, verstand sich, hat sich verstanden|to get along|Ich verstehe mich gut mit meinem Bruder.|I get along well with my brother.|With mit + dative
@@ -74,7 +74,7 @@ vertrauen|vertraut, vertraute, hat vertraut|to trust|Ich vertraue meinem besten 
 das Vertrauen|no plural|trust|Vertrauen ist in einer Freundschaft wichtig.|Trust is important in a friendship.|Friendship
 die Freundschaft|die Freundschaften|friendship|Unsere Freundschaft besteht seit der Schule.|Our friendship has existed since school.|Friendship
 der Bekannte|die Bekannten|acquaintance (m.)|Ein Bekannter hat mir den Tipp gegeben.|An acquaintance gave me the tip.|Social life; declined like an adjective
-kennenlernen|lernt kennen, lernte kennen, hat kennengelernt|to get to know, meet|Wo habt ihr euch kennengelernt?|Where did you meet?|Speaking part 1
+kennenlernen|lernt kennen, lernte kennen, hat kennengelernt|to get to know, meet|Wo habt ihr euch kennengelernt?|Where did you meet?|Speaking exam: introducing yourself
 gemeinsam|-|together, common|Wir haben viele gemeinsame Interessen.|We have many interests in common.|Planning together
 gegenseitig|-|mutual(ly), each other|Wir helfen uns gegenseitig.|We help each other.|Friends and neighbours
 begleiten|begleitet, begleitete, hat begleitet|to accompany|Ich begleite dich zum Bahnhof.|I'll accompany you to the station.|Offering help
@@ -89,7 +89,7 @@ die Wut|no plural|rage, anger|Vor Wut schlug er die Tür zu.|He slammed the door
 der Ärger|no plural|trouble, annoyance|Ich hatte Ärger mit meinem Chef.|I had trouble with my boss.|Problems and conflicts
 das Glück|no plural|luck, happiness|Zum Glück ist nichts passiert.|Luckily nothing happened.|Everyday phrase: zum Glück
 die Hoffnung|die Hoffnungen|hope|Wir dürfen die Hoffnung nicht verlieren.|We must not lose hope.|Feelings
-die Überraschung|die Überraschungen|surprise|Die Party soll eine Überraschung sein.|The party is supposed to be a surprise.|Speaking part 3: planning a party
+die Überraschung|die Überraschungen|surprise|Die Party soll eine Überraschung sein.|The party is supposed to be a surprise.|Speaking exam: planning a party
 die Enttäuschung|die Enttäuschungen|disappointment|Das Hotel war eine große Enttäuschung.|The hotel was a big disappointment.|Complaints and reviews
 die Laune|die Launen|mood|Heute hat er schlechte Laune.|He is in a bad mood today.|Feelings
 die Stimmung|die Stimmungen|atmosphere, mood|Auf dem Fest war die Stimmung toll.|The atmosphere at the party was great.|Events

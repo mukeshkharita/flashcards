@@ -22,17 +22,17 @@ bequem|-|comfortable|Dieser Stuhl ist sehr bequem.|This chair is very comfortabl
 anziehen|zieht an, zog an, hat angezogen|to put on; to dress|Was soll ich zur Party anziehen?|What should I wear to the party?|Clothes
 tragen|trägt, trug, hat getragen|to wear; to carry|Kannst du die Tasche tragen?|Can you carry the bag?|Clothes; luggage
 # Meinung & Diskussion | Opinions & discussion
-die Meinung|die Meinungen|opinion|Meiner Meinung nach ist das falsch.|In my opinion that is wrong.|Speaking part 2; verb comes second
-der Vorteil|die Vorteile|advantage|Ein großer Vorteil ist der niedrige Preis.|A big advantage is the low price.|Speaking part 2
-der Nachteil|die Nachteile|disadvantage|Das hat Vorteile und Nachteile.|That has advantages and disadvantages.|Speaking part 2
+die Meinung|die Meinungen|opinion|Meiner Meinung nach ist das falsch.|In my opinion that is wrong.|Speaking exam: discussing a topic; verb comes second
+der Vorteil|die Vorteile|advantage|Ein großer Vorteil ist der niedrige Preis.|A big advantage is the low price.|Speaking exam: discussing a topic
+der Nachteil|die Nachteile|disadvantage|Das hat Vorteile und Nachteile.|That has advantages and disadvantages.|Speaking exam: discussing a topic
 der Grund|die Gründe|reason|Aus diesem Grund bin ich dagegen.|For this reason I am against it.|Giving reasons
 die Ursache|die Ursachen|cause|Die Ursache des Feuers ist unklar.|The cause of the fire is unclear.|News
 die Folge|die Folgen|consequence; episode|Stress kann schlimme Folgen haben.|Stress can have bad consequences.|Discussions; TV series
 das Argument|die Argumente|argument (reason)|Das ist ein gutes Argument.|That's a good argument.|Discussions; a quarrel is der Streit
-das Thema|die Themen|topic|Das Thema interessiert mich sehr.|The topic interests me a lot.|Speaking part 2
-das Beispiel|die Beispiele|example|Ich möchte ein Beispiel nennen.|I would like to give an example.|Speaking part 2
-der Vorschlag|die Vorschläge|suggestion|Ich habe einen Vorschlag.|I have a suggestion.|Speaking part 3
-vorschlagen|schlägt vor, schlug vor, hat vorgeschlagen|to suggest|Ich schlage vor, dass wir grillen.|I suggest that we have a barbecue.|Speaking part 3
+das Thema|die Themen|topic|Das Thema interessiert mich sehr.|The topic interests me a lot.|Speaking exam: discussing a topic
+das Beispiel|die Beispiele|example|Ich möchte ein Beispiel nennen.|I would like to give an example.|Speaking exam: discussing a topic
+der Vorschlag|die Vorschläge|suggestion|Ich habe einen Vorschlag.|I have a suggestion.|Speaking exam: planning together
+vorschlagen|schlägt vor, schlug vor, hat vorgeschlagen|to suggest|Ich schlage vor, dass wir grillen.|I suggest that we have a barbecue.|Speaking exam: planning together
 der Rat|die Ratschläge|advice|Kannst du mir einen Rat geben?|Can you give me some advice?|Letters: asking for advice
 raten|rät, riet, hat geraten|to advise; to guess|Ich rate dir, früh zu buchen.|I advise you to book early.|With dative person
 empfehlen|empfiehlt, empfahl, hat empfohlen|to recommend|Welches Restaurant können Sie empfehlen?|Which restaurant can you recommend?|Travel; letters
@@ -43,16 +43,16 @@ entscheiden|entscheidet, entschied, hat entschieden|to decide (a matter)|Das mü
 sich entschließen|entschließt sich, entschloss sich, hat sich entschlossen|to make up one's mind|Sie hat sich zu einem Umzug entschlossen.|She has made up her mind to move.|With zu + dative
 der Zweifel|die Zweifel|doubt|Ich habe Zweifel an diesem Plan.|I have doubts about this plan.|With an + dative
 bezweifeln|bezweifelt, bezweifelte, hat bezweifelt|to doubt|Ich bezweifle, dass das stimmt.|I doubt that is true.|Disagreeing
-der Kompromiss|die Kompromisse|compromise|Am Ende fanden wir einen Kompromiss.|In the end we found a compromise.|Speaking part 3
+der Kompromiss|die Kompromisse|compromise|Am Ende fanden wir einen Kompromiss.|In the end we found a compromise.|Speaking exam: planning together
 die Möglichkeit|die Möglichkeiten|possibility, opportunity|Es gibt noch eine andere Möglichkeit.|There is another possibility.|Suggestions
 die Gelegenheit|die Gelegenheiten|opportunity, occasion|Ich nutze die Gelegenheit gern.|I'm glad to take the opportunity.|Letters
 die Schwierigkeit|die Schwierigkeiten|difficulty|Am Anfang hatte ich Schwierigkeiten mit der Sprache.|At first I had difficulties with the language.|Living abroad
-die Diskussion|die Diskussionen|discussion|Nach dem Film gab es eine Diskussion.|There was a discussion after the film.|Speaking part 2
+die Diskussion|die Diskussionen|discussion|Nach dem Film gab es eine Diskussion.|There was a discussion after the film.|Speaking exam: discussing a topic
 diskutieren|diskutiert, diskutierte, hat diskutiert|to discuss|Darüber haben wir lange diskutiert.|We discussed that for a long time.|With über + accusative
 meinen|meint, meinte, hat gemeint|to think; to mean|Was meinst du dazu?|What do you think about it?|Asking for opinions
 glauben|glaubt, glaubte, hat geglaubt|to believe, think|Ich glaube, dass er recht hat.|I believe he is right.|Giving opinions
 finden|findet, fand, hat gefunden|to find; to think|Ich finde die Idee gut.|I think the idea is good.|Giving opinions
-halten von|hält, hielt, hat gehalten|to think of|Was hältst du von meinem Vorschlag?|What do you think of my suggestion?|Speaking part 3
+halten von|hält, hielt, hat gehalten|to think of|Was hältst du von meinem Vorschlag?|What do you think of my suggestion?|Speaking exam: planning together
 zustimmen|stimmt zu, stimmte zu, hat zugestimmt|to agree|Da kann ich dir nur zustimmen.|I can only agree with you there.|With dative
 widersprechen|widerspricht, widersprach, hat widersprochen|to contradict|Da muss ich dir leider widersprechen.|I'm afraid I have to contradict you there.|With dative
 ablehnen|lehnt ab, lehnte ab, hat abgelehnt|to refuse, reject|Er hat das Angebot abgelehnt.|He rejected the offer.|Offers and suggestions
@@ -61,7 +61,7 @@ behaupten|behauptet, behauptete, hat behauptet|to claim|Er behauptet, nichts zu 
 überzeugen|überzeugt, überzeugte, hat überzeugt|to convince|Deine Argumente haben mich überzeugt.|Your arguments convinced me.|Discussions
 begründen|begründet, begründete, hat begründet|to give reasons for|Bitte begründen Sie Ihre Meinung.|Please give reasons for your opinion.|Exam instructions
 vergleichen|vergleicht, verglich, hat verglichen|to compare|Man sollte immer die Preise vergleichen.|You should always compare prices.|Shopping; discussions
-der Vergleich|die Vergleiche|comparison|Im Vergleich zu früher leben wir gesünder.|Compared with the past, we live more healthily.|Speaking part 2
+der Vergleich|die Vergleiche|comparison|Im Vergleich zu früher leben wir gesünder.|Compared with the past, we live more healthily.|Speaking exam: discussing a topic
 unterscheiden|unterscheidet, unterschied, hat unterschieden|to distinguish|Ich kann die Zwillinge nicht unterscheiden.|I can't tell the twins apart.|Comparing
 die Rolle|die Rollen|role|Geld spielt für mich keine große Rolle.|Money doesn't play a big role for me.|Phrase: eine Rolle spielen
 der Eindruck|die Eindrücke|impression|Mein erster Eindruck war sehr gut.|My first impression was very good.|Reviews; letters
@@ -69,7 +69,7 @@ die Kritik|die Kritiken|criticism; review|Sie kann Kritik gut annehmen.|She take
 kritisieren|kritisiert, kritisierte, hat kritisiert|to criticise|Mein Chef kritisiert mich ständig.|My boss constantly criticises me.|Work
 das Lob|die Lobe|praise|Über das Lob habe ich mich gefreut.|I was pleased about the praise.|Work and school
 loben|lobt, lobte, hat gelobt|to praise|Der Trainer lobte die ganze Mannschaft.|The coach praised the whole team.|Work and school
-einverstanden|-|in agreement|Bist du mit dem Plan einverstanden?|Do you agree with the plan?|Speaking part 3; with mit + dative
+einverstanden|-|in agreement|Bist du mit dem Plan einverstanden?|Do you agree with the plan?|Speaking exam: planning together; with mit + dative
 dafür|-|in favour of it; for it|Die meisten waren dafür.|Most people were in favour.|Discussions
 dagegen|-|against it|Ich habe nichts dagegen.|I have nothing against it.|Discussions
 notwendig|-|necessary|Eine Anmeldung ist nicht notwendig.|Registration is not necessary.|Adverts
@@ -113,11 +113,11 @@ die Erstattung|die Erstattungen|refund|Ich verlange die Erstattung des Preises.|
 verlangen|verlangt, verlangte, hat verlangt|to demand, ask for|Der Kunde verlangt sein Geld zurück.|The customer is demanding his money back.|Complaint letters
 der Schaden|die Schäden|damage|Wer bezahlt den Schaden?|Who is paying for the damage?|Complaints; insurance
 # telc: Planen & Gespräch | telc: planning & conversation
-der Plan|die Pläne|plan|Hast du Pläne fürs Wochenende?|Do you have plans for the weekend?|Speaking part 3
-planen|plant, plante, hat geplant|to plan|Wir planen einen Ausflug mit der Klasse.|We are planning an outing with the class.|Speaking part 3
-organisieren|organisiert, organisierte, hat organisiert|to organise|Wer organisiert die Musik?|Who is organising the music?|Speaking part 3
-besorgen|besorgt, besorgte, hat besorgt|to get, obtain|Ich besorge die Getränke.|I'll get the drinks.|Speaking part 3: sharing tasks
-mitbringen|bringt mit, brachte mit, hat mitgebracht|to bring along|Jeder bringt etwas zu essen mit.|Everyone brings something to eat.|Speaking part 3
+der Plan|die Pläne|plan|Hast du Pläne fürs Wochenende?|Do you have plans for the weekend?|Speaking exam: planning together
+planen|plant, plante, hat geplant|to plan|Wir planen einen Ausflug mit der Klasse.|We are planning an outing with the class.|Speaking exam: planning together
+organisieren|organisiert, organisierte, hat organisiert|to organise|Wer organisiert die Musik?|Who is organising the music?|Speaking exam: planning together
+besorgen|besorgt, besorgte, hat besorgt|to get, obtain|Ich besorge die Getränke.|I'll get the drinks.|Speaking exam: sharing tasks
+mitbringen|bringt mit, brachte mit, hat mitgebracht|to bring along|Jeder bringt etwas zu essen mit.|Everyone brings something to eat.|Speaking exam: planning together
 sich einigen|einigt sich, einigte sich, hat sich geeinigt|to agree, come to an agreement|Wir haben uns auf Samstag geeinigt.|We agreed on Saturday.|With auf + accusative
 Wie wäre es mit|-|how about|Wie wäre es mit einem Picknick im Park?|How about a picnic in the park?|Making suggestions; with dative
 Was hältst du davon, wenn|-|what do you think about ... if|Was hältst du davon, wenn wir mit dem Zug fahren?|What do you think about us going by train?|Making suggestions; verb goes to the end
@@ -128,9 +128,9 @@ Da hast du recht|-|you're right there|Da hast du recht, das ist zu teuer.|You're
 Es kommt darauf an|-|it depends|Es kommt darauf an, wie das Wetter wird.|It depends on what the weather will be like.|Hedging an opinion
 auf jeden Fall|-|definitely, in any case|Ich komme auf jeden Fall mit.|I'm definitely coming along.|Agreeing
 auf keinen Fall|-|under no circumstances|Das dürfen wir auf keinen Fall vergessen.|We must not forget that under any circumstances.|Disagreeing strongly
-Ich bin der Meinung, dass|-|I am of the opinion that|Ich bin der Meinung, dass Kinder weniger fernsehen sollten.|I am of the opinion that children should watch less TV.|Speaking part 2; verb goes to the end
+Ich bin der Meinung, dass|-|I am of the opinion that|Ich bin der Meinung, dass Kinder weniger fernsehen sollten.|I am of the opinion that children should watch less TV.|Speaking exam: discussing a topic; verb goes to the end
 Ich habe das nicht verstanden|-|I didn't understand that|Entschuldigung, ich habe das nicht verstanden.|Sorry, I didn't understand that.|Asking for repetition in the oral exam
-In meinem Heimatland|-|in my home country|In meinem Heimatland feiert man anders.|In my home country people celebrate differently.|Speaking part 2; verb comes second
+In meinem Heimatland|-|in my home country|In meinem Heimatland feiert man anders.|In my home country people celebrate differently.|Speaking exam: discussing a topic; verb comes second
 einerseits ... andererseits|-|on the one hand ... on the other hand|Einerseits ist die Stadt laut, andererseits ist immer etwas los.|On the one hand the city is loud, on the other there's always something going on.|Weighing up arguments
 zum Schluss|-|finally, in conclusion|Zum Schluss möchte ich noch etwas sagen.|Finally, I'd like to say one more thing.|Structuring a talk
 zunächst|-|first of all|Zunächst möchte ich das Thema vorstellen.|First of all I'd like to introduce the topic.|Structuring a talk
@@ -185,7 +185,7 @@ inzwischen|-|in the meantime, by now|Inzwischen spricht sie sehr gut Deutsch.|By
 # Zeit & Menge | Time & quantity
 die Gegenwart|no plural|present|Der Film spielt in der Gegenwart.|The film is set in the present.|Time
 die Vergangenheit|no plural|past|Er spricht nicht gern über die Vergangenheit.|He doesn't like talking about the past.|Time
-die Zukunft|no plural|future|Was sind deine Pläne für die Zukunft?|What are your plans for the future?|Speaking part 1
+die Zukunft|no plural|future|Was sind deine Pläne für die Zukunft?|What are your plans for the future?|Speaking exam: introducing yourself
 das Jahrhundert|die Jahrhunderte|century|Die Kirche stammt aus dem 13. Jahrhundert.|The church dates from the 13th century.|Sightseeing
 der Zeitpunkt|die Zeitpunkte|point in time|Das ist ein schlechter Zeitpunkt.|This is a bad time.|Appointments
 die Hälfte|die Hälften|half|Die Hälfte der Teilnehmer war krank.|Half of the participants were ill.|Statistics

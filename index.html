@@ -16,7 +16,8 @@
 <header>
   <h1>B1 Wortschatz</h1>
   <nav aria-label="Sections">
-    <a href="#cards">Flashcards</a>
+    <a href="#cards">Cards</a>
+    <a href="#missed">Didn’t know</a>
     <a href="#articles">der die das</a>
     <a href="#list">Word list</a>
   </nav>
@@ -27,19 +28,27 @@
     <label data-for="cards">Show first
       <select id="dir"><option value="de">German</option><option value="en">English</option></select>
     </label>
+    <label data-for="missed">Times missed
+      <select id="times"><option value="1">All</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="5">5 or more</option></select>
+    </label>
     <label data-for="list" class="grow">Search
       <input id="search" type="search" placeholder="German or English" autocomplete="off">
     </label>
   </div>
 
+  <div id="stats" role="group" aria-label="Your words"></div>
+
   <section data-view="cards" aria-label="Flashcards">
     <div id="card-area"></div>
+  </section>
+  <section data-view="missed" aria-label="Words you didn’t know">
+    <div id="missed-area"></div>
   </section>
   <section data-view="articles" aria-label="Article practice">
     <div id="article-area"></div>
   </section>
   <section data-view="list" aria-label="Word list">
-    <p id="count" class="muted" role="status"></p>
+    <div class="status"><p id="count" role="status"></p><a id="practise" href="#cards">Practise these words</a></div>
     <div id="list"></div>
   </section>
 </main>
