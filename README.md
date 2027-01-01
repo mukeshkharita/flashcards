@@ -5,6 +5,7 @@ meaning, an example sentence with translation, and a usage tip. Nouns have their
 verbs their principal forms.
 
 - **Flashcards**: German or English first, with spaced repetition saved in the browser
+- **Listen**: reads word, meaning and example aloud, one word after another
 - **Didn't know**: every word answered with "I didn't know", to practise on its own
 - **der die das**: article practice
 - **Word list**: searchable, by topic
